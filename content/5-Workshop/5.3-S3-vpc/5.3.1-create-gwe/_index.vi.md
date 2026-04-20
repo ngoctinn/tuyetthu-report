@@ -3,7 +3,7 @@ title : "Triển khai backend Lexi"
 date : 2024-01-01 
 weight : 1 
 chapter : false
-pre : " <b> 5.3.1 </b> "
+pre : " <b> 4.3.1 </b> "
 ---
 
 1. Mở repository `lexi-be` trong workspace.

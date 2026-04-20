@@ -3,7 +3,7 @@ title : "Frontend integration"
 date : 2024-01-01 
 weight : 4 
 chapter : false
-pre : " <b> 5.4. </b> "
+pre : " <b> 4.4. </b> "
 ---
 
 #### Lexi frontend overview

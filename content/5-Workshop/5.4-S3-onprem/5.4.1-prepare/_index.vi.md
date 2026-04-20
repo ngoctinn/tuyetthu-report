@@ -3,7 +3,7 @@ title : "Chuẩn bị môi trường frontend"
 date : 2024-01-01 
 weight : 1 
 chapter : false
-pre : " <b> 5.4.1 </b> "
+pre : " <b> 4.4.1 </b> "
 ---
 
 Để chuẩn bị frontend cho Lexi, cần thiết lập các giá trị để nó kết nối đến backend đã triển khai.

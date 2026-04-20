@@ -3,7 +3,7 @@ title : "Dọn dẹp và bàn giao"
 date : 2024-01-01 
 weight : 6 
 chapter : false
-pre : " <b> 5.6. </b> "
+pre : " <b> 4.6. </b> "
 ---
 
 Xin chúc mừng bạn đã hoàn thành workshop cho Lexi.

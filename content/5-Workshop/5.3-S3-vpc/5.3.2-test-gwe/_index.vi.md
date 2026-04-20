@@ -3,7 +3,7 @@ title : "Kiểm thử backend API"
 date : 2024-01-01 
 weight : 2 
 chapter : false
-pre : " <b> 5.3.2 </b> "
+pre : " <b> 4.3.2 </b> "
 ---
 
 #### Kiểm thử profile API

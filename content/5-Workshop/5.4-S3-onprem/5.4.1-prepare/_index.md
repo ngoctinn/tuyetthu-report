@@ -3,7 +3,7 @@ title : "Prepare the frontend environment"
 date : 2024-01-01 
 weight : 1 
 chapter : false
-pre : " <b> 5.4.1 </b> "
+pre : " <b> 4.4.1 </b> "
 ---
 
 To prepare the frontend for Lexi, set the values that connect it to the deployed backend.

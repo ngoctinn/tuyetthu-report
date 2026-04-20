@@ -3,7 +3,7 @@ title : "Access control and policy"
 date : 2024-01-01 
 weight : 5 
 chapter : false
-pre : " <b> 5.5. </b> "
+pre : " <b> 4.5. </b> "
 ---
 
 Lexi uses multiple access-control layers to keep the application safe and simple to maintain.

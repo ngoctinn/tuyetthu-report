@@ -3,7 +3,7 @@ title : "Build authentication and layout"
 date : 2024-01-01 
 weight : 2 
 chapter : false
-pre : " <b> 5.4.2 </b> "
+pre : " <b> 4.4.2 </b> "
 ---
 
 In this step, the frontend layout and authentication flow are connected to the backend.

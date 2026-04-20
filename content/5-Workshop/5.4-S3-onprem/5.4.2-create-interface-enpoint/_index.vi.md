@@ -3,7 +3,7 @@ title : "Xây dựng xác thực và bố cục"
 date : 2024-01-01 
 weight : 2 
 chapter : false
-pre : " <b> 5.4.2 </b> "
+pre : " <b> 4.4.2 </b> "
 ---
 
 Trong bước này, bố cục frontend và luồng xác thực sẽ được kết nối với backend.

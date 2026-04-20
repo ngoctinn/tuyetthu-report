@@ -3,7 +3,7 @@ title : "Xác thực và phân quyền"
 date : 2024-01-01 
 weight : 5 
 chapter : false
-pre : " <b> 5.5. </b> "
+pre : " <b> 4.5. </b> "
 ---
 
 Lexi sử dụng nhiều lớp kiểm soát truy cập để giữ cho ứng dụng an toàn và dễ bảo trì.
