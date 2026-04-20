@@ -1,18 +1,21 @@
 ---
-title : "Access S3 from VPC"
-date : 2024-01-01
-weight : 3
+title : "Backend architecture and deployment"
+date : 2024-01-01 
+weight : 3 
 chapter : false
 pre : " <b> 5.3. </b> "
 ---
 
-#### Using Gateway endpoint
+#### Lexi backend overview
+The Lexi backend is responsible for authentication, profile data, and API access. It is organized with AWS SAM and includes:
+- A database module for DynamoDB.
+- An auth module for Amazon Cognito.
+- A central API Gateway.
+- Lambda functions for `GET /profile` and `PATCH /profile`.
 
-In this section, you will create **a Gateway eendpoint** to access **Amazon S3** from **an EC2 instance**. **The Gateway endpoint** will allow upload an object to S3 buckets without using **the Public Internet**. To create an endpoint, you must specify the VPC in which you want to create the endpoint, and the service (in this case, S3) to which you want to establish the connection.
-
-![overview](/images/5-Workshop/5.3-S3-vpc/diagram2.png)
+The backend exposes a clean API surface that the Next.js frontend can consume without exposing internal implementation details.
 
 #### Content
 
-- [Create gateway endpoint](3.1-create-gwe/)
-- [Test gateway endpoint](3.2-test-gwe/)
+- [Deploy the backend stack](5.3.1-create-gwe/)
+- [Test the backend APIs](5.3.2-test-gwe/)

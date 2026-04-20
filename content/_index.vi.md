@@ -11,7 +11,7 @@ chapter: false
 
 &emsp; **Số điện thoại:** 0989888999
 
-&emsp; **Email:** Anguyenvan@gmail.com
+&emsp; **Email:** anguyenvan@gmail.com
 
 &emsp; **Trường:** Đại học Sư phạm Kỹ thuật TP.HCM
 
@@ -23,7 +23,7 @@ chapter: false
 
 &emsp; **Vị trí thực tập:** FCJ Cloud Intern
 
-&emsp; **Thời gian thực tập:** Từ ngày 12/08/2025 đến ngày 12/11/2025
+&emsp; **Thời gian thực tập:** Từ ngày 09/03/2026 đến ngày 02/05/2026
 
 ![Ảnh đại diện của bạn](/images/avatar.png)
 

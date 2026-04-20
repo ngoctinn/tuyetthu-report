@@ -11,47 +11,28 @@ pre: " <b> 1.5. </b> "
 
 
 ### Week 5 Objectives:
-
-* Connect and get acquainted with members of First Cloud Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Build the main user flows on the Lexi frontend.
+* Connect the frontend to the Lexi backend and validate end-to-end flows.
+* Polish the basic UI and document the remaining issues.
 
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | - Review the frontend structure <br>&emsp; + App router <br>&emsp; + Layouts <br>&emsp; + Shared components <br> - Identify the screens that need priority                         | 06/04/2026 | 06/04/2026      |
+| 3   | - Set up the API calling flow and auth provider <br> - Verify the data flow between components                                                                | 07/04/2026 | 07/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| 4   | - Build and refine the main screens <br>&emsp; + Profile <br>&emsp; + Dashboard <br>&emsp; + Related forms                                                   | 08/04/2026 | 08/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| 5   | - Run end-to-end checks between the frontend and backend <br> - Review API responses and the UI state                                                         | 09/04/2026 | 09/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| 6   | - Fix the UI and API issues that appeared during testing <br> - Capture the follow-up notes for the next week                                                  | 10/04/2026 | 10/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 
 
 ### Week 5 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Understood the frontend structure of Lexi and how the UI pieces are organized.
 
-* Successfully created and configured an AWS Free Tier account.
+* Connected the frontend to the backend at a basic level and verified a few end-to-end flows.
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
+* Completed the main screens and handled the initial UI or API issues.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+* Recorded the remaining problems clearly so they could be addressed in the following refinement weeks.
 
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Was ready to move into the stage of polishing, testing, and cleanup.

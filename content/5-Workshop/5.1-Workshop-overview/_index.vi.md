@@ -6,14 +6,17 @@ chapter : false
 pre : " <b> 5.1. </b> "
 ---
 
-#### Giới thiệu về VPC Endpoint
-
-+ Điểm cuối VPC (endpoint) là thiết bị ảo. Chúng là các thành phần VPC có thể mở rộng theo chiều ngang, dự phòng và có tính sẵn sàng cao. Chúng cho phép giao tiếp giữa tài nguyên điện toán của bạn và dịch vụ AWS mà không gây ra rủi ro về tính sẵn sàng.
-+ Tài nguyên điện toán đang chạy trong VPC có thể truy cập Amazon S3 bằng cách sử dụng điểm cuối Gateway. Interface Endpoint  PrivateLink có thể được sử dụng bởi tài nguyên chạy trong VPC hoặc tại TTDL.
+#### Mục tiêu workshop Lexi
++ Hiểu cách tách backend và frontend trong dự án Lexi.
++ Nắm được cách các thành phần API Gateway, Lambda, Cognito và DynamoDB kết nối với nhau.
++ Kiểm tra luồng gọi từ giao diện web sang backend theo cách đơn giản và dễ giải thích.
 
 #### Tổng quan về workshop
-Trong workshop này, bạn sẽ sử dụng hai VPC.
-+ **"VPC Cloud"** dành cho các tài nguyên cloud như Gateway endpoint và EC2 instance để kiểm tra.
-+ **"VPC On-Prem"** mô phỏng môi trường truyền thống như nhà máy hoặc trung tâm dữ liệu của công ty. Một EC2 Instance chạy phần mềm StrongSwan VPN đã được triển khai trong "VPC On-prem" và được cấu hình tự động để thiết lập đường hầm VPN Site-to-Site với AWS Transit Gateway. VPN này mô phỏng kết nối từ một vị trí tại TTDL (on-prem) với AWS cloud. Để giảm thiểu chi phí, chỉ một phiên bản VPN được cung cấp để hỗ trợ workshop này. Khi lập kế hoạch kết nối VPN cho production workloads của bạn, AWS khuyên bạn nên sử dụng nhiều thiết bị VPN để có tính sẵn sàng cao.
+Trong workshop này, dự án Lexi được xem xét như một ứng dụng full-stack.
++ **`lexi-be`** đại diện cho tầng backend được triển khai bằng AWS SAM.
++ **`lexi-fe`** đại diện cho tầng frontend được xây dựng bằng Next.js và React.
++ Luồng tích hợp bắt đầu từ giao diện người dùng, đi qua API Gateway, rồi đến Lambda và DynamoDB thông qua cơ chế xác thực.
 
-![overview](/images/5-Workshop/5.1-Workshop-overview/diagram1.png)
+Workshop này được dùng để giải thích cách dự án được ghép nối trong quá trình thực tập và vì sao các dịch vụ AWS được chọn là phù hợp cho một sản phẩm nhỏ nhưng thực tế.
+
+Báo cáo không cần thêm sơ đồ riêng ở đây vì trọng tâm là luồng tích hợp giữa backend và frontend.

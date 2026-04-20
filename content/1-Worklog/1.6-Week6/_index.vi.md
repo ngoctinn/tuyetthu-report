@@ -11,48 +11,29 @@ pre: " <b> 1.6. </b> "
 
 
 ### Mục tiêu tuần 6:
-
-* Kết nối, làm quen với các thành viên trong First Cloud Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Kiểm thử end-to-end các luồng chính của Lexi đã triển khai.
+* Tinh chỉnh backend, frontend và xử lý các lỗi phát sinh.
+* Hoàn thiện tài liệu kỹ thuật và ghi chú kiểm thử.
 
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | - Chạy kiểm thử end-to-end cho các luồng chính <br> - Theo dõi log và phản hồi hệ thống                                                                  | 13/04/2026   | 13/04/2026      |
+| 3   | - Sửa các lỗi API, state và validation phát sinh trong quá trình kiểm thử                                                                             | 14/04/2026   | 14/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| 4   | - Kiểm tra lại luồng dữ liệu và quyền truy cập <br> - Tối ưu phản hồi của một số API                                                                    | 15/04/2026   | 15/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| 5   | - Chạy lại các luồng sau khi sửa <br> - So sánh kết quả trước và sau khi tinh chỉnh                                                                      | 16/04/2026   | 16/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| 6   | - Tổng hợp các issues còn lại <br> - Cập nhật tài liệu và ghi chú kỹ thuật cho các tuần sau                                                               | 17/04/2026   | 17/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 
 
 ### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Xác nhận được các luồng chính của Lexi hoạt động ổn định hơn sau khi kiểm thử.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+* Sửa được một số lỗi liên quan đến API, dữ liệu và trạng thái giao diện.
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+* Có thêm ghi chú rõ ràng về các vấn đề kỹ thuật còn cần theo dõi ở tuần sau.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+* Nắm được cách đối chiếu kết quả kiểm thử trước và sau khi tinh chỉnh.
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
+* Tạo được nền tảng vững hơn để bước sang giai đoạn hoàn thiện sản phẩm.
 
 

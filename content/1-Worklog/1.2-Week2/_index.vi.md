@@ -12,48 +12,30 @@ pre: " <b> 1.2. </b> "
 
 ### Mục tiêu tuần 2:
 
-* Kết nối, làm quen với các thành viên trong First Cloud Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Củng cố nền tảng AWS và các công cụ làm việc cần dùng cho project.
+* Hiểu cách backend, frontend và report của Lexi liên kết với nhau.
+* Chuẩn bị kiến thức và ghi chú để bước sang giai đoạn tham gia dự án từ tuần 3.
 
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | - Đọc cấu trúc source code backend <br>&emsp; + Handlers <br>&emsp; + Repositories <br>&emsp; + Use cases <br> - Ghi chú luồng xử lý dữ liệu cơ bản                                               | 16/03/2026   | 16/03/2026      |
+| 3   | - Đọc cấu trúc source code frontend <br>&emsp; + App router <br>&emsp; + Components <br>&emsp; + Providers <br> - Xác định cách frontend gọi backend                                         | 17/03/2026   | 17/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| 4   | - Đọc cấu trúc report site <br>&emsp; + Worklog <br>&emsp; + Workshop <br>&emsp; + Theme / layout <br> - Ghi chú quy ước viết nội dung và liên kết nội bộ                                      | 18/03/2026   | 18/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| 5   | - Tìm hiểu các dịch vụ AWS chính mà dự án đang sử dụng <br>&emsp; + Cognito <br>&emsp; + DynamoDB <br>&emsp; + API Gateway <br>&emsp; + Lambda                                                 | 19/03/2026   | 19/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| 6   | - Tổng hợp tài liệu đã đọc <br> - Vẽ lại sơ đồ tổng quan của hệ thống <br> - Chuẩn bị ghi chú cho giai đoạn bắt đầu tham gia project thực tế                                                   | 20/03/2026   | 20/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
 
 
 ### Kết quả đạt được tuần 2:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Hiểu rõ hơn vai trò của từng phần trong hệ thống Lexi và cách các phần này liên kết với nhau.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+* Biết được cách tổ chức code của backend, frontend và report site, từ đó đọc tài liệu và source code hiệu quả hơn.
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+* Nắm được các dịch vụ AWS cốt lõi mà dự án sẽ dùng trong các tuần tiếp theo.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+* Có thể mô tả lại luồng tích hợp giữa các thành phần chính của hệ thống ở mức tổng quan.
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
+* Chuẩn bị được nền tảng kiến thức và tài liệu cần thiết để bước sang giai đoạn triển khai thực tế.
 
 

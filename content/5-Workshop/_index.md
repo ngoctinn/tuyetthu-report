@@ -9,23 +9,28 @@ pre: " <b> 5. </b> "
 ⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
 {{% /notice %}}
 
-# Secure Hybrid Access to S3 using VPC Endpoints
+# Building and Integrating the Lexi Platform
 
 #### Overview
 
-**AWS PrivateLink** provides private connectivity to AWS services from VPCs and your on-premises networks, without exposing your traffic to the Public Internet.
+This workshop documents the hands-on work done while building the Lexi internship project. The goal is to connect the backend and frontend components, verify the AWS serverless foundation, and make sure the application flow works end to end.
 
-In this lab, you will learn how to create, configure, and test VPC endpoints that enable your workloads to reach AWS services without traversing the Public Internet.
+The workshop focuses on the main parts of Lexi:
+- `lexi-be` as the AWS SAM backend
+- `lexi-fe` as the Next.js frontend
+- Amazon Cognito for authentication
+- DynamoDB for profile data
+- API Gateway and Lambda for backend access
 
-You will create two types of endpoints to access Amazon S3: a Gateway VPC endpoint, and an Interface VPC endpoint. These two types of VPC endpoints offer different benefits depending on if you are accessing Amazon S3 from the cloud or your on-premises location
-+ **Gateway** - Create a gateway endpoint to send traffic to Amazon S3 or DynamoDB using private IP addresses.You route traffic from your VPC to the gateway endpoint using route tables.
-+ **Interface** - Create an interface endpoint to send traffic to endpoint services that use a Network Load Balancer to distribute traffic. Traffic destined for the endpoint service is resolved using DNS.
+During the workshop, the project is reviewed from the architecture level down to the implementation level so that the final application structure is easy to understand and explain in the report.
+
+This workshop is included as a supporting AWS learning lab in the internship report. It helps reinforce core AWS networking and security concepts that were useful while working on the Lexi project.
 
 #### Content
 
 1. [Workshop overview](5.1-Workshop-overview)
-2. [Prerequiste](5.2-Prerequiste/)
-3. [Access S3 from VPC](5.3-S3-vpc/)
-4. [Access S3 from On-premises](5.4-S3-onprem/)
-5. [VPC Endpoint Policies (Bonus)](5.5-Policy/)
-6. [Clean up](5.6-Cleanup/)
+2. [Project setup](5.2-Prerequiste/)
+3. [Backend architecture](5.3-S3-vpc/)
+4. [Frontend integration](5.4-S3-onprem/)
+5. [Authentication and data access](5.5-Policy/)
+6. [Cleanup and report notes](5.6-Cleanup/)

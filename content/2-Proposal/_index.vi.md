@@ -9,100 +9,97 @@ pre: " <b> 2. </b> "
 ⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
 {{% /notice %}}
 
-Tại phần này, bạn cần tóm tắt các nội dung trong workshop mà bạn **dự tính** sẽ làm.
+Tại phần này, bạn cần tóm tắt dự án thực tế mà bạn **dự tính** sẽ phát triển trong thời gian thực tập.
 
-# IoT Weather Platform for Lab Research  
-## Giải pháp AWS Serverless hợp nhất cho giám sát thời tiết thời gian thực  
+# Nền tảng Lexi
+## Ứng dụng luyện nói tiếng Anh với AI và flashcard
 
-### 1. Tóm tắt điều hành  
-IoT Weather Platform được thiết kế dành cho nhóm *ITea Lab* tại TP. Hồ Chí Minh nhằm nâng cao khả năng thu thập và phân tích dữ liệu thời tiết. Nền tảng hỗ trợ tối đa 5 trạm thời tiết, có khả năng mở rộng lên 10–15 trạm, sử dụng thiết bị biên Raspberry Pi kết hợp cảm biến ESP32 để truyền dữ liệu qua MQTT. Nền tảng tận dụng các dịch vụ AWS Serverless để cung cấp giám sát thời gian thực, phân tích dự đoán và tiết kiệm chi phí, với quyền truy cập giới hạn cho 5 thành viên phòng lab thông qua Amazon Cognito.  
+### 1. Tóm tắt điều hành
+Lexi là dự án thực tế được phát triển trong kỳ thực tập. Đây là một ứng dụng web hỗ trợ người học luyện nói tiếng Anh với sự trợ giúp của AI, đồng thời quản lý quá trình học thông qua flashcard và hồ sơ người dùng. Hệ thống được chia thành hai phần chính: `lexi-be` là backend serverless trên AWS và `lexi-fe` là frontend Next.js. Backend xử lý xác thực, dữ liệu hồ sơ và các API ứng dụng bằng các dịch vụ AWS, còn frontend cung cấp giao diện thân thiện cho người học.
 
-### 2. Tuyên bố vấn đề  
+### 2. Tuyên bố vấn đề
 *Vấn đề hiện tại*  
-Các trạm thời tiết hiện tại yêu cầu thu thập dữ liệu thủ công, khó quản lý khi có nhiều trạm. Không có hệ thống tập trung cho dữ liệu hoặc phân tích thời gian thực, và các nền tảng bên thứ ba thường tốn kém và quá phức tạp.  
+Nhiều người học tiếng Anh gặp khó khăn trong việc luyện nói đều đặn vì thiếu một môi trường đơn giản để thực hành có hướng dẫn, theo dõi tiến độ và ôn lại từ vựng nhanh chóng. Các công cụ hiện có thường rời rạc, phức tạp hoặc không phù hợp với nhu cầu sử dụng hằng ngày của người mới học.
 
 *Giải pháp*  
-Nền tảng sử dụng AWS IoT Core để tiếp nhận dữ liệu MQTT, AWS Lambda và API Gateway để xử lý, Amazon S3 để lưu trữ (bao gồm data lake), và AWS Glue Crawlers cùng các tác vụ ETL để trích xuất, chuyển đổi, tải dữ liệu từ S3 data lake sang một S3 bucket khác để phân tích. AWS Amplify với Next.js cung cấp giao diện web, và Amazon Cognito đảm bảo quyền truy cập an toàn. Tương tự như Thingsboard và CoreIoT, người dùng có thể đăng ký thiết bị mới và quản lý kết nối, nhưng nền tảng này hoạt động ở quy mô nhỏ hơn và phục vụ mục đích sử dụng nội bộ. Các tính năng chính bao gồm bảng điều khiển thời gian thực, phân tích xu hướng và chi phí vận hành thấp.  
+Lexi cung cấp trải nghiệm học tập tập trung, kết hợp luyện nói với hỗ trợ AI, flashcard và giao diện quản lý dễ sử dụng. Backend được xây dựng bằng AWS SAM và Python, sử dụng Amazon API Gateway, AWS Lambda, Amazon Cognito và DynamoDB cho xác thực và quản lý hồ sơ. Frontend được xây dựng bằng Next.js và React, giúp người dùng truy cập các tính năng học tập thông qua giao diện đơn giản và rõ ràng. Cách tách lớp này giúp hệ thống dễ mở rộng và bảo trì.
 
-*Lợi ích và hoàn vốn đầu tư (ROI)*  
-Giải pháp tạo nền tảng cơ bản để các thành viên phòng lab phát triển một nền tảng IoT lớn hơn, đồng thời cung cấp nguồn dữ liệu cho những người nghiên cứu AI phục vụ huấn luyện mô hình hoặc phân tích. Nền tảng giảm bớt báo cáo thủ công cho từng trạm thông qua hệ thống tập trung, đơn giản hóa quản lý và bảo trì, đồng thời cải thiện độ tin cậy dữ liệu. Chi phí hàng tháng ước tính 0,66 USD (theo AWS Pricing Calculator), tổng cộng 7,92 USD cho 12 tháng. Tất cả thiết bị IoT đã được trang bị từ hệ thống trạm thời tiết hiện tại, không phát sinh chi phí phát triển thêm. Thời gian hoàn vốn 6–12 tháng nhờ tiết kiệm đáng kể thời gian thao tác thủ công.  
+*Lợi ích và giá trị mang lại*  
+Lexi giúp người học luyện nói đều đặn hơn, ôn từ vựng nhanh hơn và quản lý việc học trong cùng một nơi. Với kỳ thực tập, dự án cũng thể hiện việc áp dụng thực tế kiến trúc serverless trên AWS, phát triển frontend hiện đại và tổ chức hệ thống rõ ràng giữa backend và frontend. Đây là một sản phẩm portfolio phù hợp vì được xây dựng từ đầu và có thể mở rộng thêm các tính năng học tập trong tương lai.
 
-### 3. Kiến trúc giải pháp  
-Nền tảng áp dụng kiến trúc AWS Serverless để quản lý dữ liệu từ 5 trạm dựa trên Raspberry Pi, có thể mở rộng lên 15 trạm. Dữ liệu được tiếp nhận qua AWS IoT Core, lưu trữ trong S3 data lake và xử lý bởi AWS Glue Crawlers và ETL jobs để chuyển đổi và tải vào một S3 bucket khác cho mục đích phân tích. Lambda và API Gateway xử lý bổ sung, trong khi Amplify với Next.js cung cấp bảng điều khiển được bảo mật bởi Cognito.  
+### 3. Kiến trúc giải pháp
+Nền tảng sử dụng backend AWS serverless cho logic xử lý chính và Next.js cho giao diện người dùng. Backend cung cấp các API liên quan đến hồ sơ và tính năng ứng dụng thông qua API Gateway và Lambda, lưu dữ liệu trong DynamoDB, và bảo vệ quyền truy cập bằng Amazon Cognito. Frontend gọi các API này để hiển thị trải nghiệm người dùng trên trình duyệt. Kiến trúc được mô tả như sau:
 
-![IoT Weather Station Architecture](/images/2-Proposal/edge_architecture.jpeg)
+![Kiến trúc backend Lexi](/images/2-Proposal/lexi_backend_architecture.png)
 
-![IoT Weather Platform Architecture](/images/2-Proposal/platform_architecture.jpeg)
+![Kiến trúc nền tảng Lexi](/images/2-Proposal/lexi_platform_architecture.png)
 
 *Dịch vụ AWS sử dụng*  
-- *AWS IoT Core*: Tiếp nhận dữ liệu MQTT từ 5 trạm, mở rộng lên 15.  
-- *AWS Lambda*: Xử lý dữ liệu và kích hoạt Glue jobs (2 hàm).  
-- *Amazon API Gateway*: Giao tiếp với ứng dụng web.  
-- *Amazon S3*: Lưu trữ dữ liệu thô (data lake) và dữ liệu đã xử lý (2 bucket).  
-- *AWS Glue*: Crawlers lập chỉ mục dữ liệu, ETL jobs chuyển đổi và tải dữ liệu.  
-- *AWS Amplify*: Lưu trữ giao diện web Next.js.  
-- *Amazon Cognito*: Quản lý quyền truy cập cho người dùng phòng lab.  
+- **Amazon API Gateway**: Expose các endpoint backend cho frontend.  
+- **AWS Lambda**: Chạy logic backend cho hồ sơ và các tính năng liên quan.  
+- **Amazon Cognito**: Xử lý xác thực và danh tính người dùng.  
+- **Amazon DynamoDB**: Lưu trữ dữ liệu ứng dụng phía backend.  
+- **AWS SAM**: Quản lý hạ tầng backend dưới dạng code.  
 
 *Thiết kế thành phần*  
-- *Thiết bị biên*: Raspberry Pi thu thập và lọc dữ liệu cảm biến, gửi tới IoT Core.  
-- *Tiếp nhận dữ liệu*: AWS IoT Core nhận tin nhắn MQTT từ thiết bị biên.  
-- *Lưu trữ dữ liệu*: Dữ liệu thô lưu trong S3 data lake; dữ liệu đã xử lý lưu ở một S3 bucket khác.  
-- *Xử lý dữ liệu*: AWS Glue Crawlers lập chỉ mục dữ liệu; ETL jobs chuyển đổi để phân tích.  
-- *Giao diện web*: AWS Amplify lưu trữ ứng dụng Next.js cho bảng điều khiển và phân tích thời gian thực.  
-- *Quản lý người dùng*: Amazon Cognito giới hạn 5 tài khoản hoạt động.  
+- **Frontend**: `lexi-fe` cung cấp giao diện web bằng Next.js và React.  
+- **Backend API**: `lexi-be` phục vụ các API của hồ sơ và ứng dụng.  
+- **Xác thực**: Amazon Cognito quản lý đăng nhập và quyền truy cập an toàn.  
+- **Lưu trữ dữ liệu**: DynamoDB lưu dữ liệu liên quan đến người dùng và ứng dụng.  
+- **Mô hình triển khai**: Backend được tổ chức thành các tài nguyên AWS serverless, frontend là một ứng dụng web tách riêng.
 
-### 4. Triển khai kỹ thuật  
+### 4. Triển khai kỹ thuật
 *Các giai đoạn triển khai*  
-Dự án gồm 2 phần — thiết lập trạm thời tiết biên và xây dựng nền tảng thời tiết — mỗi phần trải qua 4 giai đoạn:  
-1. *Nghiên cứu và vẽ kiến trúc*: Nghiên cứu Raspberry Pi với cảm biến ESP32 và thiết kế kiến trúc AWS Serverless (1 tháng trước kỳ thực tập).  
-2. *Tính toán chi phí và kiểm tra tính khả thi*: Sử dụng AWS Pricing Calculator để ước tính và điều chỉnh (Tháng 1).  
-3. *Điều chỉnh kiến trúc để tối ưu chi phí/giải pháp*: Tinh chỉnh (ví dụ tối ưu Lambda với Next.js) để đảm bảo hiệu quả (Tháng 2).  
-4. *Phát triển, kiểm thử, triển khai*: Lập trình Raspberry Pi, AWS services với CDK/SDK và ứng dụng Next.js, sau đó kiểm thử và đưa vào vận hành (Tháng 2–3).  
+Dự án được phát triển theo từng bước nhỏ, thực tế để backend và frontend đi cùng nhau:
+1. Xác định phạm vi và kiến trúc dự án: làm rõ các tính năng học tập cốt lõi và cách tách giữa `lexi-be` và `lexi-fe`.  
+2. Xây dựng nền tảng backend: tạo dự án SAM, cấu hình xác thực, cơ sở dữ liệu và API hồ sơ.  
+3. Xây dựng nền tảng frontend: tạo cấu trúc ứng dụng Next.js, các trang và component dùng lại.  
+4. Tích hợp và kiểm thử: kết nối frontend với backend, xác minh xác thực và test các luồng chính.  
 
 *Yêu cầu kỹ thuật*  
-- *Trạm thời tiết biên*: Cảm biến (nhiệt độ, độ ẩm, lượng mưa, tốc độ gió), vi điều khiển ESP32, Raspberry Pi làm thiết bị biên. Raspberry Pi chạy Raspbian, sử dụng Docker để lọc dữ liệu và gửi 1 MB/ngày/trạm qua MQTT qua Wi-Fi.  
-- *Nền tảng thời tiết*: Kiến thức thực tế về AWS Amplify (lưu trữ Next.js), Lambda (giảm thiểu do Next.js xử lý), AWS Glue (ETL), S3 (2 bucket), IoT Core (gateway và rules), và Cognito (5 người dùng). Sử dụng AWS CDK/SDK để lập trình (ví dụ IoT Core rules tới S3). Next.js giúp giảm tải Lambda cho ứng dụng web fullstack.  
+- Backend: AWS SAM, Python, API Gateway, Lambda, Cognito và DynamoDB.  
+- Frontend: Next.js, React, TypeScript và tích hợp AWS Amplify khi cần.  
+- Cấu trúc code: phân tách rõ giữa application, domain, infrastructure và interface ở backend.  
+- Trải nghiệm người dùng: giao diện đơn giản, dễ hiểu cho quy trình học tiếng Anh.
 
-### 5. Lộ trình & Mốc triển khai  
-- *Trước thực tập (Tháng 0)*: 1 tháng lên kế hoạch và đánh giá trạm cũ.  
-- *Thực tập (Tháng 1–3)*:  
-    - Tháng 1: Học AWS và nâng cấp phần cứng.  
-    - Tháng 2: Thiết kế và điều chỉnh kiến trúc.  
-    - Tháng 3: Triển khai, kiểm thử, đưa vào sử dụng.  
-- *Sau triển khai*: Nghiên cứu thêm trong vòng 1 năm.  
+### 5. Lộ trình & Mốc triển khai
+- Trước thực tập: rà soát ý tưởng và xác định kiến trúc cơ bản.  
+- Tuần 1-2: tìm hiểu stack, thiết lập repository và thống nhất nền tảng backend/frontend.  
+- Tuần 3-6: triển khai các API backend chính, các trang frontend và luồng dữ liệu.  
+- Tuần 7-8: kiểm thử, hoàn thiện và chuẩn bị báo cáo.
 
-### 6. Ước tính ngân sách  
-Có thể xem chi phí trên [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=621f38b12a1ef026842ba2ddfe46ff936ed4ab01)  
-Hoặc tải [tệp ước tính ngân sách](../attachments/budget_estimation.pdf).  
+### 6. Ước tính ngân sách
+Dự án được thiết kế để giữ chi phí hạ tầng ở mức thấp nhờ sử dụng các dịch vụ serverless và số lượng tài nguyên quản lý nhỏ.
 
 *Chi phí hạ tầng*  
-- AWS Lambda: 0,00 USD/tháng (1.000 request, 512 MB lưu trữ).  
-- S3 Standard: 0,15 USD/tháng (6 GB, 2.100 request, 1 GB quét).  
-- Truyền dữ liệu: 0,02 USD/tháng (1 GB vào, 1 GB ra).  
-- AWS Amplify: 0,35 USD/tháng (256 MB, request 500 ms).  
-- Amazon API Gateway: 0,01 USD/tháng (2.000 request).  
-- AWS Glue ETL Jobs: 0,02 USD/tháng (2 DPU).  
-- AWS Glue Crawlers: 0,07 USD/tháng (1 crawler).  
-- MQTT (IoT Core): 0,08 USD/tháng (5 thiết bị, 45.000 tin nhắn).  
+- **AWS Lambda**: chi phí thấp vì chỉ chạy cho một số hàm backend.  
+- **Amazon API Gateway**: số lượng request nhỏ cho các API của ứng dụng.  
+- **Amazon Cognito**: xác thực cho người dùng cuối.  
+- **Amazon DynamoDB**: lưu trữ nhẹ cho dữ liệu ứng dụng.  
+- **Hosting frontend**: chi phí phụ thuộc nền tảng triển khai Next.js được chọn.  
 
-*Tổng*: 0,7 USD/tháng, 8,40 USD/12 tháng  
-- *Phần cứng*: 265 USD một lần (Raspberry Pi 5 và cảm biến).  
+Tổng chi phí dự kiến thấp vì backend chỉ phục vụ phạm vi dự án nhỏ và không cần máy chủ chạy liên tục.
 
-### 7. Đánh giá rủi ro  
+- **Chi phí phát triển**: chủ yếu là thời gian triển khai và kiểm thử của thực tập sinh.
+
+### 7. Đánh giá rủi ro
 *Ma trận rủi ro*  
-- Mất mạng: Ảnh hưởng trung bình, xác suất trung bình.  
-- Hỏng cảm biến: Ảnh hưởng cao, xác suất thấp.  
-- Vượt ngân sách: Ảnh hưởng trung bình, xác suất thấp.  
+- Thay đổi phạm vi tính năng: ảnh hưởng trung bình, xác suất trung bình.  
+- Lỗi tích hợp giữa frontend và backend: ảnh hưởng cao, xác suất trung bình.  
+- Không khớp giữa xác thực và mô hình dữ liệu: ảnh hưởng trung bình, xác suất thấp.  
 
 *Chiến lược giảm thiểu*  
-- Mạng: Lưu trữ cục bộ trên Raspberry Pi với Docker.  
-- Cảm biến: Kiểm tra định kỳ, dự phòng linh kiện.  
-- Chi phí: Cảnh báo ngân sách AWS, tối ưu dịch vụ.  
+- Giữ phạm vi dự án nhỏ và tập trung vào các tính năng cốt lõi.  
+- Kiểm thử sớm hợp đồng API giữa `lexi-be` và `lexi-fe`.  
+- Dùng mô hình dữ liệu rõ ràng và luồng xác thực đơn giản.  
 
 *Kế hoạch dự phòng*  
-- Quay lại thu thập thủ công nếu AWS gặp sự cố.  
-- Sử dụng CloudFormation để khôi phục cấu hình liên quan đến chi phí.  
+- Nếu một tính năng quá lớn, tạm hoãn và giữ MVP ổn định.  
+- Nếu tích hợp lỗi, kiểm thử backend API độc lập trước để cô lập nguyên nhân.
 
-### 8. Kết quả kỳ vọng  
-*Cải tiến kỹ thuật*: Dữ liệu và phân tích thời gian thực thay thế quy trình thủ công. Có thể mở rộng tới 10–15 trạm.  
-*Giá trị dài hạn*: Nền tảng dữ liệu 1 năm cho nghiên cứu AI, có thể tái sử dụng cho các dự án tương lai.
+### 8. Kết quả kỳ vọng
+*Cải tiến kỹ thuật*:  
+Dự án tạo ra một nền tảng học tiếng Anh hoạt động được với backend serverless và frontend hiện đại. Dự án thể hiện việc sử dụng AWS thực tế và cấu trúc full-stack rõ ràng.  
+
+*Giá trị dài hạn*  
+Lexi có thể được mở rộng thêm các bài luyện nói, flashcard và luồng học có hỗ trợ AI sau kỳ thực tập.

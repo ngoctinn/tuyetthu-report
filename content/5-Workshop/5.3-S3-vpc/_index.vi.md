@@ -1,18 +1,21 @@
 ---
-title : "Truy cập S3 từ VPC"
+title : "Kiến trúc và triển khai backend"
 date : 2024-01-01 
-weight : 3
+weight : 3 
 chapter : false
 pre : " <b> 5.3. </b> "
 ---
 
-#### Sử dụng Gateway endpoint
+#### Tổng quan backend Lexi
+Backend của Lexi chịu trách nhiệm cho xác thực, dữ liệu hồ sơ và truy cập API. Phần này được tổ chức bằng AWS SAM và bao gồm:
+- Mô-đun cơ sở dữ liệu cho DynamoDB.
+- Mô-đun auth cho Amazon Cognito.
+- API Gateway trung tâm.
+- Các Lambda function cho `GET /profile` và `PATCH /profile`.
 
-Trong phần này, bạn sẽ tạo một Gateway endpoint để truy cập Amazon S3 từ một EC2 instance. Gateway endpoint sẽ cho phép tải một object lên S3 bucket mà không cần sử dụng Internet Công cộng. Để tạo endpoint, bạn phải chỉ định VPC mà bạn muốn tạo endpoint và dịch vụ (trong trường hợp này là S3) mà bạn muốn thiết lập kết nối.
-
-![overview](/images/5-Workshop/5.3-S3-vpc/diagram2.png)
+Backend cung cấp một API rõ ràng để frontend Next.js có thể sử dụng mà không cần biết chi tiết triển khai bên trong.
 
 #### Nội dung
 
-- [Tạo gateway endpoint](3.1-create-gwe/)
-- [Test gateway endpoint](3.2-test-gwe/)
+- [Triển khai backend stack](5.3.1-create-gwe/)
+- [Kiểm thử backend API](5.3.2-test-gwe/)

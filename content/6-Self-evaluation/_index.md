@@ -10,30 +10,29 @@ pre: " <b> 6. </b> "
 ⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
 {{% /notice %}}
 
-During my internship at **[Company/Organization Name]** from **[start date]** to **[end date]**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **[briefly describe the main project or task]**, through which I improved my skills in **[list skills: programming, analysis, reporting, communication, etc.]**.  
+During my internship at **Amazon Web Services Vietnam Co., Ltd.** from **09/03/2026** to **02/05/2026**, I had the opportunity to learn, practice, and apply classroom knowledge in a real working environment. I participated in the Lexi project, which helped me improve my skills in backend development, frontend integration, documentation, and problem solving.
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+Throughout the internship, I tried to complete assigned tasks on time, follow workplace rules, and communicate actively with my mentor and teammates to make sure my work stayed aligned with the project goals.
 
-To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
+To reflect on my internship period objectively, I evaluated myself based on the criteria below:
 
 | No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
 | --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
-| 1   | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, proficiency with tools, work quality | ✅    | ☐    | ☐       |
-| 2   | **Ability to learn**                | Ability to absorb new knowledge and learn quickly                                                | ☐    | ✅    | ☐       |
-| 3   | **Proactiveness**                   | Taking initiative, seeking out tasks without waiting for instructions                            | ✅    | ☐    | ☐       |
-| 4   | **Sense of responsibility**         | Completing tasks on time and ensuring quality                                                    | ✅    | ☐    | ☐       |
-| 5   | **Discipline**                      | Adhering to schedules, rules, and work processes                                                 | ☐    | ☐    | ✅       |
-| 6   | **Progressive mindset**             | Willingness to receive feedback and improve oneself                                              | ☐    | ✅    | ☐       |
-| 7   | **Communication**                   | Presenting ideas and reporting work clearly                                                      | ☐    | ✅    | ☐       |
-| 8   | **Teamwork**                        | Working effectively with colleagues and participating in teams                                   | ✅    | ☐    | ☐       |
-| 9   | **Professional conduct**            | Respecting colleagues, partners, and the work environment                                        | ✅    | ☐    | ☐       |
-| 10  | **Problem-solving skills**          | Identifying problems, proposing solutions, and showing creativity                                | ☐    | ✅    | ☐       |
-| 11  | **Contribution to project/team**    | Work effectiveness, innovative ideas, recognition from the team                                  | ✅    | ☐    | ☐       |
+| 1   | **Professional knowledge & skills** | Understanding of the stack, applying knowledge in practice, quality of work, and tool usage     | ✅    | ☐    | ☐       |
+| 2   | **Ability to learn**                | Ability to absorb new knowledge, adapt quickly, and improve through feedback                    | ✅    | ☐    | ☐       |
+| 3   | **Proactiveness**                   | Taking initiative, asking questions, and seeking tasks without waiting passively                | ✅    | ☐    | ☐       |
+| 4   | **Sense of responsibility**         | Completing tasks on time, keeping commitments, and paying attention to quality                  | ✅    | ☐    | ☐       |
+| 5   | **Discipline**                      | Following schedules, rules, and working processes consistently                                   | ☐    | ✅    | ☐       |
+| 6   | **Progressive mindset**             | Willingness to receive feedback and refine work based on suggestions                            | ✅    | ☐    | ☐       |
+| 7   | **Communication**                   | Reporting progress clearly and communicating with the team when facing issues                   | ☐    | ✅    | ☐       |
+| 8   | **Teamwork**                        | Coordinating well with teammates and contributing to shared goals                                | ✅    | ☐    | ☐       |
+| 9   | **Professional conduct**            | Respecting colleagues, maintaining a professional attitude, and working responsibly             | ✅    | ☐    | ☐       |
+| 10  | **Problem-solving skills**          | Identifying issues, proposing practical solutions, and debugging with a structured approach     | ☐    | ✅    | ☐       |
+| 11  | **Contribution to project/team**    | Helping the project move forward through implementation, documentation, and support             | ✅    | ☐    | ☐       |
 | 12  | **Overall**                         | General evaluation of the entire internship period                                               | ✅    | ☐    | ☐       |
 
 ### Needs Improvement
 
-* Strengthen discipline and strictly comply with the rules and regulations of the company or any organization  
-* Improve problem-solving thinking  
-* Enhance communication skills in both daily interactions and professional contexts, including handling situations effectively
+* Strengthen discipline further to keep an even more consistent working rhythm.
+* Improve problem-solving speed when facing unfamiliar issues.
+* Communicate progress and blockers more proactively in day-to-day work.

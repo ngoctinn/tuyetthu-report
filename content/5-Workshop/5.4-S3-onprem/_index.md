@@ -1,20 +1,23 @@
 ---
-title : "Access S3 from on-premises"
-date : 2024-01-01
-weight : 4
+title : "Frontend integration"
+date : 2024-01-01 
+weight : 4 
 chapter : false
 pre : " <b> 5.4. </b> "
 ---
 
-#### Overview
+#### Lexi frontend overview
+The frontend part of Lexi is built with Next.js and React. It consumes the backend API, handles the user interface, and presents learning features in a simple layout.
 
-+ In this section, you will create an Interface endpoint to access Amazon S3 from a simulated on-premises environment. The Interface endpoint will allow you to route to Amazon S3 over a VPN connection from your simulated on-premises environment.
+The frontend is responsible for:
+- Loading the backend outputs from environment variables.
+- Handling user authentication.
+- Displaying the learner dashboard and profile information.
+- Sending updates back to the backend.
 
-+ Why using **Interface endpoint**: 
-    + Gateway endpoints only work with resources running in the VPC where they are created. Interface endpoints work with resources running in VPC, and also resources running in on-premises environments. Connectivty from your on-premises environment to the cloud can be provided by AWS Site-to-Site VPN or AWS Direct Connect.
-    + Interface endpoints allow you to connect to services powered by AWS PrivateLink. These services include some AWS services, services hosted by other AWS customers and partners in their own VPCs (referred to as PrivateLink Endpoint Services), and supported AWS Marketplace Partner services. For this workshop, we will focus on connecting to Amazon S3.
+#### Content
 
-![Interface endpoint architecture](/images/5-Workshop/5.4-S3-onprem/diagram3.png)
-
-
-
+- [Prepare the frontend environment](5.4.1-prepare/)
+- [Build authentication and layout](5.4.2-create-interface-enpoint/)
+- [Test frontend to API flow](5.4.3-test-endpoint/)
+- [End-to-end browser check](5.4.4-dns-simulation/)

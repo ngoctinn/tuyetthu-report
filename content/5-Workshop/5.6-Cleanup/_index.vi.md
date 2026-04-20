@@ -1,37 +1,21 @@
 ---
-title : "Dọn dẹp tài nguyên"
-date : 2024-01-01
-weight : 6
+title : "Dọn dẹp và bàn giao"
+date : 2024-01-01 
+weight : 6 
 chapter : false
 pre : " <b> 5.6. </b> "
 ---
 
-#### Dọn dẹp tài nguyên
+Xin chúc mừng bạn đã hoàn thành workshop cho Lexi.
 
-Xin chúc mừng bạn đã hoàn thành xong lab này!
-Trong lab này, bạn đã học về các mô hình kiến trúc để truy cập Amazon S3 mà không sử dụng Public Internet.
+Workshop này đã cho thấy cách backend, frontend và lớp kiểm soát truy cập kết hợp với nhau để tạo thành một ứng dụng full-stack hoạt động được.
 
-+ Bằng cách tạo Gateway endpoint, bạn đã cho phép giao tiếp trực tiếp giữa các tài nguyên EC2 và Amazon S3, mà không đi qua Internet Gateway.
-Bằng cách tạo Interface endpoint, bạn đã mở rộng kết nối S3 đến các tài nguyên chạy trên trung tâm dữ liệu trên chỗ của bạn thông qua AWS Site-to-Site VPN hoặc Direct Connect.
+#### Các bước dọn dẹp
+1. Dừng các development server của frontend và backend.
+2. Xóa các build output tạm thời như `.next` và `.aws-sam` nếu không còn dùng nữa.
+3. Xóa dữ liệu test đã tạo trong quá trình kiểm thử API.
+4. Xóa các stack hoặc tài nguyên tạm thời nếu đã tạo cho workshop.
+5. Chỉ giữ lại những tài nguyên cần thiết cho báo cáo cuối cùng và các buổi demo sau này.
 
-#### Dọn dẹp
-1. Điều hướng đến Hosted Zones trên phía trái của bảng điều khiển Route 53. Nhấp vào tên của  s3.us-east-1.amazonaws.com zone. Nhấp vào Delete và xác nhận việc xóa bằng cách nhập từ khóa "delete".
-
-![hosted zone](/images/5-Workshop/5.6-Cleanup/delete-zone.png)
-
-2. Disassociate Route 53 Resolver Rule - myS3Rule from "VPC Onprem" and Delete it. 
-
-![hosted zone](/images/5-Workshop/5.6-Cleanup/vpc.png)
-
-4.Mở console của CloudFormation và xóa hai stack CloudFormation mà bạn đã tạo cho bài thực hành này:
-+ PLOnpremSetup
-+ PLCloudSetup
-
-![delete stack](/images/5-Workshop/5.6-Cleanup/delete-stack.png)
-
-5. Xóa các S3 bucket
-
-+ Mở bảng điều khiển S3
-+ Chọn bucket chúng ta đã tạo cho lab, nhấp chuột và xác nhận là empty. Nhấp Delete và xác nhận delete.
-+ 
-![delete s3](/images/5-Workshop/5.6-Cleanup/delete-s3.png)
+#### Ghi chú cuối
+Sau khi dọn dẹp, dự án đã sẵn sàng cho phần tài liệu, báo cáo và những cải tiến nhỏ tiếp theo nếu cần.

@@ -10,30 +10,24 @@ pre: " <b> 1. </b> "
 ⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
 {{% /notice %}}
 
-**On this page**, you will need to introduce your worklog. **How** did you complete it? How many weeks did you take to complete the program? **What** did you do in those weeks?
+**On this page**, introduce the worklog for the 8-week internship period from **09/03/2026 to 02/05/2026**. Summarize how the work progressed from onboarding to project completion.
 
-Typically, and as a standard, a worklog is carried out over about 3 months (throughout the internship period) with weekly contents as follows:
+The first two weeks focus on learning, getting familiar with the technology stack, and understanding the working process. From week 3 onward, the internship moves into the real project work for `lexi-be`, `lexi-fe`, and the `lexi-report` documentation. The early learning phase should mainly reference Cloud Journey materials.
 
-**Week 1:** [Getting familiar with AWS and basic AWS services](1.1-week1/)
+This section is organized week by week so each page can focus on one clear stage of the internship:
 
-**Week 2:** [Doing task A...](1.2-week2/)
+**Week 1:** [Onboarding and AWS basics](1.1-week1/)
 
-**Week 3:** [Doing task B...](1.3-week3/)
+**Week 2:** [AWS basics and environment setup](1.2-week2/)
 
-**Week 4:** [Doing task C...](1.4-week4/)
+**Week 3:** [Project kickoff and requirement study](1.3-week3/)
 
-**Week 5:** [Doing task D...](1.5-week5/)
+**Week 4:** [Architecture and initial setup](1.4-week4/)
 
-**Week 6:** [Doing task E...](1.6-week6/)
+**Week 5:** [Core implementation](1.5-week5/)
 
-**Week 7:** [Doing task G...](1.7-week7/)
+**Week 6:** [Integration and testing](1.6-week6/)
 
-**Week 8:** [Doing task H...](1.8-week8/)
+**Week 7:** [Refinement and fixes](1.7-week7/)
 
-**Week 9:** [Doing task I...](1.9-week9/)
-
-**Week 10:** [Doing task L...](1.10-week10/)
-
-**Week 11:** [Doing task M...](1.11-week11/)
-
-**Week 12:** [Doing task N...](1.12-week12/)
+**Week 8:** [Final review and cleanup](1.8-week8/)
