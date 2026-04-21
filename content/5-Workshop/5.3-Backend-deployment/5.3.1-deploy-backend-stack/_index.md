@@ -1,10 +1,12 @@
 ---
-title : "Deploy the Lexi backend"
-date : 2024-01-01 
+title : "Deploy the Lexi backend stack"
+date : 2026-04-21 
 weight : 1 
 chapter : false
 pre : " <b> 4.3.1 </b> "
 ---
+
+This step brings the Lexi backend online on AWS so the frontend can receive the outputs it needs.
 
 1. Open the `lexi-be` repository in the workspace.
 2. Build the backend stack with SAM.
@@ -24,4 +26,4 @@ sam deploy --guided
 6. Save the outputs, especially the API URL, UserPoolId, and UserPoolClientId, because they are needed by the frontend.
 
 #### Section summary
-This step establishes the backend foundation for Lexi and prepares the values that the frontend will use during integration.
+This step establishes the backend foundation for Lexi and prepares the values that the frontend will use during real integration.

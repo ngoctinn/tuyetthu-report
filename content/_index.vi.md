@@ -1,6 +1,6 @@
 ---
 title: "Báo cáo thực tập"
-date: 2024-01-01
+date: 2026-04-21
 weight: 1
 chapter: false
 ---
@@ -32,7 +32,7 @@ chapter: false
 ### Nội dung báo cáo
 
 1.  [Worklog](1-Worklog/)
-2.  [Proposal](2-Proposal/)
+2.  [Kết quả triển khai](2-Proposal/)
 3.  [Các events đã tham gia](4-EventParticipated/)
 4.  [Workshop](5-Workshop/)
 5.  [Tự đánh giá](6-Self-evaluation/)

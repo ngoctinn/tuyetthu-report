@@ -1,12 +1,12 @@
 ---
-title : "Access control and policy"
-date : 2024-01-01 
+title : "Authentication and policy in Lexi"
+date : 2026-04-21 
 weight : 5 
 chapter : false
 pre : " <b> 4.5. </b> "
 ---
 
-Lexi uses multiple access-control layers to keep the application safe and simple to maintain.
+These access-control layers protect the full Lexi application flow, ensuring that only authenticated users reach the private area and that the backend receives only the permissions it needs.
 
 - **Amazon Cognito** protects the application and identifies the user.
 - **API Gateway** uses the Cognito authorizer to accept only valid requests.

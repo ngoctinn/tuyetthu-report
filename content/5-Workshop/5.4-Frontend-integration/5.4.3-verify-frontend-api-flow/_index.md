@@ -1,6 +1,6 @@
 ---
-title : "Test frontend to API flow"
-date : 2024-01-01 
+title : "Verify the Lexi frontend to API flow"
+date : 2026-04-21 
 weight : 3 
 chapter : false
 pre : " <b> 4.4.3 </b> "

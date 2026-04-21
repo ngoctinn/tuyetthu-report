@@ -1,7 +1,7 @@
 ---
 title: "Worklog Tuần 4"
-date: 2024-01-01
-weight: 1
+date: 2026-03-30
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
@@ -18,7 +18,7 @@ pre: " <b> 1.4. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Đọc template SAM và cách tổ chức module hạ tầng <br> - Xác định các resource cần có cho backend                                                         | 30/03/2026   | 30/03/2026      |
+| 2   | - Đọc template SAM và cách tổ chức module hạ tầng <br> - Xác định các resource cần có cho backend                                                         | 30/03/2026   | 30/03/2026      | - |
 | 3   | - Cấu hình DynamoDB table và các biến môi trường <br> - Rà soát IAM policy cho các hàm Lambda                                                        | 31/03/2026   | 31/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Điều chỉnh các handler cho module hồ sơ <br>&emsp; + Get profile <br>&emsp; + Update profile <br> - Kiểm tra luồng đọc ghi dữ liệu                          | 01/04/2026   | 01/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Chạy thử các API ở local <br> - Kiểm tra response, log và lỗi triển khai ban đầu                                                                      | 02/04/2026   | 02/04/2026      | <https://cloudjourney.awsstudygroup.com/> |

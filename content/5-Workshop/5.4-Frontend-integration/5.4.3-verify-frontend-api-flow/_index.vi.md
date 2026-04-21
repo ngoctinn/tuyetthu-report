@@ -1,6 +1,6 @@
 ---
-title : "Kiểm thử luồng frontend tới API"
-date : 2024-01-01 
+title : "Kiểm thử luồng frontend tới API của Lexi"
+date : 2026-04-21 
 weight : 3 
 chapter : false
 pre : " <b> 4.4.3 </b> "

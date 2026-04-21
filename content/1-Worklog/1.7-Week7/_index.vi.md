@@ -1,7 +1,7 @@
 ---
 title: "Worklog Tuần 7"
-date: 2024-01-01
-weight: 1
+date: 2026-04-20
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
@@ -18,7 +18,7 @@ pre: " <b> 1.7. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Rà soát các bug còn lại <br> - Kiểm tra chi tiết giao diện và nội dung các trang                                                                      | 20/04/2026   | 20/04/2026      |
+| 2   | - Rà soát các bug còn lại <br> - Kiểm tra chi tiết giao diện và nội dung các trang                                                                      | 20/04/2026   | 20/04/2026      | - |
 | 3   | - Tinh chỉnh bố cục responsive và các component chính <br> - Cải thiện trải nghiệm trên màn hình nhỏ                                                   | 21/04/2026   | 21/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Tối ưu thêm phần xử lý dữ liệu và kiểm tra validation <br> - Sửa các lỗi backend nhỏ còn tồn tại                                                   | 22/04/2026   | 22/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Cập nhật các trang report / workshop <br> - Rà soát nội dung và liên kết nội bộ                                                                     | 23/04/2026   | 23/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
@@ -35,6 +35,6 @@ pre: " <b> 1.7. </b> "
 
 * Có danh sách các việc còn lại cần xử lý ở tuần cuối để chốt sản phẩm.
 
-* Sẵn sàng chuyển sang giai đoạn tổng kết và cleanup.
+* Hệ thống và tài liệu đã ở trạng thái sẵn sàng để tổng kết và cleanup.
 
 

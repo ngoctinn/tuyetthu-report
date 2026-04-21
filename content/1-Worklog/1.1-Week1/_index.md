@@ -1,6 +1,6 @@
 ---
 title: "Week 1 Worklog"
-date: 2024-01-01
+date: 2026-03-09
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
@@ -19,7 +19,7 @@ pre: " <b> 1.1. </b> "
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Meet the mentor team <br> - Read the internship rules and expectations <br> - Confirm the 8-week worklog scope                                                                                      | 09/03/2026 | 09/03/2026      |
+| 2   | - Meet the mentor team <br> - Read the internship rules and expectations <br> - Confirm the 8-week worklog scope                                                                                      | 09/03/2026 | 09/03/2026      | - |
 | 3   | - Review the overall Lexi system structure <br>&emsp; + Lexi-BE <br>&emsp; + Lexi-FE <br>&emsp; + Lexi-Report <br> - Note the role of each part in the system                                          | 10/03/2026 | 10/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Set up the working environment <br>&emsp; + Python virtual environment <br>&emsp; + Node.js / pnpm <br>&emsp; + AWS SAM / Hugo <br> - Check the tools required for the project               | 11/03/2026 | 11/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Review the basic AWS services <br>&emsp; + Console <br>&emsp; + CLI <br>&emsp; + IAM <br>&emsp; + DynamoDB <br> - Map these services to the needs of the project                                 | 12/03/2026 | 12/03/2026      | <https://cloudjourney.awsstudygroup.com/> |

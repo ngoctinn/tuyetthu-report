@@ -1,7 +1,7 @@
 ---
 title: "Week 7 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-04-20
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
@@ -19,7 +19,7 @@ pre: " <b> 1.7. </b> "
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Review the remaining bugs <br> - Check the page content and layout details                                                                      | 20/04/2026 | 20/04/2026      |
+| 2   | - Review the remaining bugs <br> - Check the page content and layout details                                                                      | 20/04/2026 | 20/04/2026      | - |
 | 3   | - Refine the responsive layout and core components <br> - Improve the mobile experience                                                   | 21/04/2026 | 21/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Fine-tune validation and smaller backend issues <br> - Clean up remaining rough edges                                              | 22/04/2026 | 22/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Update the report/workshop pages <br> - Review the content and internal links                                                          | 23/04/2026 | 23/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
@@ -36,4 +36,4 @@ pre: " <b> 1.7. </b> "
 
 * A clear list of the remaining tasks was ready for the final week.
 
-* The project was ready to move into the final review and cleanup stage.
+* The system and documentation were ready for the final review and cleanup stage.

@@ -1,7 +1,7 @@
 ---
 title: "Week 3 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-03-23
+weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
@@ -18,7 +18,7 @@ pre: " <b> 1.3. </b> "
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Read the project requirements <br> - Identify the main features that need to be delivered <br> - Confirm the scope of the first implementation phase                                            | 23/03/2026 | 23/03/2026      |
+| 2   | - Read the project requirements <br> - Identify the main features that need to be delivered <br> - Confirm the scope of the first implementation phase                                            | 23/03/2026 | 23/03/2026      | - |
 | 3   | - Review the overall business flow <br>&emsp; + User authentication <br>&emsp; + Learner profile <br>&emsp; + Learning progress tracking <br> - Note the input and output data                      | 24/03/2026 | 24/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Sketch the solution architecture <br>&emsp; + Backend <br>&emsp; + Frontend <br>&emsp; + Report site <br> - Identify the AWS services that will be used                                        | 25/03/2026 | 25/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Review the repository and module structure <br>&emsp; + Handlers <br>&emsp; + Repositories <br>&emsp; + Components <br>&emsp; + Content pages                                                  | 26/03/2026 | 26/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
@@ -27,12 +27,12 @@ pre: " <b> 1.3. </b> "
 
 ### Week 3 Achievements:
 
-* Understood the core requirements of the Lexi project and the features that must be prioritized first.
+* Confirmed the core requirements of the Lexi project and the features that must be prioritized first.
 
-* Got a clearer picture of the overall system architecture, including backend, frontend, and report site.
+* Drafted a clearer picture of the overall system architecture, including backend, frontend, and report site.
 
 * Identified the main data groups and processing flows that will affect the later implementation weeks.
 
 * Built a backlog and a work plan for the implementation phase, which helped keep the following weeks focused.
 
-* Was ready to move into the stage of building the actual Lexi project components.
+* The backlog and scope were ready for the stage of building the actual Lexi project components.

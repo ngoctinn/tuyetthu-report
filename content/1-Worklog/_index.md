@@ -1,6 +1,6 @@
 ---
 title: "Worklog"
-date: 2024-01-01
+date: 2026-04-21
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
@@ -16,18 +16,18 @@ The first two weeks focus on learning, getting familiar with the technology stac
 
 This section is organized week by week so each page can focus on one clear stage of the internship:
 
-**Week 1:** [Onboarding and AWS basics](1.1-week1/)
+**Week 1:** [Onboarding and AWS basics](1.1-Week1/)
 
-**Week 2:** [AWS basics and environment setup](1.2-week2/)
+**Week 2:** [AWS basics and environment setup](1.2-Week2/)
 
-**Week 3:** [Project kickoff and requirement study](1.3-week3/)
+**Week 3:** [Project kickoff and requirement study](1.3-Week3/)
 
-**Week 4:** [Architecture and initial setup](1.4-week4/)
+**Week 4:** [Architecture and initial setup](1.4-Week4/)
 
-**Week 5:** [Core implementation](1.5-week5/)
+**Week 5:** [Core implementation](1.5-Week5/)
 
-**Week 6:** [Integration and testing](1.6-week6/)
+**Week 6:** [Integration and testing](1.6-Week6/)
 
-**Week 7:** [Refinement and fixes](1.7-week7/)
+**Week 7:** [Refinement and fixes](1.7-Week7/)
 
-**Week 8:** [Final review and cleanup](1.8-week8/)
+**Week 8:** [Final review and cleanup](1.8-Week8/)

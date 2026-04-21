@@ -1,13 +1,13 @@
 ---
 title : "Kiểm tra end-to-end trên trình duyệt"
-date : 2024-01-01 
+date : 2026-04-21 
 weight : 4 
 chapter : false
 pre : " <b> 4.4.4 </b> "
 ---
 
 #### Kiểm tra trình duyệt
-Bước frontend cuối cùng này kiểm tra toàn bộ hành trình người dùng ngay trên trình duyệt.
+Bước frontend cuối cùng này kiểm tra toàn bộ hành trình người dùng ngay trên trình duyệt và xác nhận trải nghiệm đã sẵn sàng để bàn giao.
 
 1. Mở ứng dụng trên trình duyệt và xác nhận bố cục chính.
 2. Đăng nhập và chuyển sang dashboard.

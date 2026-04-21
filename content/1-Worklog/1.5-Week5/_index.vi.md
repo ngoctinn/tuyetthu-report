@@ -1,7 +1,7 @@
 ---
 title: "Worklog Tuần 5"
-date: 2024-01-01
-weight: 1
+date: 2026-04-06
+weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
@@ -18,7 +18,7 @@ pre: " <b> 1.5. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Rà soát cấu trúc frontend <br>&emsp; + App router <br>&emsp; + Layouts <br>&emsp; + Shared components <br> - Xác định các trang cần ưu tiên                                                  | 06/04/2026   | 06/04/2026      |
+| 2   | - Rà soát cấu trúc frontend <br>&emsp; + App router <br>&emsp; + Layouts <br>&emsp; + Shared components <br> - Xác định các trang cần ưu tiên                                                  | 06/04/2026   | 06/04/2026      | - |
 | 3   | - Thiết lập luồng gọi API và auth provider <br> - Kiểm tra cách truyền dữ liệu giữa các component                                                      | 07/04/2026   | 07/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Xây dựng và tinh chỉnh các màn hình chính <br>&emsp; + Profile <br>&emsp; + Dashboard <br>&emsp; + Các form liên quan                                                     | 08/04/2026   | 08/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Chạy thử luồng end-to-end giữa frontend và backend <br> - Quan sát phản hồi API và trạng thái giao diện                                                | 09/04/2026   | 09/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
@@ -27,14 +27,14 @@ pre: " <b> 1.5. </b> "
 
 ### Kết quả đạt được tuần 5:
 
-* Hiểu rõ hơn cách frontend của Lexi được tổ chức và cách các phần giao diện kết nối với nhau.
+* Nắm được cách frontend của Lexi được tổ chức và cách các phần giao diện kết nối với nhau.
 
-* Kết nối được frontend với backend ở mức cơ bản và kiểm tra được một số luồng end-to-end.
+* Kết nối được frontend với backend ở mức chạy thật và kiểm tra được một số luồng end-to-end.
 
 * Hoàn thiện được các màn hình chính và xử lý được các lỗi giao diện hoặc API ban đầu.
 
 * Có ghi chú rõ ràng về các vấn đề còn lại để xử lý trong các tuần hoàn thiện sau.
 
-* Sẵn sàng chuyển sang giai đoạn tinh chỉnh, kiểm thử và dọn dẹp.
+* Đã có nền đủ để chuyển sang giai đoạn tinh chỉnh, kiểm thử và dọn dẹp.
 
 

@@ -1,6 +1,6 @@
 ---
 title: "Nhật ký công việc"
-date: 2024-01-01
+date: 2026-04-21
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
@@ -16,18 +16,18 @@ Hai tuần đầu tập trung vào việc học, làm quen công nghệ và quy 
 
 Phần này được chia theo từng tuần để mỗi trang tập trung vào một giai đoạn rõ ràng của kỳ thực tập:
 
-**Tuần 1:** [Làm quen và nắm kiến thức AWS cơ bản](1.1-week1/)
+**Tuần 1:** [Làm quen và nắm kiến thức AWS cơ bản](1.1-Week1/)
 
-**Tuần 2:** [AWS cơ bản và thiết lập môi trường](1.2-week2/)
+**Tuần 2:** [AWS cơ bản và thiết lập môi trường](1.2-Week2/)
 
-**Tuần 3:** [Khởi động project và tìm hiểu yêu cầu](1.3-week3/)
+**Tuần 3:** [Khởi động project và tìm hiểu yêu cầu](1.3-Week3/)
 
-**Tuần 4:** [Kiến trúc giải pháp và thiết lập ban đầu](1.4-week4/)
+**Tuần 4:** [Kiến trúc giải pháp và thiết lập ban đầu](1.4-Week4/)
 
-**Tuần 5:** [Triển khai phần lõi](1.5-week5/)
+**Tuần 5:** [Triển khai phần lõi](1.5-Week5/)
 
-**Tuần 6:** [Tích hợp và kiểm thử](1.6-week6/)
+**Tuần 6:** [Tích hợp và kiểm thử](1.6-Week6/)
 
-**Tuần 7:** [Tinh chỉnh và sửa lỗi](1.7-week7/)
+**Tuần 7:** [Tinh chỉnh và sửa lỗi](1.7-Week7/)
 
-**Tuần 8:** [Tổng kết và dọn dẹp](1.8-week8/)
+**Tuần 8:** [Tổng kết và dọn dẹp](1.8-Week8/)

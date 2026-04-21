@@ -1,13 +1,13 @@
 ---
-title : "Kiểm thử backend API"
-date : 2024-01-01 
+title : "Kiểm thử backend API của Lexi"
+date : 2026-04-21 
 weight : 2 
 chapter : false
 pre : " <b> 4.3.2 </b> "
 ---
 
 #### Kiểm thử profile API
-Sau khi backend được triển khai, cần xác minh rằng các endpoint profile hoạt động đúng.
+Sau khi backend được triển khai, cần xác minh rằng các endpoint profile hoạt động đúng trong bối cảnh Lexi.
 
 1. Gửi request đã xác thực đến `GET /profile` và xác nhận API trả về profile của người dùng hiện tại.
 2. Gửi request đã xác thực đến `PATCH /profile` để cập nhật một trường trong profile như tên hiển thị hoặc thiết lập học tập.
@@ -21,4 +21,4 @@ curl -X PATCH -H "Authorization: Bearer <token>" -H "Content-Type: application/j
 ```
 
 #### Tóm tắt
-Các bước này xác nhận rằng các endpoint backend của Lexi an toàn và dữ liệu profile đi đúng qua API Gateway, Lambda và DynamoDB.
+Các bước này xác nhận rằng các endpoint backend của Lexi an toàn và dữ liệu profile đi đúng qua API Gateway, Lambda và DynamoDB như mong đợi.

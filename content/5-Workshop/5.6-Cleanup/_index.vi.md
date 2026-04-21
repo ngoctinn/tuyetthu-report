@@ -1,6 +1,6 @@
 ---
-title : "Dọn dẹp và bàn giao"
-date : 2024-01-01 
+title : "Dọn dẹp và bàn giao Lexi"
+date : 2026-04-21 
 weight : 6 
 chapter : false
 pre : " <b> 4.6. </b> "
@@ -18,4 +18,4 @@ Workshop này đã cho thấy cách backend, frontend và lớp kiểm soát tru
 5. Chỉ giữ lại những tài nguyên cần thiết cho báo cáo cuối cùng và các buổi demo sau này.
 
 #### Ghi chú cuối
-Sau khi dọn dẹp, dự án đã sẵn sàng cho phần tài liệu, báo cáo và những cải tiến nhỏ tiếp theo nếu cần.
+Sau khi dọn dẹp, Lexi ở trạng thái sẵn sàng nộp, có thể dựng lại nhanh khi cần demo và dễ tiếp tục phát triển về sau.

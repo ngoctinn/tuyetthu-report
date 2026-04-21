@@ -1,6 +1,6 @@
 ---
-title : "Cleanup and handover"
-date : 2024-01-01 
+title : "Cleanup and handover for Lexi"
+date : 2026-04-21 
 weight : 6 
 chapter : false
 pre : " <b> 4.6. </b> "
@@ -18,4 +18,4 @@ This workshop showed how the backend, frontend, and access-control layers fit to
 5. Keep only the resources that are required for the final report and future demo work.
 
 #### Final note
-After cleanup, the project is ready for documentation, reporting, and any small follow-up improvements that may be needed later.
+After cleanup, Lexi is ready to submit, easy to demo again when needed, and simple to continue extending later.

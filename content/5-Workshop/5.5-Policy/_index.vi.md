@@ -1,12 +1,12 @@
 ---
-title : "Xác thực và phân quyền"
-date : 2024-01-01 
+title : "Xác thực và phân quyền trong Lexi"
+date : 2026-04-21 
 weight : 5 
 chapter : false
 pre : " <b> 4.5. </b> "
 ---
 
-Lexi sử dụng nhiều lớp kiểm soát truy cập để giữ cho ứng dụng an toàn và dễ bảo trì.
+Các lớp kiểm soát truy cập này là phần bảo vệ cho toàn bộ luồng ứng dụng Lexi, đảm bảo chỉ người dùng đã xác thực mới đi vào vùng riêng và backend chỉ được cấp đúng quyền cần thiết.
 
 - **Amazon Cognito** bảo vệ ứng dụng và xác định người dùng.
 - **API Gateway** dùng Cognito authorizer để chỉ chấp nhận request hợp lệ.

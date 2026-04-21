@@ -1,12 +1,12 @@
 ---
-title : "Chuẩn bị môi trường frontend"
-date : 2024-01-01 
+title : "Chuẩn bị môi trường frontend cho Lexi"
+date : 2026-04-21 
 weight : 1 
 chapter : false
 pre : " <b> 4.4.1 </b> "
 ---
 
-Để chuẩn bị frontend cho Lexi, cần thiết lập các giá trị để nó kết nối đến backend đã triển khai.
+Đây là bước đưa `lexi-fe` vào trạng thái có thể giao tiếp với backend đã triển khai.
 
 1. Cấu hình các biến môi trường cho API URL, Cognito User Pool ID và Cognito App Client ID.
 2. Cài đặt dependency cho frontend.

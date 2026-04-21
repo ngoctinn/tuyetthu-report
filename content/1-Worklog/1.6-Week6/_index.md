@@ -1,7 +1,7 @@
 ---
 title: "Week 6 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-04-13
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
@@ -19,7 +19,7 @@ pre: " <b> 1.6. </b> "
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Run end-to-end tests for the main flows <br> - Follow the logs and system responses                                                                  | 13/04/2026 | 13/04/2026      |
+| 2   | - Run end-to-end tests for the main flows <br> - Follow the logs and system responses                                                                  | 13/04/2026 | 13/04/2026      | - |
 | 3   | - Fix the API, state, and validation issues found during testing                                                                              | 14/04/2026 | 14/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Review the data flow and access permissions <br> - Optimize the response of a few APIs                                                | 15/04/2026 | 15/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Rerun the flows after the fixes <br> - Compare the results before and after the refinements                                          | 16/04/2026 | 16/04/2026      | <https://cloudjourney.awsstudygroup.com/> |

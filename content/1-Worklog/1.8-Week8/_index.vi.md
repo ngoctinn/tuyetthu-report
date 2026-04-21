@@ -1,7 +1,7 @@
 ---
 title: "Worklog Tuần 8"
-date: 2024-01-01
-weight: 1
+date: 2026-04-27
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
@@ -18,7 +18,7 @@ pre: " <b> 1.8. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Rà soát lại toàn bộ tính năng và các trang báo cáo <br> - Kiểm tra những nội dung cần hoàn thiện cuối cùng                                          | 27/04/2026   | 27/04/2026      |
+| 2   | - Rà soát lại toàn bộ tính năng và các trang báo cáo <br> - Kiểm tra những nội dung cần hoàn thiện cuối cùng                                          | 27/04/2026   | 27/04/2026      | - |
 | 3   | - Sửa các lỗi nhỏ còn lại <br> - Kiểm tra chính tả, liên kết và bố cục                                                                           | 28/04/2026   | 28/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Dọn dẹp tài nguyên tạm và cấu hình không còn dùng <br> - Loại bỏ những phần thừa trong quá trình thử nghiệm                                  | 29/04/2026   | 29/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Kiểm tra đầu ra cuối cùng <br> - Lưu lại ảnh chụp màn hình và trạng thái triển khai                                                           | 30/04/2026   | 30/04/2026      | <https://cloudjourney.awsstudygroup.com/> |

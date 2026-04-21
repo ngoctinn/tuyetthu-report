@@ -1,6 +1,6 @@
 ---
 title: "Worklog Tuần 1"
-date: 2024-01-01
+date: 2026-03-09
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
@@ -19,7 +19,7 @@ pre: " <b> 1.1. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với nhóm hướng dẫn <br> - Đọc nội quy, quy định và mục tiêu của kỳ thực tập <br> - Xác định phạm vi worklog 8 tuần                                                                  | 09/03/2026   | 09/03/2026      |
+| 2   | - Làm quen với nhóm hướng dẫn <br> - Đọc nội quy, quy định và mục tiêu của kỳ thực tập <br> - Xác định phạm vi worklog 8 tuần                                                                  | 09/03/2026   | 09/03/2026      | - |
 | 3   | - Tìm hiểu tổng quan các thành phần của dự án Lexi <br>&emsp; + Lexi-BE <br>&emsp; + Lexi-FE <br>&emsp; + Lexi-Report <br> - Ghi chú vai trò từng phần trong hệ thống                        | 10/03/2026   | 10/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Thiết lập môi trường làm việc <br>&emsp; + Python virtual environment <br>&emsp; + Node.js / pnpm <br>&emsp; + AWS SAM / Hugo <br> - Kiểm tra các công cụ cần dùng cho project                | 11/03/2026   | 11/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Ôn lại AWS cơ bản <br>&emsp; + Console <br>&emsp; + CLI <br>&emsp; + IAM <br>&emsp; + DynamoDB <br> - Đối chiếu các dịch vụ này với nhu cầu của project                                 | 12/03/2026   | 12/03/2026      | <https://cloudjourney.awsstudygroup.com/> |

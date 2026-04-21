@@ -1,22 +1,22 @@
 ---
-title : "Introduction"
-date : 2024-01-01 
+title : "Lexi workshop overview"
+date : 2026-04-21 
 weight : 1 
 chapter : false
 pre : " <b> 4.1. </b> "
 ---
 
 #### Lexi workshop goals
-+ Understand how the Lexi backend and frontend are separated.
-+ Review how the API Gateway, Lambda, Cognito, and DynamoDB pieces fit together.
-+ Validate that the frontend can call backend APIs in a simple and predictable way.
++ Record how the backend, frontend, auth, profile, and report pieces connect in one project.
++ Clarify what each workshop step produced for Lexi.
++ Show the path from backend deployment to end-to-end browser verification.
 
 #### Workshop overview
-In this workshop, the Lexi project is reviewed as a full-stack application.
+This workshop is not a detached AWS lab. It describes how Lexi was assembled into a full-stack application with authentication, profile data, and a synchronized user interface.
 + **`lexi-be`** represents the backend layer deployed with AWS SAM.
 + **`lexi-fe`** represents the frontend layer built with Next.js and React.
 + The integration flow starts from the UI, passes through API Gateway, and reaches Lambda and DynamoDB through authenticated access.
 
-This workshop is used to explain how the project was assembled during the internship and why the chosen AWS services are suitable for a small but real product.
+This workshop explains how the project was stitched together during the internship and why the chosen AWS services fit a small but real product.
 
-The report does not need a separate workshop diagram here because the main focus is the integration flow between the backend and frontend.
+The overall architecture is covered elsewhere; this section focuses on the delivery and validation path.

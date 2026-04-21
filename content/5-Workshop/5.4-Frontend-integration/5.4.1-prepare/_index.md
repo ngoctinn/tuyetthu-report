@@ -1,12 +1,12 @@
 ---
-title : "Prepare the frontend environment"
-date : 2024-01-01 
+title : "Prepare the Lexi frontend environment"
+date : 2026-04-21 
 weight : 1 
 chapter : false
 pre : " <b> 4.4.1 </b> "
 ---
 
-To prepare the frontend for Lexi, set the values that connect it to the deployed backend.
+This step brings `lexi-fe` into a state where it can talk to the deployed backend.
 
 1. Configure the environment variables for the API URL, Cognito User Pool ID, and Cognito App Client ID.
 2. Install the frontend dependencies.

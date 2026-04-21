@@ -1,7 +1,7 @@
 ---
 title: "Week 8 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-04-27
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
@@ -19,7 +19,7 @@ pre: " <b> 1.8. </b> "
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Review all features and report pages <br> - Check the remaining items to finish                                                                     | 27/04/2026 | 27/04/2026      |
+| 2   | - Review all features and report pages <br> - Check the remaining items to finish                                                                     | 27/04/2026 | 27/04/2026      | - |
 | 3   | - Fix the remaining typos, links, and layout issues                                                                                     | 28/04/2026 | 28/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Clean up temporary resources and unused configs                                                                                      | 29/04/2026 | 29/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Verify the final outputs and save screenshots / deployment status                                                                    | 30/04/2026 | 30/04/2026      | <https://cloudjourney.awsstudygroup.com/> |

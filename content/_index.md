@@ -1,6 +1,6 @@
 ---
 title: "Internship Report"
-date: 2024-01-01
+date: 2026-04-21
 weight: 1
 chapter: false
 ---
@@ -36,7 +36,7 @@ chapter: false
 ### Report Content
 
 1.  [Worklog](1-Worklog/)
-2.  [Proposal](2-Proposal/)
+2.  [Implementation Summary](2-Proposal/)
 3.  [Events Participated](4-EventParticipated/)
 4.  [Workshop](5-Workshop/)
 5.  [Self-evaluation](6-Self-evaluation/)

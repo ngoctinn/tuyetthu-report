@@ -1,7 +1,7 @@
 ---
 title: "Worklog Tuần 6"
-date: 2024-01-01
-weight: 1
+date: 2026-04-13
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
@@ -18,7 +18,7 @@ pre: " <b> 1.6. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Chạy kiểm thử end-to-end cho các luồng chính <br> - Theo dõi log và phản hồi hệ thống                                                                  | 13/04/2026   | 13/04/2026      |
+| 2   | - Chạy kiểm thử end-to-end cho các luồng chính <br> - Theo dõi log và phản hồi hệ thống                                                                  | 13/04/2026   | 13/04/2026      | - |
 | 3   | - Sửa các lỗi API, state và validation phát sinh trong quá trình kiểm thử                                                                             | 14/04/2026   | 14/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Kiểm tra lại luồng dữ liệu và quyền truy cập <br> - Tối ưu phản hồi của một số API                                                                    | 15/04/2026   | 15/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Chạy lại các luồng sau khi sửa <br> - So sánh kết quả trước và sau khi tinh chỉnh                                                                      | 16/04/2026   | 16/04/2026      | <https://cloudjourney.awsstudygroup.com/> |

@@ -1,7 +1,7 @@
 ---
 title: "Worklog Tuần 2"
-date: 2024-01-01
-weight: 1
+date: 2026-03-16
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
@@ -19,7 +19,7 @@ pre: " <b> 1.2. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Đọc cấu trúc source code backend <br>&emsp; + Handlers <br>&emsp; + Repositories <br>&emsp; + Use cases <br> - Ghi chú luồng xử lý dữ liệu cơ bản                                               | 16/03/2026   | 16/03/2026      |
+| 2   | - Đọc cấu trúc source code backend <br>&emsp; + Handlers <br>&emsp; + Repositories <br>&emsp; + Use cases <br> - Ghi chú luồng xử lý dữ liệu cơ bản                                               | 16/03/2026   | 16/03/2026      | - |
 | 3   | - Đọc cấu trúc source code frontend <br>&emsp; + App router <br>&emsp; + Components <br>&emsp; + Providers <br> - Xác định cách frontend gọi backend                                         | 17/03/2026   | 17/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Đọc cấu trúc report site <br>&emsp; + Worklog <br>&emsp; + Workshop <br>&emsp; + Theme / layout <br> - Ghi chú quy ước viết nội dung và liên kết nội bộ                                      | 18/03/2026   | 18/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Tìm hiểu các dịch vụ AWS chính mà dự án đang sử dụng <br>&emsp; + Cognito <br>&emsp; + DynamoDB <br>&emsp; + API Gateway <br>&emsp; + Lambda                                                 | 19/03/2026   | 19/03/2026      | <https://cloudjourney.awsstudygroup.com/> |

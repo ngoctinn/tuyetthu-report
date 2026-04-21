@@ -1,6 +1,6 @@
 ---
 title: "Workshop"
-date: 2024-01-01
+date: 2026-04-21
 weight: 4
 chapter: false
 pre: " <b> 4. </b> "
@@ -28,9 +28,9 @@ This workshop is included as a supporting AWS learning lab in the internship rep
 
 #### Content
 
-1. [Workshop overview](5.1-Workshop-overview)
-2. [Project setup](5.2-Prerequiste/)
-3. [Backend architecture](5.3-S3-vpc/)
-4. [Frontend integration](5.4-S3-onprem/)
+1. [Workshop overview](5.1-Workshop-overview/)
+2. [Project setup](5.2-Prerequisite/)
+3. [Backend architecture](5.3-Backend-deployment/)
+4. [Frontend integration](5.4-Frontend-integration/)
 5. [Authentication and data access](5.5-Policy/)
 6. [Cleanup and report notes](5.6-Cleanup/)

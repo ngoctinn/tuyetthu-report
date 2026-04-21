@@ -1,7 +1,7 @@
 ---
 title: "Week 4 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-03-30
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
@@ -18,7 +18,7 @@ pre: " <b> 1.4. </b> "
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Review the SAM template and infrastructure module organization <br> - Identify the resources needed for the backend                                                     | 30/03/2026 | 30/03/2026      |
+| 2   | - Review the SAM template and infrastructure module organization <br> - Identify the resources needed for the backend                                                     | 30/03/2026 | 30/03/2026      | - |
 | 3   | - Configure the DynamoDB table and environment variables <br> - Review the IAM policies for the Lambda functions                                                   | 31/03/2026 | 31/03/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 4   | - Adjust the profile handlers <br>&emsp; + Get profile <br>&emsp; + Update profile <br> - Check the read/write data flow                                               | 01/04/2026 | 01/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 | 5   | - Run the APIs locally <br> - Review the responses, logs, and the initial deployment errors                                                                     | 02/04/2026 | 02/04/2026      | <https://cloudjourney.awsstudygroup.com/> |

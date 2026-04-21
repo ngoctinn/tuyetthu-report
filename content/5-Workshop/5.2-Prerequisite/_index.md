@@ -1,12 +1,12 @@
 ---
-title : "Project setup"
-date : 2024-01-01 
+title : "Environment setup"
+date : 2026-04-21 
 weight : 2 
 chapter : false
 pre : " <b> 4.2. </b> "
 ---
 
-#### Prerequisites
+#### Prepare for Lexi
 To work on Lexi, prepare the following tools and permissions:
 - An AWS account with permission to manage CloudFormation, Lambda, API Gateway, Cognito, and DynamoDB.
 - Python 3.13 for the backend.
@@ -14,15 +14,16 @@ To work on Lexi, prepare the following tools and permissions:
 - AWS CLI and AWS SAM CLI for deployment and local testing.
 - Git for source control.
 
-#### Project layout
-The internship project is split into two repositories:
+#### Lexi workspace layout
+The internship project is split into three main parts in the workspace:
 - `lexi-be`: AWS SAM backend for authentication, profile APIs, and database access.
 - `lexi-fe`: Next.js frontend for the learner interface.
+- `lexi-report`: Hugo site used to document progress, the workshop, and the final outcome.
 
 #### Environment setup
-1. Clone both repositories and open them in the workspace.
+1. Clone the workspace parts and open them in the same window.
 2. Configure the AWS profile for the target region used by the project.
-3. Install backend dependencies and frontend dependencies.
+3. Install backend, frontend, and report-site dependencies.
 4. Verify the toolchain before starting implementation.
 
 ```
@@ -31,7 +32,8 @@ sam --version
 python --version
 node --version
 pnpm --version
+hugo version
 ```
 
 #### Section summary
-After this preparation, the environment is ready for building and testing the Lexi backend and frontend in a consistent way.
+After this preparation, the environment is ready for building, testing, and documenting Lexi in one consistent setup.
