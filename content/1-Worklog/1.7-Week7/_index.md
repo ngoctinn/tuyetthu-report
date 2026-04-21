@@ -10,13 +10,14 @@ pre: " <b> 1.7. </b> "
 {{% /notice %}}
 
 
-### Week 7 Objectives:
+
+### Week 7 Objectives
 
 * Polish the Lexi UI and user experience.
 * Fix the remaining bugs and improve system stability.
-* Update the report/workshop pages and internal links related to the project.
+* Update the report/workshop pages and internal links related to the project, including the cleanup of duplicated workshop paths.
 
-### Tasks to be carried out this week:
+### Tasks carried out this week
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
 | 2   | - Review the remaining bugs <br> - Check the page content and layout details                                                                      | 20/04/2026 | 20/04/2026      | - |
@@ -26,14 +27,28 @@ pre: " <b> 1.7. </b> "
 | 6   | - Run a full verification after the refinements <br> - List the remaining items before the final week                                   | 24/04/2026 | 24/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 
 
-### Week 7 Achievements:
+### Week 7 Achievements
 
-* The UI and user experience became more stable after the refinement cycle.
+* **UI polishing:**
+	* The UI and user experience became more stable after the refinement cycle.
 
-* The number of remaining bugs dropped on both the frontend and backend.
+* **Bug fixing:**
+	* The number of remaining bugs dropped on both the frontend and backend.
 
-* The report and workshop pages became clearer, and the internal links were more consistent.
+* **Documentation cleanup:**
+	* The report and workshop pages became clearer, and the internal links were more consistent after removing legacy paths.
 
-* A clear list of the remaining tasks was ready for the final week.
+* **Final preparation:**
+	* The remaining tasks for the last week were clearly identified, and the system and documentation were ready for the final review and cleanup stage.
 
-* The system and documentation were ready for the final review and cleanup stage.
+### Challenges & Lessons
+
+* Keeping the workshop navigation consistent was harder than expected because duplicate legacy paths still existed in the content tree.
+* Treating the English and Vietnamese pages as a single pair made it easier to keep the report readable and aligned.
+* The cleanup work showed that small link and wording issues can affect the overall quality of the final submission.
+
+### Week 8 Plan
+
+* Finalize the report wording and review every internal link one last time.
+* Re-check the workshop chapters to make sure the order, titles, and summaries match the final structure.
+* Prepare the report for submission by polishing the final pages and handoff notes.

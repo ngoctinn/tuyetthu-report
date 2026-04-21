@@ -9,6 +9,8 @@ pre: " <b> 1.2. </b> "
 ⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
 {{% /notice %}}
 
+Week 2 shifts from orientation into a deeper read of the system structure so the project work can start with enough context. The focus this week is the backend, frontend, report site, and the AWS services Lexi uses, so the pieces can be connected into one clear picture.
+
 
 ### Week 2 Objectives:
 
@@ -29,11 +31,18 @@ pre: " <b> 1.2. </b> "
 ### Week 2 Achievements:
 
 * Understood the role of each major part in the Lexi system and how they connect with each other.
-
 * Learned how the backend, frontend, and report site are organized, which made the source code easier to read and navigate.
-
 * Identified the key AWS services used by the project and the purpose of each service.
-
 * Was able to describe the integration flow between the main components of the system at a high level.
-
 * Built a stronger foundation for the implementation phase in the following weeks.
+
+### Challenges & Lessons:
+
+* **Challenge:** Reading several sources at once made it easy to miss how the code, report, and infrastructure related to each other.
+* **Lesson:** Redrawing the big-picture system flow and grouping notes by area made the source code much easier to navigate.
+
+### Week 3 Plan:
+
+* Lock the core Lexi requirements and define the initial implementation scope.
+* Sketch the solution architecture and the auth, profile, and onboarding flows.
+* Prepare the backlog for the first real project work phase.

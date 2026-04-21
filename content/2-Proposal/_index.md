@@ -1,5 +1,5 @@
 ---
-title: "Implementation Summary"
+title: "Lexi Project Proposal"
 date: 2026-04-21
 weight: 2
 chapter: false
@@ -9,59 +9,107 @@ pre: " <b> 2. </b> "
 ⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
 {{% /notice %}}
 
-This section summarizes the project that was actually delivered during the internship, so readers can see what Lexi already achieved instead of what it only planned to do.
+This section presents the Lexi proposal using a full proposal structure so readers can see the problem, the solution, the architecture, the risks, and the value delivered during the internship.
 
-# Lexi Platform Delivered
-## English Speaking Practice Web App with Completed Backend and Frontend Workflows
+# Lexi Platform
+## English-speaking practice web app on AWS Serverless with core learning flows
 
-### 1. Executive Summary
-Lexi is the internship project delivered during the internship. It is a web platform for English learning that brings together authentication, user profile management, onboarding, and the main learning experience in one system. The project is split into `lexi-be` and `lexi-fe`: the backend runs on AWS serverless services, and the frontend is built with Next.js. By the end of the internship, the main user journey from sign-in to the protected application area was implemented and connected end to end.
+### 1. Project Summary
+Lexi is a web platform for English learners who want to practice speaking regularly, track their progress, and keep learning data in one consistent system. The project combines an AWS serverless backend with a Next.js frontend to deliver authentication, profile management, onboarding, session flows, flashcards, and the main application area. The goal is to create a clean, scalable learning experience instead of asking users to stitch together multiple disconnected tools.
 
-### 2. Project Context
-Lexi was created to address a practical learning need: many learners need a simple space to practice speaking regularly, keep track of progress, and review study materials without moving between disconnected tools. The delivered solution combines the features that matter most for that workflow, including a clear application shell, authenticated access, profile data, and the main learning interfaces.
+### 2. Context and Solution
+
+#### Current Problem
+Many learners need a simple place to practice speaking regularly, but they end up moving between multiple screens or separate applications. When profile data, progress, and learning content are not part of the same system, the experience becomes fragmented and the habit is harder to sustain.
+
+#### How does Lexi solve this?
+Lexi addresses this problem with an AWS-native architecture and the Next.js App Router:
+
+- **Amazon Cognito** handles sign-in and user identity.
+- **AWS Lambda** and **Amazon API Gateway** provide the APIs for profile and related workflows.
+- **Amazon DynamoDB** stores profile and learning-state data.
+- **AWS SAM** manages the backend infrastructure as code.
+- **Next.js** combines server components, server actions, and client components to compose the learning experience on the frontend.
+
+**Key Features:**
+
+| Feature | Description |
+|-----------|-------|
+| 🔐 User Authentication | Secure sign-in powered by Cognito and route guards |
+| 👤 Profile Management | View and update personal information through profile APIs |
+| 🧭 Onboarding | Guides new users into the right setup flow |
+| 🗣️ Session | Supports speaking practice flows and session history |
+| 🧠 Flashcards | Reviews vocabulary with an SRS-based cycle |
+| 📊 Dashboard & Navigation | Sends users to learning, leaderboard, and shop modules |
+
+#### Operational Efficiency
+The serverless architecture keeps the backend from relying on always-on servers, which reduces operational overhead and makes the system easier to run. The frontend is clearly separated from the API layer, so the solution remains maintainable and can grow with new learning modules over time.
 
 ### 3. Delivered Architecture
-The implemented system uses a serverless AWS backend for the core application logic and a Next.js frontend for the user interface. The backend exposes profile and application APIs through API Gateway and Lambda, stores application data in DynamoDB, and secures access with Amazon Cognito. The frontend consumes those APIs and renders the learner experience in the browser. The architecture used in the delivered project is shown below:
+The delivered system uses an AWS serverless backend for the core application logic and a Next.js frontend for the learner interface. Requests flow through API Gateway -> Lambda handler -> controller -> use case -> repository -> DynamoDB. On the frontend, protected routes check the login session and profile before the user enters the main application area.
 
 ![Lexi Backend Architecture](/images/2-Proposal/edge_architecture.jpeg)
 
 ![Lexi Platform Architecture](/images/2-Proposal/platform_architecture.jpeg)
 
 ### AWS Services Used
-- **Amazon API Gateway**: exposes backend endpoints for the frontend.
-- **AWS Lambda**: runs backend logic for profile and related features.
-- **Amazon Cognito**: handles authentication and user identity.
-- **Amazon DynamoDB**: stores application data for the backend.
+- **Amazon API Gateway**: exposes endpoints for the frontend.
+- **AWS Lambda**: runs backend logic for profile and related flows.
+- **Amazon Cognito**: handles authentication and user management.
+- **Amazon DynamoDB**: stores backend application data.
 - **AWS SAM**: manages backend infrastructure as code.
+- **AWS Amplify**: supports frontend configuration and integration.
 
 ### Component Layout
-- **Frontend**: `lexi-fe` provides the web interface with Next.js and React.
-- **Backend API**: `lexi-be` serves the profile and application APIs.
-- **Authentication**: Amazon Cognito manages login and secure access.
-- **Data Storage**: DynamoDB stores user-related records and application data.
-- **Deployment Model**: the backend is organized as AWS serverless resources and the frontend is deployed as a separate web application.
+- **Frontend**: `lexi-fe` provides the web interface with Next.js, React, App Router, `app`, `features`, `components`, and `lib`.
+- **Backend API**: `lexi-be` serves APIs for profile, onboarding, and related workflows.
+- **Authentication**: Cognito manages login, tokens, and access state.
+- **Data Storage**: DynamoDB holds user data and application data.
+- **Deployment Model**: the backend is organized as AWS serverless resources and the frontend is a separate web app tightly connected to the API.
 
-### 4. Implemented Scope
-The completed work is grouped below so the delivered value is visible at a glance:
+### 4. Technical Implementation
 
-1. Built the backend foundation with SAM, authentication, database resources, and profile APIs.
-2. Connected the frontend to the backend through shared API calls and authenticated requests.
-3. Implemented the guarded application flow so signed-in users enter the protected app area instead of public pages.
-4. Delivered the onboarding and profile flows so new users can complete setup and existing users can update their information.
-5. Organized the app into reusable frontend and backend layers so the codebase remains maintainable.
-6. Prepared the report site and documentation that capture the internship work in a readable form.
+#### Technologies Used
+- **Frontend:** Next.js, React, TypeScript, React Query, Zustand, and Amplify integration.
+- **Backend:** AWS SAM, API Gateway, Lambda, DynamoDB, and Cognito.
+- **Source Structure:** `application`, `domain`, `interfaces`, `infrastructure`, and `shared` on the backend; `app`, `features`, `components`, `contexts`, `data`, `pages`, `sections`, and `utils` on the frontend.
 
-### 5. Delivery Timeline
-- Week 1-2: learned the stack, set up repositories, and aligned the backend and frontend foundations.
-- Week 3-4: confirmed the architecture and established the main backend and frontend structure.
-- Week 5-6: implemented the core APIs, protected routes, and user-facing flows.
-- Week 7-8: tested the system, fixed issues, polished the result, and prepared the final report.
+#### Development Roadmap
+**Phase 1 — Project Foundation**  
+Set up the repository, align the stack, and build the serverless backend foundation and the main frontend shell.
 
-### 6. Technical Notes
-The project deliberately uses serverless building blocks so the delivered system stays simple to operate and inexpensive to run. The backend avoids always-on servers, and the frontend is separated cleanly from the API layer, which makes the solution easier to extend later.
+**Phase 2 — Authentication & Profile**  
+Connect Cognito, finalize the profile APIs, build route guards, and implement the onboarding flow.
 
-### 7. Challenges and Resolutions
-The main challenges were integrating frontend and backend behavior, keeping authentication consistent with the data model, and keeping the scope focused enough to finish on time. These were handled by testing API contracts early, keeping the feature set small and practical, and iterating on the delivered flows rather than expanding into unneeded extras.
+**Phase 3 — Learning Experience**  
+Deliver sessions, flashcards, dashboard views, and supporting screens to create a continuous user journey.
 
-### 8. Final Outcomes
-Lexi now exists as a working full-stack learning platform with a serverless backend, a modern frontend, and a clear route from authentication to the main application. The project demonstrates practical AWS usage, a clean separation of responsibilities, and a complete internship outcome that can be extended later with additional learning features.
+**Phase 4 — Stabilization & Report Finalization**  
+Test API contracts, fix integration issues, complete the documentation, and standardize the Hugo report content.
+
+### 5. Timeline & Milestones
+- Week 1-2: learned the stack, set up the repository, and defined the scope.
+- Week 3-4: built the backend and frontend foundations.
+- Week 5-6: completed authentication, profile, and onboarding.
+- Week 7-8: integrated the learning modules, tested the flows, and finalized the report.
+
+### 6. Risk Assessment & Handling
+
+| Risks | Handling Methods |
+|--------|----------|
+| **Route guard mismatch** | Put the check in both the proxy and app layout and keep it aligned with profile state. |
+| **Auth/profile inconsistency** | Standardize DTOs and server actions, and test the GET/PATCH flows early. |
+| **API contract drift** | Keep controller, use case, and repository responsibilities separated and test the contract regularly. |
+| **Scope creep** | Prioritize the core flows and defer nonessential features. |
+
+### 7. Expected Results
+- **Experience**: users move from sign-in to the protected app area through one clear and consistent flow.
+- **Reliability**: profile, onboarding, and access control stay synchronized, reducing frontend-backend state issues.
+- **Scalability**: the layered architecture makes it easier to add new learning modules without rewriting the system.
+- **Maintainability**: clear responsibility boundaries between frontend, backend, auth, and data keep the codebase easier to maintain.
+
+### 8. Next Steps
+- Expand the learning modules and supporting learner tools.
+- Improve the dashboard, progress tracking, and supporting screens.
+- Standardize the bilingual report content and review links and images before submission.
+- Continue refining flashcards, sessions, and related flows to complete the end-to-end experience.

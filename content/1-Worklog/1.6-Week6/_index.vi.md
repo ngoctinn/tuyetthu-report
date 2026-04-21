@@ -10,12 +10,13 @@ pre: " <b> 1.6. </b> "
 {{% /notice %}}
 
 
-### Mục tiêu tuần 6:
-* Kiểm thử end-to-end các luồng chính của Lexi đã triển khai.
+
+### Mục tiêu Tuần 6
+* Kiểm thử end-to-end các luồng chính của Lexi đã triển khai, đặc biệt là xác thực, đọc/ghi profile và chuyển trạng thái onboarding.
 * Tinh chỉnh backend, frontend và xử lý các lỗi phát sinh.
 * Hoàn thiện tài liệu kỹ thuật và ghi chú kiểm thử.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc thực hiện trong tuần
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
 | 2   | - Chạy kiểm thử end-to-end cho các luồng chính <br> - Theo dõi log và phản hồi hệ thống                                                                  | 13/04/2026   | 13/04/2026      | - |
@@ -25,15 +26,26 @@ pre: " <b> 1.6. </b> "
 | 6   | - Tổng hợp các issues còn lại <br> - Cập nhật tài liệu và ghi chú kỹ thuật cho các tuần sau                                                               | 17/04/2026   | 17/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 
 
-### Kết quả đạt được tuần 6:
-* Xác nhận được các luồng chính của Lexi hoạt động ổn định hơn sau khi kiểm thử.
+### Kết quả đạt được trong Tuần 6
 
-* Sửa được một số lỗi liên quan đến API, dữ liệu và trạng thái giao diện.
+* **End-to-end stability:**
+  * Xác nhận được các luồng chính của Lexi hoạt động ổn định hơn sau khi kiểm thử, đặc biệt là phần chuyển tiếp giữa auth và profile.
 
-* Có thêm ghi chú rõ ràng về các vấn đề kỹ thuật còn cần theo dõi ở tuần sau.
+* **Issue fixing:**
+  * Sửa được một số lỗi liên quan đến API, dữ liệu và trạng thái giao diện.
 
-* Nắm được cách đối chiếu kết quả kiểm thử trước và sau khi tinh chỉnh.
+* **Technical notes:**
+  * Có thêm ghi chú rõ ràng về các vấn đề kỹ thuật còn cần theo dõi ở tuần sau.
 
-* Tạo được nền tảng vững hơn để bước sang giai đoạn hoàn thiện sản phẩm.
+### Thách thức & Bài học kinh nghiệm
+
+* **Thách thức:** Nhiều lỗi nhỏ chỉ lộ ra khi chạy lại flow nhiều lần, nên việc debug và xác nhận sửa xong tốn thời gian hơn dự tính.
+* **Bài học:** So sánh kết quả trước và sau khi tinh chỉnh giúp nhận ra đâu là lỗi logic thật và đâu chỉ là vấn đề hiển thị hoặc trạng thái.
+
+### Kế hoạch Tuần 7
+
+* Tinh chỉnh giao diện và trải nghiệm người dùng ở mức cuối.
+* Dọn các lỗi còn sót lại trên frontend, backend và report/workshop.
+* Rà soát toàn bộ liên kết nội bộ để chuẩn bị chốt bản nộp.
 
 

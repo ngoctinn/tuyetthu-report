@@ -10,12 +10,13 @@ pre: " <b> 1.5. </b> "
 {{% /notice %}}
 
 
-### Week 5 Objectives:
-* Build the main user flows on the Lexi frontend.
-* Connect the frontend to the Lexi backend and validate end-to-end flows.
+
+### Week 5 Objectives
+* Build the main user flows on the Lexi frontend, including the protected shell, dashboard, profile, and onboarding screens.
+* Connect the frontend to the Lexi backend through the auth flow and profile API, then validate end-to-end flows.
 * Polish the basic UI and document the remaining issues.
 
-### Tasks to be carried out this week:
+### Tasks carried out this week
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
 | 2   | - Review the frontend structure <br>&emsp; + App router <br>&emsp; + Layouts <br>&emsp; + Shared components <br> - Identify the screens that need priority                         | 06/04/2026 | 06/04/2026      | - |
@@ -25,14 +26,24 @@ pre: " <b> 1.5. </b> "
 | 6   | - Fix the UI and API issues that appeared during testing <br> - Capture the follow-up notes for the next week                                                  | 10/04/2026 | 10/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 
 
-### Week 5 Achievements:
+### Week 5 Achievements
 
-* Understood the frontend structure of Lexi and how the UI pieces are organized.
+* **Frontend structure:**
+  * Understood the frontend structure of Lexi and how `app`, shared components, providers, and the auth flow are organized.
 
-* Connected the frontend to the backend in a working state and verified a few end-to-end flows.
+* **Real integration:**
+  * Connected the frontend to the backend in a working state and verified end-to-end flows for authentication and profile access.
 
-* Completed the main screens and handled the initial UI or API issues.
+* **Main screens:**
+  * Completed the main screens and handled the initial UI or API issues.
 
-* Recorded the remaining problems clearly so they could be addressed in the following refinement weeks.
+### Challenges & Lessons
 
-* Had enough groundwork in place to move into polishing, testing, and cleanup.
+* **Challenge:** Once the frontend started calling the real backend, state, routing, and responsive issues became more visible than when screens were built in isolation.
+* **Lesson:** Running end-to-end checks early and capturing the resulting issues made the next week of fixes much more focused.
+
+### Week 6 Plan
+
+* Run end-to-end testing for the main flows, especially auth, profile, and onboarding.
+* Refine the backend and frontend and fix the issues found during testing.
+* Update the technical notes and test results to prepare for the final refinement stage.

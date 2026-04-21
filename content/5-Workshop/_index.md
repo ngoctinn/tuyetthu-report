@@ -15,6 +15,8 @@ pre: " <b> 4. </b> "
 
 This workshop documents the hands-on work done while building the Lexi internship project. The goal is to connect the backend and frontend components, verify the AWS serverless foundation, and make sure the application flow works end to end.
 
+Rather than presenting a generic AWS lab, this section follows the same delivery order used in the project itself: setup first, backend deployment next, frontend integration after that, and finally access control and cleanup.
+
 The workshop focuses on the main parts of Lexi:
 - `lexi-be` as the AWS SAM backend
 - `lexi-fe` as the Next.js frontend
@@ -25,6 +27,8 @@ The workshop focuses on the main parts of Lexi:
 During the workshop, the project is reviewed from the architecture level down to the implementation level so that the final application structure is easy to understand and explain in the report.
 
 This workshop is included as a supporting AWS learning lab in the internship report. It helps reinforce core AWS networking and security concepts that were useful while working on the Lexi project.
+
+Each section is kept intentionally small and practical so the reader can follow the path from environment preparation to final handover without losing the project context.
 
 #### Content
 

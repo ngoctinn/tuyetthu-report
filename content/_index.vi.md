@@ -7,21 +7,21 @@ chapter: false
 
 # Báo cáo thực tập
 ### Thông tin sinh viên:
-&emsp; **Họ và tên:** Nguyễn Văn A
+&emsp; **Họ và tên:** Nguyễn Thị Tuyết Thư
 
-&emsp; **Số điện thoại:** 0989888999
+&emsp; **Số điện thoại:** 0866442903
 
-&emsp; **Email:** anguyenvan@gmail.com
+&emsp; **Email:** nguyenthituyetthu.03@gmail.com
 
-&emsp; **Trường:** Đại học Sư phạm Kỹ thuật TP.HCM
+&emsp; **Trường:** Đại học Sài Gòn
 
-&emsp; **Ngành:** Công nghệ thông tin
+&emsp; **Ngành:** -
 
-&emsp; **Lớp:** AWS082025
+&emsp; **Lớp:** -
 
-&emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Vietnam
+&emsp; **Công ty thực tập:** -
 
-&emsp; **Vị trí thực tập:** FCJ Cloud Intern
+&emsp; **Vị trí thực tập:** -
 
 &emsp; **Thời gian thực tập:** Từ ngày 09/03/2026 đến ngày 02/05/2026
 

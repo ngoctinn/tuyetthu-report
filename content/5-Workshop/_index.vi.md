@@ -17,6 +17,8 @@ pre: " <b> 4. </b> "
 
 Workshop này ghi lại chuỗi công việc đã dùng để ghép Lexi thành một hệ thống hoạt động được, từ backend, frontend, xác thực và phân quyền đến dọn dẹp và bàn giao. Mục tiêu không phải là trình bày một bài lab AWS chung chung mà là cho thấy mỗi bước đóng góp gì cho sản phẩm Lexi.
 
+Thay vì đi theo hướng mô tả học thuật trừu tượng, phần này bám đúng thứ tự triển khai thật của project: chuẩn bị môi trường, triển khai backend, nối frontend, siết kiểm soát truy cập, rồi dọn dẹp và bàn giao.
+
 Workshop tập trung vào các phần chính của Lexi:
 - `lexi-be` là backend AWS SAM cung cấp API và xác thực.
 - `lexi-fe` là frontend Next.js hiển thị trải nghiệm người học.
@@ -27,6 +29,8 @@ Workshop tập trung vào các phần chính của Lexi:
 Trong workshop này, dự án được xem xét từ mức kiến trúc đến mức triển khai để phần mô tả trong báo cáo cuối cùng dễ hiểu và bám sát kết quả thật.
 
 Workshop này đóng vai trò như một bản ghi triển khai cho Lexi, giúp người đọc thấy rõ hành trình từ setup, tích hợp đến bàn giao.
+
+Mỗi phần được giữ gọn và thực dụng để người đọc có thể đi theo mạch từ chuẩn bị môi trường đến bàn giao cuối cùng mà không mất ngữ cảnh của project.
 
 #### Nội dung
 

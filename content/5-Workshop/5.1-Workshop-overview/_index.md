@@ -20,3 +20,5 @@ This workshop is not a detached AWS lab. It describes how Lexi was assembled int
 This workshop explains how the project was stitched together during the internship and why the chosen AWS services fit a small but real product.
 
 The overall architecture is covered elsewhere; this section focuses on the delivery and validation path.
+
+The chapter is intentionally practical: each later section is meant to show what was prepared, what was deployed, and what was verified before moving to the next step.

@@ -12,7 +12,9 @@ pre: " <b> 1. </b> "
 
 **On this page**, introduce the worklog for the 8-week internship period from **09/03/2026 to 02/05/2026**. Summarize how the work progressed from onboarding to project completion.
 
-The first two weeks focus on learning, getting familiar with the technology stack, and understanding the working process. From week 3 onward, the internship moves into the real project work for `lexi-be`, `lexi-fe`, and the `lexi-report` documentation. The early learning phase should mainly reference Cloud Journey materials.
+The first two weeks focus on learning, getting familiar with the technology stack, and understanding the working process. From week 3 onward, the internship moves into the real project work for `lexi-be`, `lexi-fe`, and the `lexi-report` documentation. Later pages should point to concrete Lexi deliverables such as the SAM template, profile APIs, route guards, onboarding flow, and report cleanup, so the worklog reads like project execution rather than generic study notes. The early learning phase should mainly reference Cloud Journey materials.
+
+Each weekly page should follow the same structure: objectives, tasks carried out during the week, achievements, challenges and lessons, and a plan for the following week. This keeps the worklog readable as one continuous delivery narrative instead of separate study notes.
 
 This section is organized week by week so each page can focus on one clear stage of the internship:
 

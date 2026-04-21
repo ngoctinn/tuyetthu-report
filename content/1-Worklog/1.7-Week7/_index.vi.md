@@ -10,12 +10,13 @@ pre: " <b> 1.7. </b> "
 {{% /notice %}}
 
 
-### Mục tiêu tuần 7:
+
+### Mục tiêu Tuần 7
 * Hoàn thiện giao diện và trải nghiệm người dùng của Lexi.
 * Sửa các lỗi còn lại và tăng tính ổn định của hệ thống.
-* Cập nhật phần report/workshop và các liên kết nội bộ liên quan đến project.
+* Cập nhật phần report/workshop và các liên kết nội bộ liên quan đến project, bao gồm dọn các đường dẫn workshop bị trùng.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc thực hiện trong tuần
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
 | 2   | - Rà soát các bug còn lại <br> - Kiểm tra chi tiết giao diện và nội dung các trang                                                                      | 20/04/2026   | 20/04/2026      | - |
@@ -25,16 +26,30 @@ pre: " <b> 1.7. </b> "
 | 6   | - Chạy kiểm tra tổng thể sau khi tinh chỉnh <br> - Ghi lại các vấn đề còn cần xử lý trước khi vào tuần cuối                                         | 24/04/2026   | 24/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 
 
-### Kết quả đạt được tuần 7:
+### Kết quả đạt được trong Tuần 7
 
-* Giao diện và trải nghiệm người dùng ổn định hơn sau các vòng tinh chỉnh.
+* **UI polishing:**
+	* Giao diện và trải nghiệm người dùng ổn định hơn sau các vòng tinh chỉnh.
 
-* Giảm được số lượng lỗi còn sót lại trên cả frontend và backend.
+* **Bug fixing:**
+	* Giảm được số lượng lỗi còn sót lại trên cả frontend và backend.
 
-* Phần report và workshop được cập nhật rõ ràng hơn, các liên kết nội bộ nhất quán hơn.
+* **Documentation cleanup:**
+	* Phần report và workshop được cập nhật rõ ràng hơn, các liên kết nội bộ nhất quán hơn sau khi loại bỏ các đường dẫn legacy.
 
-* Có danh sách các việc còn lại cần xử lý ở tuần cuối để chốt sản phẩm.
+* **Final preparation:**
+	* Có danh sách các việc còn lại cần xử lý ở tuần cuối để chốt sản phẩm, và hệ thống đã sẵn sàng cho bước tổng kết.
 
-* Hệ thống và tài liệu đã ở trạng thái sẵn sàng để tổng kết và cleanup.
+### Thách thức & Bài học kinh nghiệm
+
+* Giữ cho điều hướng workshop nhất quán khó hơn dự kiến vì trong cây nội dung vẫn còn các đường dẫn legacy bị trùng.
+* Xử lý song song bản Anh và bản Việt giúp report đồng bộ hơn và dễ đọc hơn.
+* Việc dọn các lỗi nhỏ về link và câu chữ cho thấy chất lượng bản nộp cuối phụ thuộc rất nhiều vào các chi tiết tưởng như nhỏ.
+
+### Kế hoạch Tuần 8
+
+* Hoàn thiện lại câu chữ của report và rà soát toàn bộ internal link thêm một lần cuối.
+* Kiểm tra lại thứ tự, tiêu đề và phần tóm tắt của các chương workshop để khớp với cấu trúc cuối cùng.
+* Chuẩn bị bản nộp cuối bằng cách chỉnh lại các trang cuối và phần handoff.
 
 

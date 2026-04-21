@@ -10,13 +10,14 @@ pre: " <b> 1.8. </b> "
 {{% /notice %}}
 
 
-### Week 8 Objectives:
 
-* Finalize the last version of the Lexi project and the report.
+### Week 8 Objectives
+
+* Finalize the last version of the Lexi project, report, and workshop tree.
 * Verify the outputs, clean up resources, and capture the lessons learned.
 * Prepare for handoff and submission.
 
-### Tasks to be carried out this week:
+### Tasks carried out this week
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
 | 2   | - Review all features and report pages <br> - Check the remaining items to finish                                                                     | 27/04/2026 | 27/04/2026      | - |
@@ -26,14 +27,24 @@ pre: " <b> 1.8. </b> "
 | 6   | - Finalize the reflection and handoff                                                                                                   | 02/05/2026 | 02/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
 
 
-### Week 8 Achievements:
+### Week 8 Achievements
 
-* The final version of the project and the report was ready for submission.
+* **Final verification:**
+	* The final version of the project, report, and workshop pages was ready for submission.
 
-* The remaining small issues were fixed and the unused resources were cleaned up.
+* **Cleanup:**
+	* The remaining small issues were fixed and the unused resources were cleaned up.
 
-* The final outputs were verified, and the screenshots / deployment status were recorded.
+* **Handover readiness:**
+	* The final outputs were verified, the screenshots / deployment status were recorded, and the closing notes captured the main lessons learned during the internship.
 
-* The reflection and closing notes captured the main lessons learned during the internship.
+### Challenges & Lessons
 
-* The team was ready for handoff and the end of the internship period.
+* **Challenge:** Closing the report required checking the report, workshop, and shared assets together so no stale links or mismatched content slipped through.
+* **Lesson:** Final cleanup is as important as implementation, and the structure should be verified again after the content is frozen.
+
+### Handover Notes
+
+* Keep the report and workshop links synchronized if the content tree changes again.
+* Revisit the home page student information if the final personal details need to be updated before submission.
+* Preserve the current chapter order so the report remains easy to navigate.

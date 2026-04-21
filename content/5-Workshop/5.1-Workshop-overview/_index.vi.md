@@ -20,3 +20,5 @@ Workshop này không phải một lab AWS rời rạc. Nó mô tả cách Lexi �
 Workshop này được dùng để giải thích cách project được ghép nối trong quá trình thực tập và vì sao các dịch vụ AWS được chọn phù hợp cho một sản phẩm nhỏ nhưng có thật.
 
 Sơ đồ tổng thể đã được mô tả ở phần kiến trúc; trong workshop này trọng tâm là hành trình triển khai và kiểm thử.
+
+Chương này được giữ theo hướng thực dụng: mỗi phần sau đó đều cho thấy đã chuẩn bị gì, đã triển khai gì và đã kiểm tra gì trước khi chuyển sang bước kế tiếp.

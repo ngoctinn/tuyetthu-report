@@ -12,7 +12,9 @@ pre: " <b> 1. </b> "
 
 **Trong trang này** bạn sẽ giới thiệu worklog cho **8 tuần thực tập** từ **09/03/2026 đến 02/05/2026**. Nội dung cần cho thấy quá trình làm việc đi từ làm quen môi trường đến hoàn thiện project.
 
-Hai tuần đầu tập trung vào việc học, làm quen công nghệ và quy trình làm việc; từ tuần 3 trở đi bắt đầu tham gia xây dựng project thực tế gồm `lexi-be`, `lexi-fe` và phần báo cáo `lexi-report`. Phần học tập trong giai đoạn đầu chủ yếu được tham khảo từ tài liệu của Cloud Journey.
+Hai tuần đầu tập trung vào việc học, làm quen công nghệ và quy trình làm việc; từ tuần 3 trở đi bắt đầu tham gia xây dựng project thực tế gồm `lexi-be`, `lexi-fe` và phần báo cáo `lexi-report`. Các trang về sau nên gắn với những đầu ra cụ thể của Lexi như SAM template, profile APIs, route guards, onboarding flow và phần dọn dẹp report, để worklog giống mô tả triển khai thực tế hơn là ghi chú học tập chung. Phần học tập trong giai đoạn đầu chủ yếu được tham khảo từ tài liệu của Cloud Journey.
+
+Mỗi trang tuần nên được viết theo cùng một khuôn: mục tiêu, các công việc thực hiện trong tuần, kết quả đạt được, thách thức và bài học kinh nghiệm, rồi đến kế hoạch cho tuần tiếp theo. Cách trình bày này giúp worklog đọc như một hành trình triển khai liên tục thay vì các ghi chú tách rời.
 
 Phần này được chia theo từng tuần để mỗi trang tập trung vào một giai đoạn rõ ràng của kỳ thực tập:
 

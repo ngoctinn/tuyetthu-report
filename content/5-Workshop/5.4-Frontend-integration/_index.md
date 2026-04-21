@@ -15,6 +15,11 @@ The frontend is responsible for:
 - Displaying the learner dashboard and profile information.
 - Sending updates back to the backend.
 
+This section shows the point where the application starts to feel complete from the user's side. The goal is not only to render screens, but to make sure the auth flow, data flow, and protected layout behave like one application.
+
+#### What this step proves
+After integration, Lexi can authenticate the user, show the main app shell, and read or update real profile data instead of relying on placeholders.
+
 #### Content
 
 - [Prepare the Lexi frontend environment](5.4.1-prepare/)

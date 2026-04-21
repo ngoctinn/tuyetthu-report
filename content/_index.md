@@ -13,21 +13,21 @@ chapter: false
 {{% /notice %}}
 
 ### Student Information:
-&emsp; **Full Name:** Nguyễn Văn A
+&emsp; **Full Name:** Nguyễn Thị Tuyết Thư
 
-&emsp; **Phone Number:** 0989888999
+&emsp; **Phone Number:** 0866442903
 
-&emsp; **Email:** anguyenvan@gmail.com
+&emsp; **Email:** nguyenthituyetthu.03@gmail.com
 
-&emsp; **University:** Ho Chi Minh City University of Technology and Education
+&emsp; **University:** Saigon University
 
-&emsp; **Major:** Information Technology
+&emsp; **Major:** -
 
-&emsp; **Class:** AWS082025
+&emsp; **Class:** -
 
-&emsp; **Internship Company:** Amazon Web Services Vietnam Co., Ltd.
+&emsp; **Internship Company:** -
 
-&emsp; **Internship Position:** FCJ Cloud Intern
+&emsp; **Internship Position:** -
 
 &emsp; **Internship Duration:** From 09/03/2026 to 02/05/2026
 

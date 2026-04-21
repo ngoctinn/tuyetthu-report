@@ -17,6 +17,11 @@ Backend cung cấp một API rõ ràng để frontend Next.js có thể sử d�
 
 Sau bước này, Lexi có đầy đủ các output quan trọng như API URL, UserPoolId và UserPoolClientId để frontend nối vào thật.
 
+Phần này đi theo đúng thứ tự triển khai thực tế: dựng hạ tầng trước, deploy stack sau, kiểm thử endpoint rồi mới lưu lại các output để mở đường cho frontend integration.
+
+#### Vì sao bước này quan trọng
+Không có backend thì frontend chỉ có dữ liệu mô phỏng. Bước deploy tạo ra hợp đồng thật giữa auth, lưu hồ sơ và khung ứng dụng.
+
 #### Nội dung
 
 - [Triển khai backend stack](5.3.1-deploy-backend-stack/)

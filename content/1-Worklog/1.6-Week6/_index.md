@@ -10,13 +10,14 @@ pre: " <b> 1.6. </b> "
 {{% /notice %}}
 
 
-### Week 6 Objectives:
 
-* Validate the main implemented Lexi flows end-to-end.
+### Week 6 Objectives
+
+* Validate the main implemented Lexi flows end-to-end, especially authentication, profile read/write, and onboarding transitions.
 * Refine the backend and frontend, and fix the issues found during testing.
 * Update the technical notes and test records.
 
-### Tasks to be carried out this week:
+### Tasks carried out this week
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
 | 2   | - Run end-to-end tests for the main flows <br> - Follow the logs and system responses                                                                  | 13/04/2026 | 13/04/2026      | - |
@@ -26,14 +27,24 @@ pre: " <b> 1.6. </b> "
 | 6   | - Summarize the remaining issues <br> - Update the documentation and technical notes for the following weeks                          | 17/04/2026 | 17/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 
 
-### Week 6 Achievements:
+### Week 6 Achievements
 
-* Confirmed that the main Lexi flows became more stable after testing.
+* **End-to-end stability:**
+  * Confirmed that the main Lexi flows became more stable after testing, especially the auth and profile handoff.
 
-* Fixed several issues related to the API, data handling, and UI state.
+* **Issue fixing:**
+  * Fixed several issues related to the API, data handling, and UI state.
 
-* Recorded clear notes about the remaining technical issues to track in later weeks.
+* **Technical notes:**
+  * Recorded clear notes about the remaining technical issues to track in later weeks.
 
-* Learned how to compare test results before and after a refinement cycle.
+### Challenges & Lessons
 
-* Built a stronger base for the final polishing stage.
+* **Challenge:** Many of the remaining bugs only became visible after repeated flow testing, so debugging and rechecking took longer than expected.
+* **Lesson:** Comparing the before-and-after results of each refinement step made it much easier to separate real logic issues from display or state issues.
+
+### Week 7 Plan
+
+* Refine the UI and user experience one last time.
+* Clear the remaining issues in the frontend, backend, and report/workshop content.
+* Review all internal links to prepare for the final submission version.

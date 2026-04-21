@@ -17,6 +17,11 @@ The backend exposes a clean API surface that the Next.js frontend can consume wi
 
 After this step, Lexi has the key outputs needed for the frontend, including the API URL, UserPoolId, and UserPoolClientId.
 
+This section follows the real delivery sequence: first provision the infrastructure, then deploy the stack, then test the endpoints, and finally save the outputs that unlock frontend integration.
+
+#### Why this step matters
+Without this backend layer, the frontend would only have mock data. The deployment step creates the real contract between auth, profile storage, and the application shell.
+
 #### Content
 
 - [Deploy the backend stack](5.3.1-deploy-backend-stack/)

@@ -9,13 +9,12 @@ pre: " <b> 1.4. </b> "
 ⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
 {{% /notice %}}
 
+### Week 4 Objectives
+* Start implementing the backend foundation for Lexi on AWS SAM, including Cognito, DynamoDB, API Gateway, and Lambda.
+* Set up the main infrastructure pieces needed for the profile and authentication flow.
+* Create the skeleton for the profile module and the first `GET /profile` and `PATCH /profile` APIs of the real project.
 
-### Week 4 Objectives:
-* Start implementing the backend foundation for Lexi on AWS SAM.
-* Set up the main infrastructure pieces: DynamoDB, Cognito, API Gateway, and Lambda.
-* Create the skeleton for the profile module and the first APIs of the real project.
-
-### Tasks to be carried out this week:
+### Tasks carried out this week
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
 | 2   | - Review the SAM template and infrastructure module organization <br> - Identify the resources needed for the backend                                                     | 30/03/2026 | 30/03/2026      | - |
@@ -28,11 +27,18 @@ pre: " <b> 1.4. </b> "
 ### Week 4 Achievements:
 
 * Understood how the Lexi backend is deployed on AWS SAM and how the modules are split.
-
-* Set up the core backend resources, including storage, authentication, and API layers.
-
-* Implemented and tested the basic APIs for the profile module and the read/write data flow.
-
+* Set up the core backend resources, including storage, authentication, and API layers required for the profile flow.
+* Implemented and tested the basic profile APIs and validated the read/write data flow.
 * Learned how to inspect logs, handle early deployment issues, and update the supporting documentation.
-
 * Built a clear enough backend foundation to move into frontend integration in the next week.
+
+### Challenges & Lessons:
+
+* **Challenge:** IAM, DynamoDB, and handler configuration depended on each other, so the early errors could spread across multiple layers.
+* **Lesson:** Following the sequence resource -> permissions -> handler -> local test made it much easier to isolate the real problem.
+
+### Week 5 Plan:
+
+* Start connecting the real frontend to the backend through the auth flow and profile API.
+* Complete the protected shell, dashboard, and onboarding experience on the frontend.
+* Run end-to-end checks to capture the first UI and state issues.

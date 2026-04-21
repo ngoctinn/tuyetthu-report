@@ -15,6 +15,11 @@ Frontend chịu trách nhiệm:
 - Hiển thị dashboard và thông tin profile cho người học.
 - Gửi dữ liệu cập nhật trở lại backend.
 
+Phần này cho thấy thời điểm ứng dụng bắt đầu có cảm giác hoàn chỉnh từ phía người dùng. Mục tiêu không chỉ là hiển thị màn hình mà còn phải đảm bảo luồng auth, luồng dữ liệu và bố cục được bảo vệ cùng hoạt động như một ứng dụng thống nhất.
+
+#### Bước này chứng minh gì
+Sau khi tích hợp, Lexi có thể xác thực người dùng, hiển thị app shell chính và đọc hoặc cập nhật dữ liệu profile thật thay vì dùng dữ liệu giả lập.
+
 #### Nội dung
 
 - [Chuẩn bị môi trường frontend cho Lexi](5.4.1-prepare/)

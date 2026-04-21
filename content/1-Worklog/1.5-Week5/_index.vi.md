@@ -10,12 +10,13 @@ pre: " <b> 1.5. </b> "
 {{% /notice %}}
 
 
-### Mục tiêu tuần 5:
-* Phát triển các luồng người dùng chính trên frontend Lexi.
-* Kết nối frontend với backend của Lexi và kiểm tra end-to-end.
-* Hoàn thiện giao diện cơ bản và chuẩn bị tài liệu mô tả.
 
-### Các công việc cần triển khai trong tuần này:
+### Mục tiêu Tuần 5
+* Phát triển các luồng người dùng chính trên frontend Lexi, bao gồm protected shell, dashboard, profile và onboarding.
+* Kết nối frontend với backend của Lexi thông qua auth flow và profile API, rồi kiểm tra end-to-end.
+* Hoàn thiện giao diện cơ bản và ghi lại các vấn đề còn lại.
+
+### Các công việc thực hiện trong tuần
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
 | 2   | - Rà soát cấu trúc frontend <br>&emsp; + App router <br>&emsp; + Layouts <br>&emsp; + Shared components <br> - Xác định các trang cần ưu tiên                                                  | 06/04/2026   | 06/04/2026      | - |
@@ -25,16 +26,26 @@ pre: " <b> 1.5. </b> "
 | 6   | - Sửa các lỗi giao diện / API phát sinh <br> - Ghi lại các điểm cần cải thiện và chuẩn bị cho tuần tiếp theo                                             | 10/04/2026   | 10/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
 
 
-### Kết quả đạt được tuần 5:
+### Kết quả đạt được trong Tuần 5
 
-* Nắm được cách frontend của Lexi được tổ chức và cách các phần giao diện kết nối với nhau.
+* **Frontend structure:**
+  * Nắm được cách frontend của Lexi được tổ chức và cách `app`, shared components, providers và auth flow kết nối với nhau.
 
-* Kết nối được frontend với backend ở mức chạy thật và kiểm tra được một số luồng end-to-end.
+* **Real integration:**
+  * Kết nối được frontend với backend ở mức chạy thật và kiểm tra được các luồng end-to-end cho xác thực và truy cập profile.
 
-* Hoàn thiện được các màn hình chính và xử lý được các lỗi giao diện hoặc API ban đầu.
+* **Main screens:**
+  * Hoàn thiện được các màn hình chính và xử lý được các lỗi giao diện hoặc API ban đầu.
 
-* Có ghi chú rõ ràng về các vấn đề còn lại để xử lý trong các tuần hoàn thiện sau.
+### Thách thức & Bài học kinh nghiệm
 
-* Đã có nền đủ để chuyển sang giai đoạn tinh chỉnh, kiểm thử và dọn dẹp.
+* **Thách thức:** Khi frontend bắt đầu gọi backend thật, các vấn đề về state, routing và responsive lộ ra nhiều hơn so với lúc dựng màn hình độc lập.
+* **Bài học:** Chạy end-to-end sớm và ghi chú rõ lỗi phát sinh giúp việc sửa ở tuần sau bớt bị dàn trải.
+
+### Kế hoạch Tuần 6
+
+* Kiểm thử end-to-end các luồng chính, đặc biệt là auth, profile và onboarding.
+* Tinh chỉnh backend, frontend và xử lý các lỗi phát sinh trong quá trình test.
+* Cập nhật lại ghi chú kỹ thuật và kết quả kiểm thử để chuẩn bị cho giai đoạn hoàn thiện.
 
 
