@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.3-S3-vpc"
+title: "Hướng dẫn Workshop 4.7-S3-vpc"
 date: 2026-04-22
 weight: 3
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.3-S3-vpc - S3 qua VPC
+# Hướng dẫn Workshop 4.7-S3-vpc - S3 qua VPC
 
 ## Mục tiêu hướng dẫn
 - Hiểu cách truy cập S3 qua VPC bằng mô hình gateway endpoint.
@@ -14,8 +14,8 @@ chapter: false
 
 ## Các file guide con
 
-- [5.3.1 Create gateway endpoint](5.3.1-create-gwe/_index.vi.md)
-- [5.3.2 Test gateway endpoint](5.3.2-test-gwe/_index.vi.md)
+- [4.7.1 Create gateway endpoint](4.7.1-create-gwe/_index.vi.md)
+- [4.7.2 Test gateway endpoint](4.7.2-test-gwe/_index.vi.md)
 
 ## AWS cần bám
 - VPC, route table, gateway endpoint, S3, IAM, CLI hoặc công cụ test access.

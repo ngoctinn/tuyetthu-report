@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.3.2"
+title: "Hướng dẫn Workshop 4.3.2"
 date: 2026-04-22
 weight: 2
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.3.2 - Kiểm thử backend API
+# Hướng dẫn Workshop 4.3.2 - Kiểm thử backend API
 
 ## Mục tiêu hướng dẫn
 - Kiểm thử các API backend sau khi deploy để xác nhận contract hoạt động thật.

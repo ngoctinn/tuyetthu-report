@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.4.3"
+title: "Hướng dẫn Workshop 4.4.3"
 date: 2026-04-22
 weight: 3
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.4.3 - Xác minh luồng API của frontend
+# Hướng dẫn Workshop 4.4.3 - Xác minh luồng API của frontend
 
 ## Mục tiêu hướng dẫn
 - Xác minh frontend gọi backend đúng và dữ liệu đi đúng luồng.

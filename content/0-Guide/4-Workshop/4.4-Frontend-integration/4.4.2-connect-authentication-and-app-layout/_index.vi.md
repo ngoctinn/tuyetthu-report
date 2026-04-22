@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.4.2"
+title: "Hướng dẫn Workshop 4.4.2"
 date: 2026-04-22
 weight: 2
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.4.2 - Kết nối xác thực và bố cục ứng dụng
+# Hướng dẫn Workshop 4.4.2 - Kết nối xác thực và bố cục ứng dụng
 
 ## Mục tiêu hướng dẫn
 - Nối luồng đăng nhập/xác thực vào bố cục ứng dụng chính.

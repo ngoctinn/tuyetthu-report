@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.3-S3-vpc.1"
+title: "Hướng dẫn Workshop 4.7-S3-vpc.1"
 date: 2026-04-22
 weight: 1
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.3-S3-vpc.1 - Tạo gateway endpoint
+# Hướng dẫn Workshop 4.7-S3-vpc.1 - Tạo gateway endpoint
 
 ## Mục tiêu hướng dẫn
 - Tạo gateway endpoint để S3 được truy cập qua VPC đúng cách.

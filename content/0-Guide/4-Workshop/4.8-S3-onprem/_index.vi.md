@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.4-S3-onprem"
+title: "Hướng dẫn Workshop 4.8-S3-onprem"
 date: 2026-04-22
 weight: 4
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.4-S3-onprem - Mô phỏng on-prem
+# Hướng dẫn Workshop 4.8-S3-onprem - Mô phỏng on-prem
 
 ## Mục tiêu hướng dẫn
 - Mô phỏng truy cập dịch vụ AWS từ môi trường on-prem/private network.
@@ -14,10 +14,10 @@ chapter: false
 
 ## Các file guide con
 
-- [5.4.1 Prepare environment](5.4.1-prepare/_index.vi.md)
-- [5.4.2 Create interface endpoint](5.4.2-create-interface-endpoint/_index.vi.md)
-- [5.4.3 Test endpoint](5.4.3-test-endpoint/_index.vi.md)
-- [5.4.4 DNS simulation](5.4.4-dns-simulation/_index.vi.md)
+- [4.8.1 Prepare environment](4.8.1-prepare/_index.vi.md)
+- [4.8.2 Create interface endpoint](4.8.2-create-interface-endpoint/_index.vi.md)
+- [4.8.3 Test endpoint](4.8.3-test-endpoint/_index.vi.md)
+- [4.8.4 DNS simulation](4.8.4-dns-simulation/_index.vi.md)
 
 ## AWS cần bám
 - VPC, interface endpoint, private DNS, Route 53, S3, security group, client host/EC2.

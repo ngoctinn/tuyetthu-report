@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.4-S3-onprem.1"
+title: "Hướng dẫn Workshop 4.8-S3-onprem.1"
 date: 2026-04-22
 weight: 1
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.4-S3-onprem.1 - Chuẩn bị môi trường
+# Hướng dẫn Workshop 4.8-S3-onprem.1 - Chuẩn bị môi trường
 
 ## Mục tiêu hướng dẫn
 - Chuẩn bị môi trường mô phỏng cho luồng truy cập on-prem/private.

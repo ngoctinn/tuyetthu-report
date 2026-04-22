@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.1"
+title: "Hướng dẫn Workshop 4.1"
 date: 2026-04-22
 weight: 1
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.1 - Tổng quan
+# Hướng dẫn Workshop 4.1 - Tổng quan
 
 ## Mục tiêu hướng dẫn
 - Đặt toàn bộ workshop vào một chuỗi delivery hoàn chỉnh cho Lexi.

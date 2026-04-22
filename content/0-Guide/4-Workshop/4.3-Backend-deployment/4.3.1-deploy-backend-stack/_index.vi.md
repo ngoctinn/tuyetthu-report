@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.3.1"
+title: "Hướng dẫn Workshop 4.3.1"
 date: 2026-04-22
 weight: 1
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.3.1 - Triển khai backend stack
+# Hướng dẫn Workshop 4.3.1 - Triển khai backend stack
 
 ## Mục tiêu hướng dẫn
 - Đưa backend Lexi lên AWS bằng một lần deploy có thể kiểm chứng.

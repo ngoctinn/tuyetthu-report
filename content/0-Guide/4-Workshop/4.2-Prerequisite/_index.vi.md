@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.2"
+title: "Hướng dẫn Workshop 4.2"
 date: 2026-04-22
 weight: 2
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.2 - Chuẩn bị
+# Hướng dẫn Workshop 4.2 - Chuẩn bị
 
 ## Mục tiêu hướng dẫn
 - Chuẩn bị môi trường làm việc và các công cụ cần cho toàn bộ workshop.

@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.3"
+title: "Hướng dẫn Workshop 4.3"
 date: 2026-04-22
 weight: 3
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.3 - Triển khai backend
+# Hướng dẫn Workshop 4.3 - Triển khai backend
 
 ## Mục tiêu hướng dẫn
 - Deploy backend Lexi lên AWS và xác minh các đầu ra cần thiết cho frontend.
@@ -14,8 +14,8 @@ chapter: false
 
 ## Các file guide con
 
-- [5.3.1 Deploy backend stack](5.3.1-deploy-backend-stack/_index.vi.md)
-- [5.3.2 Test backend API](5.3.2-test-backend-api/_index.vi.md)
+- [4.3.1 Deploy backend stack](4.3.1-deploy-backend-stack/_index.vi.md)
+- [4.3.2 Test backend API](4.3.2-test-backend-api/_index.vi.md)
 
 ## AWS cần bám
 - AWS SAM, CloudFormation, API Gateway, Lambda, DynamoDB, Cognito, CloudWatch.

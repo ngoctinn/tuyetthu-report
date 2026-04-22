@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.4"
+title: "Hướng dẫn Workshop 4.4"
 date: 2026-04-22
 weight: 4
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.4 - Tích hợp frontend
+# Hướng dẫn Workshop 4.4 - Tích hợp frontend
 
 ## Mục tiêu hướng dẫn
 - Nối frontend Lexi với backend đã triển khai.
@@ -14,10 +14,10 @@ chapter: false
 
 ## Các file guide con
 
-- [5.4.1 Prepare frontend](5.4.1-prepare/_index.vi.md)
-- [5.4.2 Connect authentication and app layout](5.4.2-connect-authentication-and-app-layout/_index.vi.md)
-- [5.4.3 Verify frontend API flow](5.4.3-verify-frontend-api-flow/_index.vi.md)
-- [5.4.4 End-to-end browser check](5.4.4-end-to-end-browser-check/_index.vi.md)
+- [4.4.1 Prepare frontend](4.4.1-prepare/_index.vi.md)
+- [4.4.2 Connect authentication and app layout](4.4.2-connect-authentication-and-app-layout/_index.vi.md)
+- [4.4.3 Verify frontend API flow](4.4.3-verify-frontend-api-flow/_index.vi.md)
+- [4.4.4 End-to-end browser check](4.4.4-end-to-end-browser-check/_index.vi.md)
 
 ## AWS cần bám
 - Cognito, API Gateway, Lambda, DynamoDB, CloudWatch.

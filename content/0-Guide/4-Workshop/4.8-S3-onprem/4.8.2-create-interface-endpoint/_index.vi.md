@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.4-S3-onprem.2"
+title: "Hướng dẫn Workshop 4.8-S3-onprem.2"
 date: 2026-04-22
 weight: 2
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.4-S3-onprem.2 - Tạo interface endpoint
+# Hướng dẫn Workshop 4.8-S3-onprem.2 - Tạo interface endpoint
 
 ## Mục tiêu hướng dẫn
 - Tạo interface endpoint để dịch vụ AWS có thể được truy cập qua kết nối riêng.

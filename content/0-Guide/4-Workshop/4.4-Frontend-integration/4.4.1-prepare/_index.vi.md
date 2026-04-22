@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.4.1"
+title: "Hướng dẫn Workshop 4.4.1"
 date: 2026-04-22
 weight: 1
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.4.1 - Chuẩn bị frontend
+# Hướng dẫn Workshop 4.4.1 - Chuẩn bị frontend
 
 ## Mục tiêu hướng dẫn
 - Chuẩn bị frontend Lexi để có thể kết nối với backend đã deploy.

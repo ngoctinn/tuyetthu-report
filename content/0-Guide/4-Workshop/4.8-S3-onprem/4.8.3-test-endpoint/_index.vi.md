@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.4-S3-onprem.3"
+title: "Hướng dẫn Workshop 4.8-S3-onprem.3"
 date: 2026-04-22
 weight: 3
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.4-S3-onprem.3 - Kiểm thử endpoint
+# Hướng dẫn Workshop 4.8-S3-onprem.3 - Kiểm thử endpoint
 
 ## Mục tiêu hướng dẫn
 - Kiểm chứng endpoint đã được tạo có hoạt động đúng trong luồng truy cập private không.

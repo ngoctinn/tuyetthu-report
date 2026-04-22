@@ -19,17 +19,17 @@ Trang này là mục lục hướng dẫn cho chuỗi Workshop của Lexi. Mỗi
 
 ## Các file guide con
 
-- [5.1 Workshop overview](5.1-Workshop-overview/_index.vi.md)
-- [5.2 Prerequisite](5.2-Prerequisite/_index.vi.md)
-- [5.3 Backend deployment](5.3-Backend-deployment/_index.vi.md)
-- [5.4 Frontend integration](5.4-Frontend-integration/_index.vi.md)
-- [5.5 Policy](5.5-Policy/_index.vi.md)
-- [5.6 Cleanup](5.6-Cleanup/_index.vi.md)
+- [4.1 Workshop overview](4.1-Workshop-overview/_index.vi.md)
+- [4.2 Prerequisite](4.2-Prerequisite/_index.vi.md)
+- [4.3 Backend deployment](4.3-Backend-deployment/_index.vi.md)
+- [4.4 Frontend integration](4.4-Frontend-integration/_index.vi.md)
+- [4.5 Policy](4.5-Policy/_index.vi.md)
+- [4.6 Cleanup](4.6-Cleanup/_index.vi.md)
 
 ## Nhánh phụ về mạng và kết nối
 
-- [5.3-S3-vpc](5.3-S3-vpc/_index.vi.md): guide cho nhánh S3 qua VPC gateway endpoint.
-- [5.4-S3-onprem](5.4-S3-onprem/_index.vi.md): guide cho nhánh mô phỏng on-prem/private connectivity.
+- [4.7-S3-vpc](4.7-S3-vpc/_index.vi.md): guide cho nhánh S3 qua VPC gateway endpoint.
+- [4.8-S3-onprem](4.8-S3-onprem/_index.vi.md): guide cho nhánh mô phỏng on-prem/private connectivity.
 
 ## Cách dùng bộ guide này
 

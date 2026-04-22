@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.4-S3-onprem.4"
+title: "Hướng dẫn Workshop 4.8-S3-onprem.4"
 date: 2026-04-22
 weight: 4
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.4-S3-onprem.4 - Mô phỏng DNS
+# Hướng dẫn Workshop 4.8-S3-onprem.4 - Mô phỏng DNS
 
 ## Mục tiêu hướng dẫn
 - Mô phỏng DNS để hiểu cách tên miền/private name resolution ảnh hưởng đến truy cập endpoint.

@@ -14,10 +14,10 @@ Tài liệu này đã được chia nhỏ theo từng folder của `content`. H�
 
 - [Worklog](1-Worklog/_index.vi.md): cách viết 8 tuần thực tập như một hành trình triển khai liên tục.
 - [Proposal](2-Proposal/_index.vi.md): cách trình bày Lexi như một hệ thống đã hoàn thiện, có kiến trúc rõ ràng.
-- [Events](4-EventParticipated/_index.vi.md): cách ghi lại sự kiện đã tham gia và bài học rút ra.
-- [Workshop](5-Workshop/_index.vi.md): cách kể lại chuỗi workshop từ chuẩn bị đến bàn giao.
-- [Self-evaluation](6-Self-evaluation/_index.vi.md): cách tổng kết năng lực, thái độ và bài học cá nhân.
-- [Feedback](7-Feedback/_index.vi.md): cách viết nhận xét, góp ý và đề xuất cải thiện.
+- [Events](3-EventParticipated/_index.vi.md): cách ghi lại sự kiện đã tham gia và bài học rút ra.
+- [Workshop](4-Workshop/_index.vi.md): cách kể lại chuỗi workshop từ chuẩn bị đến bàn giao.
+- [Self-evaluation](5-Self-evaluation/_index.vi.md): cách tổng kết năng lực, thái độ và bài học cá nhân.
+- [Feedback](6-Feedback/_index.vi.md): cách viết nhận xét, góp ý và đề xuất cải thiện.
 
 ## Nguyên tắc chung
 

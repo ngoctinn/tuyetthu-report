@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.5"
+title: "Hướng dẫn Workshop 4.5"
 date: 2026-04-22
 weight: 5
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.5 - Chính sách truy cập
+# Hướng dẫn Workshop 4.5 - Chính sách truy cập
 
 ## Mục tiêu hướng dẫn
 - Hiểu và ghi lại phần access control của Lexi.

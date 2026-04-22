@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.6"
+title: "Hướng dẫn Workshop 4.6"
 date: 2026-04-22
 weight: 6
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.6 - Dọn dẹp
+# Hướng dẫn Workshop 4.6 - Dọn dẹp
 
 ## Mục tiêu hướng dẫn
 - Chốt trạng thái cuối, dọn tài nguyên và chuẩn bị bàn giao.

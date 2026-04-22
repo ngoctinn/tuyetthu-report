@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.3-S3-vpc.2"
+title: "Hướng dẫn Workshop 4.7-S3-vpc.2"
 date: 2026-04-22
 weight: 2
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.3-S3-vpc.2 - Kiểm thử gateway endpoint
+# Hướng dẫn Workshop 4.7-S3-vpc.2 - Kiểm thử gateway endpoint
 
 ## Mục tiêu hướng dẫn
 - Kiểm tra xem gateway endpoint có thực sự cho phép truy cập S3 qua VPC hay không.

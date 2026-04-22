@@ -1,12 +1,12 @@
 ---
-title: "Hướng dẫn Workshop 5.4.4"
+title: "Hướng dẫn Workshop 4.4.4"
 date: 2026-04-22
 weight: 4
 draft: true
 chapter: false
 ---
 
-# Hướng dẫn Workshop 5.4.4 - Kiểm tra trình duyệt end-to-end
+# Hướng dẫn Workshop 4.4.4 - Kiểm tra trình duyệt end-to-end
 
 ## Mục tiêu hướng dẫn
 - Kiểm tra toàn bộ luồng người dùng trong trình duyệt.
