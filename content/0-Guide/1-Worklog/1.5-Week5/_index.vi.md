@@ -26,7 +26,7 @@ chapter: false
 - Backend work on Lexi.
 - Kết quả.
 - Vấn đề gặp phải.
-- Kế hoạch tuần sau.
+- Định hướng tuần tiếp theo.
 
 ## Gợi ý nội dung nên mô tả
 - Tạo hoặc sửa Lambda, deploy API bằng SAM, test endpoint, đọc logs.

@@ -27,7 +27,7 @@ chapter: false
 - Liên hệ với Lexi.
 - Kết quả.
 - Thách thức.
-- Kế hoạch tuần sau.
+- Định hướng tuần tiếp theo.
 
 ## Gợi ý nội dung nên mô tả
 - Thiết kế sơ đồ, so sánh service options, đọc tài liệu course/repo/video.

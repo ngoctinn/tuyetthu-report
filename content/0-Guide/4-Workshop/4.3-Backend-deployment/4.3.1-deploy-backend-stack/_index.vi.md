@@ -31,7 +31,7 @@ chapter: false
 ## Gợi ý nội dung nên mô tả
 - Chạy build/deploy stack.
 - Xác nhận tài nguyên được tạo đúng.
-- Kiểm tra output như API URL, pool IDs hoặc các giá trị cấu hình khác.
+- Kiểm tra output như API URL, các giá trị cấu hình Cognito hoặc các giá trị cấu hình khác.
 - Nếu có lỗi, ghi cách đọc log và sửa.
 
 ## Cách viết cho đúng chất kỹ thuật

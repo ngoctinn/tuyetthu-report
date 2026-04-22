@@ -26,7 +26,7 @@ Trang này dùng để viết phần đề xuất và tổng quan dự án Lexi.
 4. Kiến trúc hệ thống và luồng dữ liệu.
 5. Các quyết định kỹ thuật quan trọng.
 6. Rủi ro đã lường trước và cách xử lý.
-7. Kết quả kỳ vọng hoặc kết quả đã đạt được.
+7. Kết quả đã đạt được.
 
 ## Lưu ý khi viết
 
@@ -34,3 +34,4 @@ Trang này dùng để viết phần đề xuất và tổng quan dự án Lexi.
 - Gắn kiến trúc với các folder thật của dự án như `lexi-be` và `lexi-fe`.
 - Tránh viết như một bản kế hoạch chưa thực hiện.
 - Nên dùng ví dụ từ profile, onboarding hoặc speaking session để mô tả cách hệ thống hoạt động.
+- Nếu nhắc tới flashcards, dashboard, leaderboard hoặc shop, chỉ mô tả đúng mức độ đã hoàn thiện trong Lexi; không gán số liệu live hay luồng API khi phần đó chưa có dữ liệu thật.

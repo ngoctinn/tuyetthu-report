@@ -25,7 +25,7 @@ chapter: false
 - Tối ưu và sửa lỗi.
 - Kết quả.
 - Thách thức.
-- Kế hoạch tuần sau.
+- Định hướng tuần tiếp theo.
 
 ## Gợi ý nội dung nên mô tả
 - Xem log, sửa lỗi runtime, kiểm tra route guard, rà soát response time.

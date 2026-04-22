@@ -25,7 +25,7 @@ chapter: false
 
 ## Liên hệ với Lexi
 - Giải thích việc frontend chuyển từ giao diện độc lập sang khu vực có bảo vệ của Lexi.
-- Nêu cách dashboard, profile và onboarding bắt đầu dùng dữ liệu thật từ backend.
+- Nêu cách profile và onboarding bắt đầu dùng dữ liệu thật từ backend; nếu nhắc dashboard thì chỉ mô tả đúng phần nào đã nối thật và phần nào còn là giao diện/mẫu hiển thị.
 
 ## Khung viết bắt buộc
 - Mục tiêu tích hợp.

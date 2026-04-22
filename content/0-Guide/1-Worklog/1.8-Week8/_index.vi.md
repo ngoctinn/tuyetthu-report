@@ -26,7 +26,7 @@ chapter: false
 - Handover readiness.
 - Kết quả.
 - Bài học.
-- Kế hoạch sau kỳ thực tập.
+- Định hướng sau kỳ thực tập.
 
 ## Gợi ý nội dung nên mô tả
 - Kiểm tra lại build/deploy, dọn cấu hình thừa, rà lỗi link/tài liệu.

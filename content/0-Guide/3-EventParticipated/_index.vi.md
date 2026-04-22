@@ -8,7 +8,7 @@ chapter: false
 
 # Hướng dẫn Events
 
-Trang này dùng để ghi lại các sự kiện đã tham gia trong thời gian thực tập. Với cấu trúc hiện tại, phần này nên tập trung vào một sự kiện chính và trình bày nó như một mốc học hỏi có ý nghĩa cho Lexi.
+Trang này dùng để ghi lại các sự kiện đã tham gia trong thời gian thực tập. Với cấu trúc hiện tại, phần này nên tập trung vào một sự kiện chính và trình bày nó như một mốc học hỏi có ý nghĩa cho quá trình thực tập và cho Lexi.
 
 ## Mỗi sự kiện nên có
 

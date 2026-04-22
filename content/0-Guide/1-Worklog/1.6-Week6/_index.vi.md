@@ -27,7 +27,7 @@ chapter: false
 - Gắn với Lexi frontend/backend.
 - Kết quả.
 - Khó khăn.
-- Kế hoạch tuần sau.
+- Định hướng tuần tiếp theo.
 
 ## Gợi ý nội dung nên mô tả
 - Xác thực token, gọi API từ frontend, debug lỗi tích hợp, đối chiếu response với database.

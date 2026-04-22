@@ -26,7 +26,7 @@ chapter: false
 - Ứng dụng vào Lexi.
 - Kết quả.
 - Khó khăn.
-- Kế hoạch tuần sau.
+- Định hướng tuần tiếp theo.
 
 ## Gợi ý nội dung nên mô tả
 - Đọc chapter/lab/video liên quan đến IAM và account setup.
@@ -37,4 +37,4 @@ chapter: false
 ## Cách viết cho đúng chất kỹ thuật
 - Viết cụ thể đã cấu hình gì, kiểm tra gì, lỗi gì phát sinh.
 - Tránh câu chung chung như “làm quen AWS”.
-- Phải thể hiện đây là bước khởi động của cả chuỗi 8 tuần, chưa đi vào triển khai chính.
+- Phải thể hiện đây là bước khởi động của cả chuỗi 8 tuần, đóng vai trò nền cho triển khai chính.

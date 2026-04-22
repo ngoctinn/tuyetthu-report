@@ -8,7 +8,7 @@ chapter: false
 
 # Hướng dẫn Feedback
 
-Trang này dùng để ghi lại ý kiến cá nhân về trải nghiệm thực tập và làm việc trên Lexi. Nội dung nên mang tính phản hồi thật, cụ thể và có thể dùng làm đầu vào để cải thiện cho các đợt thực tập sau.
+Trang này dùng để ghi lại ý kiến cá nhân về trải nghiệm thực tập nói chung. Lexi là dự án thực tập chính và là bối cảnh để minh họa, nhưng nội dung cần tập trung vào cảm nhận, đánh giá và đề xuất cải thiện cho toàn bộ kỳ thực tập.
 
 ## Nên phản hồi những gì
 
@@ -30,6 +30,6 @@ Trang này dùng để ghi lại ý kiến cá nhân về trải nghiệm thực
 ## Lưu ý khi viết
 
 - Không viết quá chung chung hoặc chỉ khen theo kiểu mẫu.
-- Nên liên hệ trực tiếp đến cách mentor, team và môi trường làm việc hỗ trợ việc hoàn thiện Lexi.
+- Nên liên hệ trực tiếp đến cách mentor, team và môi trường làm việc hỗ trợ quá trình thực tập và việc hoàn thiện Lexi.
 - Giữ giọng văn lịch sự, rõ ràng và có tính xây dựng.
 - Nếu có câu hỏi phụ trong form, hãy trả lời ngắn gọn nhưng đủ ý.

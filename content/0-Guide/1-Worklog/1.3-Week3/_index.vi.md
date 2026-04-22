@@ -18,7 +18,7 @@ chapter: false
 
 ## Cần liên hệ với Lexi
 - Giải thích hạ tầng này liên hệ thế nào đến nơi chạy backend/frontend và nơi lưu dữ liệu của Lexi.
-- Phải cho thấy Lexi không còn là ý tưởng mà đã có cách tổ chức tài nguyên rõ hơn.
+- Phải cho thấy Lexi đã có cách tổ chức tài nguyên rõ hơn, thay vì chỉ dừng ở mức mô hình thử nghiệm.
 
 ## Khung viết bắt buộc
 - Mục tiêu tuần.
@@ -27,7 +27,7 @@ chapter: false
 - Áp dụng cho kiến trúc Lexi.
 - Kết quả.
 - Khó khăn.
-- Kế hoạch tuần sau.
+- Định hướng tuần tiếp theo.
 
 ## Gợi ý nội dung nên mô tả
 - Dựng instance, kiểm tra kết nối mạng, cấu hình security group.

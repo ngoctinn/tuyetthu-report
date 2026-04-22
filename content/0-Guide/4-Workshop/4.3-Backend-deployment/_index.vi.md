@@ -22,7 +22,7 @@ chapter: false
 - Nếu kiểm thử API, có thể dùng Postman hoặc công cụ tương đương.
 
 ## Liên hệ với Lexi
-- Nêu backend deployment tạo ra API URL, UserPoolId, UserPoolClientId và các output nào khác cho Lexi.
+- Nêu backend deployment tạo ra các output cần cho frontend, đặc biệt là API URL và các giá trị cấu hình Cognito cho Lexi.
 - Chỉ ra backend đã trở thành hợp đồng thực tế cho frontend như thế nào.
 
 ## Khung viết bắt buộc
