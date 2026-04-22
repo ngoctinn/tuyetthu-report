@@ -8,6 +8,8 @@ pre : " <b> 4.3.1 </b> "
 
 This step brings the Lexi backend online on AWS so the frontend can receive the outputs it needs.
 
+This is the point where the backend design becomes a live cloud resource set. Once the stack is deployed, Lexi has a real API, DynamoDB table, Cognito resources, and configuration values that the frontend can connect to.
+
 1. Open the `lexi-be` repository in the workspace.
 2. Build the backend stack with SAM.
 

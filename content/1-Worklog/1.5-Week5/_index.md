@@ -16,6 +16,8 @@ pre: " <b> 1.5. </b> "
 * Connect the frontend to the Lexi backend through the auth flow and profile API, then validate end-to-end flows.
 * Polish the basic UI and document the remaining issues.
 
+This week is where backend outputs begin showing up clearly in the user interface. The notes for week 5 should show how `lexi-fe` moves from a standalone frontend into an authenticated app shell with real profile and dashboard data.
+
 ### Tasks carried out this week
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |

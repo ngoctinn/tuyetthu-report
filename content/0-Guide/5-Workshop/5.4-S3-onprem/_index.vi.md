@@ -1,0 +1,45 @@
+---
+title: "Hướng dẫn Workshop 5.4-S3-onprem"
+date: 2026-04-22
+weight: 4
+draft: true
+chapter: false
+---
+
+# Hướng dẫn Workshop 5.4-S3-onprem - Mô phỏng on-prem
+
+## Mục tiêu hướng dẫn
+- Mô phỏng truy cập dịch vụ AWS từ môi trường on-prem/private network.
+- Hiểu cách DNS, endpoint và network boundary phối hợp với nhau.
+
+## Các file guide con
+
+- [5.4.1 Prepare environment](5.4.1-prepare/_index.vi.md)
+- [5.4.2 Create interface endpoint](5.4.2-create-interface-endpoint/_index.vi.md)
+- [5.4.3 Test endpoint](5.4.3-test-endpoint/_index.vi.md)
+- [5.4.4 DNS simulation](5.4.4-dns-simulation/_index.vi.md)
+
+## AWS cần bám
+- VPC, interface endpoint, private DNS, Route 53, S3, security group, client host/EC2.
+
+## Liên hệ với Lexi
+- Nêu đây là nhánh giúp người viết hiểu thêm về private connectivity và cách nghĩ về deployment network cho Lexi.
+- Phần này hỗ trợ tư duy kiến trúc hơn là chức năng người dùng.
+
+## Khung viết bắt buộc
+- Mục tiêu nhánh.
+- Chuẩn bị môi trường mô phỏng.
+- Tạo interface endpoint.
+- Kiểm thử endpoint.
+- DNS simulation.
+- Kết quả.
+
+## Gợi ý nội dung nên mô tả
+- Chuẩn bị host test hoặc môi trường mô phỏng.
+- Tạo endpoint và private DNS.
+- Kiểm thử truy cập, thay đổi DNS, so sánh kết quả.
+
+## Cách viết cho đúng chất kỹ thuật
+- Nhấn vào cách private connectivity hoạt động chứ không chỉ cấu hình.
+- Giải thích vì sao DNS quan trọng trong nhánh này.
+- Gắn bài học với tư duy thiết kế hạ tầng của Lexi.

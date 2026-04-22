@@ -16,6 +16,8 @@ pre: " <b> 1.6. </b> "
 * Tinh chỉnh backend, frontend và xử lý các lỗi phát sinh.
 * Hoàn thiện tài liệu kỹ thuật và ghi chú kiểm thử.
 
+Tuần này là giai đoạn xác nhận hệ thống đã đi đúng hướng trước khi bước sang phần chốt quy ước truy cập và cleanup. Nội dung cần làm rõ điều gì đã ổn định, điều gì vẫn còn phải sửa, và kết quả kiểm thử đang nói gì về trạng thái hiện tại của Lexi.
+
 ### Các công việc thực hiện trong tuần
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |

@@ -36,4 +36,4 @@ hugo version
 ```
 
 #### Section summary
-After this preparation, the environment is ready for building, testing, and documenting Lexi in one consistent setup.
+After this preparation, the environment is ready for building, testing, and documenting Lexi in one consistent setup. It is the starting point for the backend deployment, frontend integration, and final handover sections that follow.

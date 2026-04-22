@@ -17,6 +17,8 @@ pre: " <b> 1.7. </b> "
 * Fix the remaining bugs and improve system stability.
 * Update the report/workshop pages and internal links related to the project, including the cleanup of duplicated workshop paths.
 
+This week is the stage where the whole report and system move closer to a finished state. The content should show that the product is more stable, the documentation is cleaner, and the internal links are reliable enough to enter the final submission week.
+
 ### Tasks carried out this week
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |

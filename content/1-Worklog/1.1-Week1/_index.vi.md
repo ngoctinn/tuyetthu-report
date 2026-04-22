@@ -11,6 +11,8 @@ pre: " <b> 1.1. </b> "
 
 Tuần 1 đặt nền cho toàn bộ worklog 8 tuần. Giai đoạn này tập trung vào việc làm quen với mentor, xác định phạm vi thực tập và nắm bức tranh tổng quan của Lexi trước khi đi sâu vào các phần triển khai ở những tuần sau. Tài liệu Cloud Journey được dùng chủ yếu để ôn lại nền tảng AWS và hỗ trợ việc thiết lập môi trường ban đầu.
 
+Phần này nên được đọc như một bước mở đầu của hành trình triển khai, không phải một ghi chú học tập rời rạc. Từ tuần 2 trở đi, nội dung cần bắt đầu dẫn dần sang các đầu ra thật của Lexi như hạ tầng, API, guard, onboarding và tài liệu report.
+
 
 ### Mục tiêu tuần 1:
 

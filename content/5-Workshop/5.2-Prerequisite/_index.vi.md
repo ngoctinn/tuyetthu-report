@@ -36,4 +36,4 @@ hugo version
 ```
 
 #### Tóm tắt
-Sau khi chuẩn bị xong, môi trường đã sẵn sàng để xây dựng, kiểm thử và ghi nhận kết quả của Lexi trong cùng một cấu hình thống nhất.
+Sau khi chuẩn bị xong, môi trường đã sẵn sàng để xây dựng, kiểm thử và ghi nhận kết quả của Lexi trong cùng một cấu hình thống nhất. Đây là bước đệm để đi vào các phần triển khai backend, tích hợp frontend và bàn giao cuối cùng của workshop.

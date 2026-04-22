@@ -14,6 +14,8 @@ pre: " <b> 1.4. </b> "
 * Set up the main infrastructure pieces needed for the profile and authentication flow.
 * Create the skeleton for the profile module and the first `GET /profile` and `PATCH /profile` APIs of the real project.
 
+This week is where the backend architecture starts turning into a working system. The notes should make it clear which parts have become infrastructure, which parts have become APIs, and which parts are still waiting for the frontend connection in the following week.
+
 ### Tasks carried out this week
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |

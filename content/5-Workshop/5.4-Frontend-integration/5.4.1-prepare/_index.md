@@ -6,7 +6,7 @@ chapter : false
 pre : " <b> 4.4.1 </b> "
 ---
 
-This step brings `lexi-fe` into a state where it can talk to the deployed backend.
+This step brings `lexi-fe` into a state where it can talk to the deployed backend. These values come directly from the backend deployment outputs, so they must be configured correctly before the auth and profile flows can work.
 
 1. Configure the environment variables for the API URL, Cognito User Pool ID, and Cognito App Client ID.
 2. Install the frontend dependencies.

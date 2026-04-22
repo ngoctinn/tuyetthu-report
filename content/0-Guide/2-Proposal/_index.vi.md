@@ -1,0 +1,36 @@
+---
+title: "Hướng dẫn Proposal"
+date: 2026-04-22
+weight: 2
+draft: true
+chapter: false
+---
+
+# Hướng dẫn Proposal
+
+Trang này dùng để viết phần đề xuất và tổng quan dự án Lexi. Dù tên là proposal, nội dung nên cho thấy Lexi là một sản phẩm đã được xây dựng xong, có mục tiêu rõ ràng, kiến trúc rõ ràng và luồng người dùng hoàn chỉnh.
+
+## Những ý chính cần có
+
+- Bối cảnh vấn đề: người học cần một hệ thống luyện tiếng Anh có cá nhân hóa và lưu trạng thái liên tục.
+- Giải pháp Lexi: kết hợp backend AWS serverless, frontend Next.js và report site Hugo trong một trải nghiệm thống nhất.
+- Kiến trúc: mô tả rõ backend, frontend, xác thực, dữ liệu và cách chúng nối với nhau.
+- Tính năng cốt lõi: authentication, profile, onboarding, speaking sessions, flashcards, vocabulary translation, progress tracking và dashboard.
+- Lý do chọn công nghệ: giải thích vì sao các công nghệ đó phù hợp với một sản phẩm nhỏ nhưng thực tế.
+
+## Cách trình bày nên đi theo
+
+1. Tóm tắt dự án.
+2. Bối cảnh và vấn đề cần giải quyết.
+3. Giải pháp của Lexi.
+4. Kiến trúc hệ thống và luồng dữ liệu.
+5. Các quyết định kỹ thuật quan trọng.
+6. Rủi ro đã lường trước và cách xử lý.
+7. Kết quả kỳ vọng hoặc kết quả đã đạt được.
+
+## Lưu ý khi viết
+
+- Dùng ngôn ngữ khẳng định và thì quá khứ.
+- Gắn kiến trúc với các folder thật của dự án như `lexi-be` và `lexi-fe`.
+- Tránh viết như một bản kế hoạch chưa thực hiện.
+- Nên dùng ví dụ từ profile, onboarding hoặc speaking session để mô tả cách hệ thống hoạt động.

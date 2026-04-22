@@ -14,6 +14,8 @@ pre: " <b> 1.3. </b> "
 * Redraw the solution architecture, data flow, and authentication flow at a high level.
 * Prepare the backlog for the phase where `lexi-be`, `lexi-fe`, and `lexi-report` updates start to be built.
 
+This week should be read as the bridge from structure review to real implementation planning. The notes here should point directly to the deliverables that can be built in the following week, such as the backend stack, profile APIs, route guards, and onboarding flow.
+
 ### Tasks carried out this week
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |

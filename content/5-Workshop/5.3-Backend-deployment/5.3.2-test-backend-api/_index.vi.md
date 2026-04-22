@@ -9,6 +9,8 @@ pre : " <b> 4.3.2 </b> "
 #### Kiểm thử profile API
 Sau khi backend được triển khai, cần xác minh rằng các endpoint profile hoạt động đúng trong bối cảnh Lexi.
 
+Phần kiểm thử này xác nhận rằng API không chỉ phản hồi được mà còn tuân theo đúng luồng dữ liệu của hệ thống: người dùng được xác thực, dữ liệu đi qua API Gateway và Lambda, rồi được lưu lại vào DynamoDB.
+
 1. Gửi request đã xác thực đến `GET /profile` và xác nhận API trả về profile của người dùng hiện tại.
 2. Gửi request đã xác thực đến `PATCH /profile` để cập nhật một trường trong profile như tên hiển thị hoặc thiết lập học tập.
 3. Kiểm tra log backend và bảng DynamoDB để xác nhận thay đổi được ghi lại.

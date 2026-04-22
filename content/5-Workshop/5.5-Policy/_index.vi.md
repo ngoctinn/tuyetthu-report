@@ -8,6 +8,8 @@ pre : " <b> 4.5. </b> "
 
 Các lớp kiểm soát truy cập này là phần bảo vệ cho toàn bộ luồng ứng dụng Lexi, đảm bảo chỉ người dùng đã xác thực mới đi vào vùng riêng và backend chỉ được cấp đúng quyền cần thiết.
 
+Đây là lớp biên giới cuối cùng giữa phần public và phần protected của hệ thống, nên nó gắn chặt với auth flow, profile flow và các tài nguyên backend đã được deploy ở các phần trước.
+
 Phần này nối luồng xác thực với luồng truy cập dữ liệu thực tế. Nó cho thấy người dùng đã đăng nhập sẽ đi vào API được bảo vệ như thế nào, token được kiểm tra ra sao và mỗi quyền AWS được giới hạn đúng trong phạm vi tài nguyên mà Lexi sử dụng.
 
 - **Amazon Cognito** bảo vệ ứng dụng và xác định người dùng.

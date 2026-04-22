@@ -1,0 +1,38 @@
+---
+title: "Hướng dẫn Workshop 5.5"
+date: 2026-04-22
+weight: 5
+draft: true
+chapter: false
+---
+
+# Hướng dẫn Workshop 5.5 - Chính sách truy cập
+
+## Mục tiêu hướng dẫn
+- Hiểu và ghi lại phần access control của Lexi.
+- Làm rõ ranh giới giữa phần public và protected của hệ thống.
+
+## AWS cần bám
+- IAM, Cognito, token validation, policy/role configuration, CloudWatch nếu cần xác minh.
+- Có thể nhắc thêm S3 hoặc các tài nguyên liên quan nếu policy chạm tới chúng.
+
+## Liên hệ với Lexi
+- Giải thích cách policy bảo vệ app shell, API và dữ liệu người dùng của Lexi.
+- Nêu rõ vì sao chỉ người dùng đã xác thực mới đi vào phần private.
+
+## Khung viết bắt buộc
+- Mục tiêu policy.
+- Thiết kế quyền truy cập.
+- Kiểm tra allowed/denied access.
+- Tác động lên Lexi.
+- Kết quả.
+
+## Gợi ý nội dung nên mô tả
+- Định nghĩa hoặc rà soát roles/policies.
+- Test các trường hợp được phép và bị chặn.
+- Xác nhận token hoặc quyền truy cập hoạt động đúng.
+
+## Cách viết cho đúng chất kỹ thuật
+- Viết theo hướng least privilege và access boundary rõ ràng.
+- Đừng chỉ kể tên policy; hãy nói policy đó bảo vệ cái gì trong Lexi.
+- Phần này nên cho thấy lớp bảo vệ chứ không phải chỉ là cấu hình kỹ thuật.

@@ -10,9 +10,9 @@ pre: " <b> 5. </b> "
 ⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
 {{% /notice %}}
 
-Trong suốt thời gian thực tập tại **Công ty TNHH Amazon Web Services Vietnam** từ **09/03/2026** đến **02/05/2026**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế. Tôi đã tham gia vào dự án Lexi, qua đó cải thiện kỹ năng về backend, tích hợp frontend, viết tài liệu và giải quyết vấn đề.
+Trong suốt thời gian thực tập tại **Công ty TNHH Amazon Web Services Vietnam** từ **09/03/2026** đến **02/05/2026**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế. Tôi đã tham gia vào dự án Lexi, qua đó cải thiện kỹ năng về backend serverless, tích hợp frontend, viết tài liệu và giải quyết vấn đề.
 
-Trong quá trình thực tập, tôi luôn cố gắng hoàn thành công việc đúng hạn, tuân thủ nội quy, và chủ động trao đổi với mentor cũng như các thành viên trong team để đảm bảo công việc đi đúng hướng với mục tiêu của dự án.
+Trong quá trình thực tập, tôi luôn cố gắng hoàn thành công việc đúng hạn, tuân thủ nội quy, và chủ động trao đổi với mentor cũng như các thành viên trong team để đảm bảo công việc đi đúng hướng với mục tiêu của dự án Lexi. Việc đi qua các giai đoạn như proposal, workshop, backend deployment, frontend integration và cleanup giúp tôi hiểu rõ hơn cách một sản phẩm thật được xây dựng và bàn giao.
 
 Để phản ánh một cách khách quan quá trình thực tập, tôi xin tự đánh giá bản thân dựa trên các tiêu chí dưới đây:
 
@@ -31,8 +31,12 @@ Trong quá trình thực tập, tôi luôn cố gắng hoàn thành công việc
 | 11  | **Đóng góp vào dự án/tổ chức**      | Góp phần giúp dự án tiến triển thông qua triển khai, viết tài liệu và hỗ trợ công việc           | ✅   | ☐   | ☐          |
 | 12  | **Tổng thể**                        | Đánh giá chung về toàn bộ quá trình thực tập                                                     | ✅   | ☐   | ☐          |
 
+### Nhìn lại dự án Lexi
+
+Khi làm việc trên Lexi, tôi hiểu rõ hơn cách backend, frontend và report phải đi cùng một câu chuyện chung thì sản phẩm mới dễ sử dụng và dễ giải thích. Phần backend giúp tôi rèn luyện tư duy về API, auth và dữ liệu; phần frontend giúp tôi hiểu cách kết nối luồng xác thực với trải nghiệm người dùng; còn phần report giúp tôi luyện cách viết lại kỹ thuật theo ngôn ngữ dễ đọc và có cấu trúc.
+
 ### Cần cải thiện
 
-* Nâng cao tính kỷ luật hơn nữa để duy trì nhịp làm việc ổn định hơn.
-* Cải thiện tốc độ tư duy và xử lý khi gặp các vấn đề chưa quen thuộc.
-* Chủ động hơn trong việc báo cáo tiến độ và các khó khăn gặp phải trong công việc hằng ngày.
+* Nâng cao tính kỷ luật hơn nữa để duy trì nhịp làm việc ổn định hơn trong các giai đoạn tích hợp và kiểm thử.
+* Cải thiện tốc độ tư duy và xử lý khi gặp các vấn đề chưa quen thuộc, đặc biệt là khi debug lỗi backend/frontend cùng lúc.
+* Chủ động hơn trong việc báo cáo tiến độ và các khó khăn gặp phải trong công việc hằng ngày để mentor nắm rõ trạng thái dự án sớm hơn.

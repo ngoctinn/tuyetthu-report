@@ -15,7 +15,7 @@ Phần này trình bày đề xuất Lexi theo cấu trúc proposal đầy đủ
 ## Ứng dụng luyện nói tiếng Anh trên AWS Serverless với các luồng học tập cốt lõi
 
 ### 1. Tóm tắt dự án
-Lexi là nền tảng web phục vụ người học tiếng Anh muốn luyện nói đều đặn, theo dõi tiến độ và quản lý hồ sơ học tập trong một hệ thống thống nhất. Dự án kết hợp backend serverless trên AWS và frontend Next.js để cung cấp các luồng xác thực, hồ sơ, onboarding, session, flashcards và khu vực ứng dụng chính. Mục tiêu là tạo ra một trải nghiệm học tập gọn, rõ và có thể mở rộng, thay vì buộc người dùng phải ghép nhiều công cụ rời rạc.
+Lexi là nền tảng web phục vụ người học tiếng Anh muốn luyện nói đều đặn, hoàn thành onboarding theo nhu cầu cá nhân, ôn lại từ vựng bằng flashcards và theo dõi tiến độ học trong cùng một hệ thống. Dự án kết hợp backend serverless trên AWS, frontend Next.js và report site Hugo để tạo ra một trải nghiệm học tập liên tục: tạo tài khoản, xác thực, vào onboarding, tham gia các phiên luyện nói, xem tiến độ trên profile và dashboard, rồi quay lại học tiếp với bối cảnh đã được lưu lại từ trước. Mục tiêu là xây dựng một sản phẩm rõ ràng, gọn và có thể mở rộng thay vì buộc người học phải ghép nhiều công cụ rời rạc.
 
 ### 2. Bối cảnh và giải pháp
 
@@ -40,7 +40,7 @@ Lexi tiếp cận bài toán này bằng kiến trúc AWS-native và App Router 
 | 🧭 Onboarding | Dẫn người dùng mới vào luồng khởi tạo phù hợp |
 | 🗣️ Session | Hỗ trợ luồng luyện nói và lịch sử phiên |
 | 🧠 Flashcards | Ôn tập từ vựng với cơ chế SRS |
-| 📊 Dashboard & điều hướng | Đưa người dùng tới các module học, leaderboard và shop |
+| 📊 Dashboard & hồ sơ | Hiển thị streak, từ đã học, phiên gần nhất và trạng thái học tập |
 
 #### Hiệu quả vận hành
 Kiến trúc serverless giúp backend không cần máy chủ luôn bật, giảm chi phí duy trì và đơn giản hóa việc vận hành. Phần frontend được tách rõ khỏi lớp API, nên hệ thống dễ bảo trì và có thể mở rộng dần theo các module học tập mới.
@@ -82,7 +82,7 @@ Khởi tạo repository, thống nhất stack, dựng backend/serverless foundat
 Kết nối Cognito, hoàn thiện profile API, xây dựng guard cho route bảo vệ và luồng onboarding.
 
 **Giai đoạn 3 — Trải nghiệm học tập**  
-Triển khai session, flashcards, dashboard và các màn hình phụ trợ để tạo luồng sử dụng xuyên suốt.
+Triển khai session, flashcards, dashboard, profile và các màn hình phụ trợ để tạo luồng sử dụng xuyên suốt.
 
 **Giai đoạn 4 — Ổn định & chốt báo cáo**  
 Kiểm thử hợp đồng API, sửa lỗi tích hợp, hoàn thiện tài liệu và chuẩn hóa nội dung báo cáo Hugo.
@@ -110,6 +110,6 @@ Kiểm thử hợp đồng API, sửa lỗi tích hợp, hoàn thiện tài li�
 
 ### 8. Bước tiếp theo
 - Mở rộng thêm các module học tập và công cụ hỗ trợ người học.
-- Cải thiện dashboard, theo dõi tiến độ và các màn hình phụ trợ.
+- Cải thiện dashboard, profile, theo dõi tiến độ và các màn hình phụ trợ.
 - Chuẩn hóa lại nội dung báo cáo song ngữ và rà soát liên kết/hình ảnh trước khi chốt nộp.
 - Tiếp tục tinh chỉnh flashcards, session và các luồng liên quan để hoàn thiện trải nghiệm end-to-end.

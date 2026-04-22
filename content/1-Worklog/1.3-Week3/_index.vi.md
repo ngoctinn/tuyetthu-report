@@ -14,6 +14,8 @@ pre: " <b> 1.3. </b> "
 * Vẽ lại kiến trúc giải pháp, luồng dữ liệu và luồng xác thực ở mức tổng quan.
 * Chuẩn bị backlog cho giai đoạn bắt đầu xây dựng các cập nhật cho `lexi-be`, `lexi-fe` và `lexi-report`.
 
+Tuần này nên được xem là cầu nối từ việc đọc cấu trúc sang việc lập kế hoạch triển khai thật. Các ghi chú ở đây cần dẫn thẳng tới những đầu ra có thể xây dựng ở tuần sau như backend stack, profile APIs, route guards và onboarding flow.
+
 ### Các công việc thực hiện trong tuần
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |

@@ -11,6 +11,8 @@ pre: " <b> 1.1. </b> "
 
 Week 1 sets the foundation for the full 8-week worklog. This week focuses on getting familiar with the mentor team, defining the internship scope, and understanding Lexi at a high level before moving into the implementation-heavy weeks. Cloud Journey materials are used mainly to refresh AWS fundamentals and support the initial environment setup.
 
+This chapter should read as the opening stage of the delivery narrative, not as an isolated study log. From week 2 onward, the worklog should start pointing toward concrete Lexi deliverables such as the infrastructure stack, APIs, route guards, onboarding, and report documentation.
+
 
 ### Week 1 Objectives:
 

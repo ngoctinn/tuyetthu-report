@@ -17,6 +17,8 @@ pre: " <b> 1.6. </b> "
 * Refine the backend and frontend, and fix the issues found during testing.
 * Update the technical notes and test records.
 
+This week is the validation stage before the report moves into final access-control notes and cleanup. The content should make it clear what has stabilized, what still needs fixing, and what the test results say about the current state of Lexi.
+
 ### Tasks carried out this week
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |

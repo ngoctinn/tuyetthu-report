@@ -6,6 +6,9 @@ chapter: false
 ---
 
 # Báo cáo thực tập
+
+Tài liệu này ghi lại quá trình thực tập của dự án Lexi, một nền tảng học tiếng Anh được xây dựng theo hướng cá nhân hóa. Báo cáo được tổ chức để người đọc có thể theo dõi một mạch xuyên suốt từ bối cảnh dự án, kiến trúc hệ thống, quá trình triển khai cho đến kết quả cuối cùng của kỳ thực tập.
+
 ### Thông tin sinh viên:
 &emsp; **Họ và tên:** Nguyễn Thị Tuyết Thư
 
@@ -15,17 +18,15 @@ chapter: false
 
 &emsp; **Trường:** Đại học Sài Gòn
 
-&emsp; **Ngành:** -
+&emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Vietnam
 
-&emsp; **Lớp:** -
-
-&emsp; **Công ty thực tập:** -
-
-&emsp; **Vị trí thực tập:** -
+&emsp; **Vị trí thực tập:** Thực tập sinh
 
 &emsp; **Thời gian thực tập:** Từ ngày 09/03/2026 đến ngày 02/05/2026
 
-![Ảnh đại diện của bạn](/images/avatar.png)
+![Ảnh đại diện](/images/avatar.png)
+
+Báo cáo này được chia thành các phần chính gồm worklog, proposal, events, workshop, tự đánh giá và feedback. Mỗi phần phản ánh một khía cạnh khác nhau của quá trình thực tập và cách hệ thống Lexi được xây dựng, kiểm thử và hoàn thiện.
 
 
 

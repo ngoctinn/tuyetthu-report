@@ -1,0 +1,40 @@
+---
+title: "Guide Worklog Tuần 1"
+date: 2026-04-22
+weight: 1
+draft: true
+chapter: false
+---
+
+# Hướng dẫn Worklog Tuần 1
+
+## Mục tiêu hướng dẫn
+- Định hướng tuần đầu như giai đoạn làm quen môi trường, tài khoản và quy tắc học AWS.
+- Bắt buộc nối kiến thức nhập môn vào việc chuẩn bị cho Lexi.
+
+## AWS cần bám
+- IAM, AWS Management Console, AWS CLI, CloudShell, MFA, cấu hình profile local.
+- Nguồn học phải được dẫn từ Cloud Journey, GitHub repo hoặc playlist YouTube tương ứng.
+
+## Cần liên hệ với Lexi
+- Nêu cách tuần này giúp chuẩn bị workspace cho `lexi-be`, `lexi-fe`, `lexi-report`.
+- Nếu có setup môi trường, phải nói rõ công cụ nào phục vụ phần nào của dự án.
+
+## Khung viết bắt buộc
+- Mục tiêu tuần.
+- Học từ AWS course: theory + lab.
+- Ứng dụng vào Lexi.
+- Kết quả.
+- Khó khăn.
+- Kế hoạch tuần sau.
+
+## Gợi ý nội dung nên mô tả
+- Đọc chapter/lab/video liên quan đến IAM và account setup.
+- Tạo hoặc kiểm tra user, role, policy, MFA, CLI profile.
+- Cài môi trường làm việc ban đầu cho repo Lexi.
+- Ghi nhận vấn đề môi trường và cách xử lý.
+
+## Cách viết cho đúng chất kỹ thuật
+- Viết cụ thể đã cấu hình gì, kiểm tra gì, lỗi gì phát sinh.
+- Tránh câu chung chung như “làm quen AWS”.
+- Phải thể hiện đây là bước khởi động của cả chuỗi 8 tuần, chưa đi vào triển khai chính.

@@ -1,0 +1,36 @@
+---
+title: "Hướng dẫn Workshop 5.4-S3-onprem.1"
+date: 2026-04-22
+weight: 1
+draft: true
+chapter: false
+---
+
+# Hướng dẫn Workshop 5.4-S3-onprem.1 - Chuẩn bị môi trường
+
+## Mục tiêu hướng dẫn
+- Chuẩn bị môi trường mô phỏng cho luồng truy cập on-prem/private.
+- Xác định các điều kiện cần trước khi tạo endpoint.
+
+## AWS cần bám
+- VPC, EC2/client host, security group, DNS settings, S3.
+
+## Liên hệ với Lexi
+- Giải thích bước chuẩn bị này giúp người viết hiểu cách một môi trường deploy được đặt nền cho Lexi.
+- Gắn với tư duy tổ chức network và hạ tầng trước khi kết nối dịch vụ.
+
+## Khung viết bắt buộc
+- Mục tiêu chuẩn bị.
+- Môi trường mô phỏng.
+- Kiểm tra prerequisite.
+- Kết quả.
+
+## Gợi ý nội dung nên mô tả
+- Tạo hoặc kiểm tra host test.
+- Chuẩn bị network và security prerequisite.
+- Xác nhận môi trường sẵn sàng cho các bước sau.
+
+## Cách viết cho đúng chất kỹ thuật
+- Phải nói rõ đang chuẩn bị cái gì và để làm gì.
+- Đừng viết kiểu chung chung “setup environment”.
+- Đây là nền để các bước endpoint và DNS có ý nghĩa.

@@ -11,6 +11,8 @@ pre: " <b> 1.2. </b> "
 
 Week 2 shifts from orientation into a deeper read of the system structure so the project work can start with enough context. The focus this week is the backend, frontend, report site, and the AWS services Lexi uses, so the pieces can be connected into one clear picture.
 
+This chapter should read as the transition from observation to delivery preparation. The notes from week 2 should start mapping to concrete Lexi outputs such as the SAM template, profile APIs, route guards, the onboarding flow, and the report structure, so week 3 can move directly into project work.
+
 
 ### Week 2 Objectives:
 

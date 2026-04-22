@@ -8,6 +8,8 @@ pre : " <b> 4.3.1 </b> "
 
 Mục tiêu của bước này là đưa backend Lexi lên AWS để lấy các output dùng cho frontend.
 
+Đây là điểm mà thiết kế backend chuyển thành hạ tầng chạy thật. Khi stack được deploy, Lexi không còn chỉ là sơ đồ hay tài liệu mô tả nữa mà đã có API, DynamoDB table, Cognito resources và các giá trị cấu hình để frontend kết nối vào.
+
 1. Mở repository `lexi-be` trong workspace.
 2. Build backend stack bằng SAM.
 

@@ -6,7 +6,7 @@ chapter : false
 pre : " <b> 4.4.1 </b> "
 ---
 
-Đây là bước đưa `lexi-fe` vào trạng thái có thể giao tiếp với backend đã triển khai.
+Đây là bước đưa `lexi-fe` vào trạng thái có thể giao tiếp với backend đã triển khai. Các giá trị này chính là output sinh ra từ bước backend deployment ở phần trước, nên chúng phải được cấu hình đúng trước khi auth flow và profile flow có thể hoạt động.
 
 1. Cấu hình các biến môi trường cho API URL, Cognito User Pool ID và Cognito App Client ID.
 2. Cài đặt dependency cho frontend.

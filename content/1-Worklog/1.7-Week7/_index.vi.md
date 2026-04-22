@@ -16,6 +16,8 @@ pre: " <b> 1.7. </b> "
 * Sửa các lỗi còn lại và tăng tính ổn định của hệ thống.
 * Cập nhật phần report/workshop và các liên kết nội bộ liên quan đến project, bao gồm dọn các đường dẫn workshop bị trùng.
 
+Tuần này là giai đoạn đưa toàn bộ báo cáo và hệ thống vào trạng thái gần hoàn tất nhất. Nội dung cần cho thấy sản phẩm đã ổn định hơn, tài liệu đã sạch hơn, và các liên kết nội bộ đã đủ tin cậy để bước sang tuần chốt nộp.
+
 ### Các công việc thực hiện trong tuần
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |

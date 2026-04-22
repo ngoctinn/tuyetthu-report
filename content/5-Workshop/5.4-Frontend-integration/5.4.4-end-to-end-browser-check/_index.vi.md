@@ -9,6 +9,8 @@ pre : " <b> 4.4.4 </b> "
 #### Kiểm tra trình duyệt
 Bước frontend cuối cùng này kiểm tra toàn bộ hành trình người dùng ngay trên trình duyệt và xác nhận trải nghiệm đã sẵn sàng để bàn giao.
 
+Đây là bằng chứng cuối cùng cho thấy shell bảo vệ, dữ liệu profile và bố cục responsive của Lexi hoạt động cùng nhau trước khi phần frontend được xem là hoàn tất.
+
 1. Mở ứng dụng trên trình duyệt và xác nhận bố cục chính.
 2. Đăng nhập và chuyển sang dashboard.
 3. Tải profile người dùng và xác nhận trang hiển thị dữ liệu từ backend.

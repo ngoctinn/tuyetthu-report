@@ -16,6 +16,8 @@ pre: " <b> 1.5. </b> "
 * Kết nối frontend với backend của Lexi thông qua auth flow và profile API, rồi kiểm tra end-to-end.
 * Hoàn thiện giao diện cơ bản và ghi lại các vấn đề còn lại.
 
+Tuần này là thời điểm các output từ backend bắt đầu xuất hiện rõ trên giao diện người dùng. Những ghi chú trong tuần 5 nên cho thấy cách `lexi-fe` chuyển từ một frontend độc lập sang app shell có xác thực, profile và dashboard thật.
+
 ### Các công việc thực hiện trong tuần
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |

@@ -12,6 +12,8 @@ This workshop showed how the backend, frontend, and access-control layers fit to
 
 Cleanup is the final part of the delivery path, not an afterthought. It closes the workshop by showing what should be kept, what should be removed, and what must stay ready for the final report and demo.
 
+This step also marks the end of the Lexi delivery path: after cleanup, the workshop stays compact, understandable, and ready for submission or for being rebuilt when needed.
+
 #### Cleanup steps
 1. Stop the local frontend and backend development servers.
 2. Remove temporary build output such as `.next` and `.aws-sam` if they are no longer needed.

@@ -1,0 +1,44 @@
+---
+title: "Hướng dẫn Workshop 5.3"
+date: 2026-04-22
+weight: 3
+draft: true
+chapter: false
+---
+
+# Hướng dẫn Workshop 5.3 - Triển khai backend
+
+## Mục tiêu hướng dẫn
+- Deploy backend Lexi lên AWS và xác minh các đầu ra cần thiết cho frontend.
+- Hiểu rõ luồng từ infrastructure đến API hoạt động thật.
+
+## Các file guide con
+
+- [5.3.1 Deploy backend stack](5.3.1-deploy-backend-stack/_index.vi.md)
+- [5.3.2 Test backend API](5.3.2-test-backend-api/_index.vi.md)
+
+## AWS cần bám
+- AWS SAM, CloudFormation, API Gateway, Lambda, DynamoDB, Cognito, CloudWatch.
+- Nếu kiểm thử API, có thể dùng Postman hoặc công cụ tương đương.
+
+## Liên hệ với Lexi
+- Nêu backend deployment tạo ra API URL, UserPoolId, UserPoolClientId và các output nào khác cho Lexi.
+- Chỉ ra backend đã trở thành hợp đồng thực tế cho frontend như thế nào.
+
+## Khung viết bắt buộc
+- Mục tiêu deploy.
+- Chuẩn bị trước khi deploy.
+- Deploy backend stack.
+- Xác minh output.
+- Test API.
+- Kết quả và vấn đề.
+
+## Gợi ý nội dung nên mô tả
+- Chạy deploy stack.
+- Kiểm tra output và trạng thái resource.
+- Gọi thử endpoint, xem log, xác minh dữ liệu ghi xuống DynamoDB.
+
+## Cách viết cho đúng chất kỹ thuật
+- Phải mô tả request đi qua đâu và kết quả trả về là gì.
+- Đừng chỉ nói “deploy backend”; phải cho thấy đã kiểm chứng thành công như thế nào.
+- Nếu có lỗi, ghi cách sửa và cách test lại.

@@ -8,6 +8,8 @@ chapter: false
     
 # Internship Report
 
+This report documents the internship journey of Lexi, a personalized English learning platform. It is structured so readers can follow the project from its context and architecture to implementation, learning outcomes, and final results.
+
 {{% notice warning %}}
 ⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
 {{% /notice %}}
@@ -21,17 +23,15 @@ chapter: false
 
 &emsp; **University:** Saigon University
 
-&emsp; **Major:** -
+&emsp; **Internship Company:** Amazon Web Services Vietnam Co., Ltd.
 
-&emsp; **Class:** -
-
-&emsp; **Internship Company:** -
-
-&emsp; **Internship Position:** -
+&emsp; **Internship Position:** Intern
 
 &emsp; **Internship Duration:** From 09/03/2026 to 02/05/2026
 
-![Your profile picture](/images/avatar.png)
+![Profile picture](/images/avatar.png)
+
+The report is organized into worklog, proposal, events, workshop, self-evaluation, and feedback sections. Together, these chapters describe how Lexi was designed, implemented, tested, and wrapped up during the internship.
 
 ### Report Content
 

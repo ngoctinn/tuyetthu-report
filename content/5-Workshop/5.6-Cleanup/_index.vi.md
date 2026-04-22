@@ -12,6 +12,8 @@ Workshop này đã cho thấy cách backend, frontend và lớp kiểm soát tru
 
 Dọn dẹp là phần cuối của luồng triển khai chứ không phải việc làm thêm sau cùng. Nó khép lại workshop bằng cách chỉ ra nên giữ gì, nên xóa gì và phần nào cần được giữ sẵn cho report cuối và buổi demo.
 
+Phần này cũng là dấu chấm hết cho chuỗi triển khai của Lexi: sau cleanup, toàn bộ workshop được giữ ở trạng thái gọn, dễ hiểu và sẵn sàng cho việc nộp báo cáo hoặc dựng lại khi cần.
+
 #### Các bước dọn dẹp
 1. Dừng các development server của frontend và backend.
 2. Xóa các build output tạm thời như `.next` và `.aws-sam` nếu không còn dùng nữa.

@@ -8,6 +8,8 @@ pre : " <b> 4.5. </b> "
 
 These access-control layers protect the full Lexi application flow, ensuring that only authenticated users reach the private area and that the backend receives only the permissions it needs.
 
+This is the final boundary between the public and protected parts of the system, so it ties directly to the auth flow, the profile flow, and the backend resources deployed in the earlier sections.
+
 This section connects the authentication flow with the actual data-access path. It shows how a signed-in user reaches the protected API, how the token is validated, and how each AWS permission stays limited to the resources used by Lexi.
 
 - **Amazon Cognito** protects the application and identifies the user.

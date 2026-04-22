@@ -11,6 +11,8 @@ pre: " <b> 1.2. </b> "
 
 Tuần 2 chuyển từ giai đoạn làm quen sang đọc sâu cấu trúc hệ thống để chuẩn bị bước vào phần triển khai thực tế. Trọng tâm của tuần này là backend, frontend, report site và các dịch vụ AWS mà Lexi sử dụng, từ đó ghép lại thành một bức tranh tổng thể rõ ràng hơn.
 
+Phần này nên được đọc như giai đoạn chuyển tiếp từ quan sát sang chuẩn bị thực thi. Những ghi chú trong tuần 2 cần bắt đầu quy về các đầu ra cụ thể của Lexi như SAM template, profile APIs, route guards, onboarding flow và cấu trúc nội dung report, để tuần 3 có thể đi thẳng vào công việc dự án.
+
 
 ### Mục tiêu tuần 2:
 

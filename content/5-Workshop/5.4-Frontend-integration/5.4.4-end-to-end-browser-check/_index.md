@@ -9,6 +9,8 @@ pre : " <b> 4.4.4 </b> "
 #### Browser validation
 This final frontend step checks the whole user journey in a browser and confirms the experience is ready for handover.
 
+This is the final proof that the protected shell, profile data, and responsive layout of Lexi work together before the frontend can be considered complete.
+
 1. Open the application in the browser and verify the main layout.
 2. Sign in and move to the dashboard.
 3. Load the user profile and confirm the page renders data from the backend.

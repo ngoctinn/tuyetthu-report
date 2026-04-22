@@ -15,7 +15,7 @@ This section presents the Lexi proposal using a full proposal structure so reade
 ## English-speaking practice web app on AWS Serverless with core learning flows
 
 ### 1. Project Summary
-Lexi is a web platform for English learners who want to practice speaking regularly, track their progress, and keep learning data in one consistent system. The project combines an AWS serverless backend with a Next.js frontend to deliver authentication, profile management, onboarding, session flows, flashcards, and the main application area. The goal is to create a clean, scalable learning experience instead of asking users to stitch together multiple disconnected tools.
+Lexi is a web platform for English learners who want to practice speaking regularly, complete a personalized onboarding flow, review vocabulary through flashcards, and track their learning progress in one consistent system. The project combines an AWS serverless backend, a Next.js frontend, and a Hugo report site to create a continuous experience: sign up, authenticate, enter onboarding, join speaking sessions, view progress in a profile and dashboard, and return later with the same learning context already stored. The goal is to build a clear, scalable learning product instead of asking users to stitch together multiple disconnected tools.
 
 ### 2. Context and Solution
 
@@ -40,7 +40,7 @@ Lexi addresses this problem with an AWS-native architecture and the Next.js App 
 | 🧭 Onboarding | Guides new users into the right setup flow |
 | 🗣️ Session | Supports speaking practice flows and session history |
 | 🧠 Flashcards | Reviews vocabulary with an SRS-based cycle |
-| 📊 Dashboard & Navigation | Sends users to learning, leaderboard, and shop modules |
+| 📊 Dashboard & Profile | Shows streaks, learned words, recent sessions, and learning status |
 
 #### Operational Efficiency
 The serverless architecture keeps the backend from relying on always-on servers, which reduces operational overhead and makes the system easier to run. The frontend is clearly separated from the API layer, so the solution remains maintainable and can grow with new learning modules over time.
@@ -82,7 +82,7 @@ Set up the repository, align the stack, and build the serverless backend foundat
 Connect Cognito, finalize the profile APIs, build route guards, and implement the onboarding flow.
 
 **Phase 3 — Learning Experience**  
-Deliver sessions, flashcards, dashboard views, and supporting screens to create a continuous user journey.
+Deliver sessions, flashcards, dashboard views, profile screens, and supporting learning views to create a continuous user journey.
 
 **Phase 4 — Stabilization & Report Finalization**  
 Test API contracts, fix integration issues, complete the documentation, and standardize the Hugo report content.
@@ -110,6 +110,6 @@ Test API contracts, fix integration issues, complete the documentation, and stan
 
 ### 8. Next Steps
 - Expand the learning modules and supporting learner tools.
-- Improve the dashboard, progress tracking, and supporting screens.
+- Improve the dashboard, profile, progress tracking, and supporting screens.
 - Standardize the bilingual report content and review links and images before submission.
 - Continue refining flashcards, sessions, and related flows to complete the end-to-end experience.

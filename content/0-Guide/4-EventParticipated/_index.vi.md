@@ -1,0 +1,36 @@
+---
+title: "Hướng dẫn Events"
+date: 2026-04-22
+weight: 3
+draft: true
+chapter: false
+---
+
+# Hướng dẫn Events
+
+Trang này dùng để ghi lại các sự kiện đã tham gia trong thời gian thực tập. Với cấu trúc hiện tại, phần này nên tập trung vào một sự kiện chính và trình bày nó như một mốc học hỏi có ý nghĩa cho Lexi.
+
+## Mỗi sự kiện nên có
+
+- Tên sự kiện.
+- Thời gian và địa điểm.
+- Vai trò của người tham gia.
+- Nội dung chính của sự kiện.
+- Các hoạt động đã diễn ra.
+- Bài học hoặc giá trị rút ra.
+- Cách những bài học đó liên hệ với Lexi hoặc với kỹ năng thực tập.
+
+## Cách viết nên đi theo
+
+1. Giới thiệu nhanh về sự kiện.
+2. Mô tả nội dung chính và các phiên trình bày.
+3. Nêu những điểm đáng chú ý nhất.
+4. Liên hệ trực tiếp với công việc trên Lexi hoặc với định hướng nghề nghiệp.
+5. Kết lại bằng giá trị học được sau sự kiện.
+
+## Lưu ý khi viết
+
+- Ưu tiên chi tiết thật hơn là mô tả chung chung.
+- Giữ giọng văn ngắn gọn, rõ ràng và đúng vai trò của người tham dự.
+- Nếu sự kiện có tính kỹ thuật, hãy chọn đúng ý liên quan nhất thay vì liệt kê quá nhiều nội dung.
+- Nếu sau này có thêm sự kiện khác, hãy giữ cùng một mẫu trình bày để phần này thống nhất.

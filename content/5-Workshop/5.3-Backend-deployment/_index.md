@@ -7,13 +7,13 @@ pre : " <b> 4.3. </b> "
 ---
 
 #### Lexi backend overview
-The Lexi backend is responsible for authentication, profile data, and API access. It is organized with AWS SAM so it can produce the outputs needed for frontend integration, and it includes:
+The Lexi backend is the technical core of the system. It is responsible for authentication, profile data, and API access, and it is organized with AWS SAM so business logic stays separated from AWS infrastructure. This section explains how the deployed backend produces the outputs needed for frontend integration, and it includes:
 - A database module for DynamoDB.
 - An auth module for Amazon Cognito.
 - A central API Gateway.
 - Lambda functions for `GET /profile` and `PATCH /profile`.
 
-The backend exposes a clean API surface that the Next.js frontend can consume without exposing internal implementation details.
+The backend exposes a clean API surface that the Next.js frontend can consume without exposing internal implementation details. This is the point where the backend design becomes a real contract for the application.
 
 After this step, Lexi has the key outputs needed for the frontend, including the API URL, UserPoolId, and UserPoolClientId.
 

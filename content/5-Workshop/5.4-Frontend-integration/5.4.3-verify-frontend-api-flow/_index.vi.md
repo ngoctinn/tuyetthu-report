@@ -9,6 +9,8 @@ pre : " <b> 4.4.3 </b> "
 #### Xác minh tích hợp
 Sau khi frontend đã được kết nối, cần xác minh rằng nó có thể đọc và cập nhật dữ liệu thông qua backend.
 
+Bước này tập trung vào việc xác nhận luồng dữ liệu thật của Lexi: người dùng đăng nhập, frontend gọi API, backend xử lý profile, và kết quả được phản hồi lại trên giao diện.
+
 1. Đăng nhập bằng luồng Cognito.
 2. Mở trang profile và yêu cầu dữ liệu hồ sơ hiện tại.
 3. Cập nhật một trường profile và gửi thay đổi.

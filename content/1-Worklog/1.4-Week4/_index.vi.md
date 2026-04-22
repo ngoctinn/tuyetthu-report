@@ -14,6 +14,8 @@ pre: " <b> 1.4. </b> "
 * Thiết lập các thành phần hạ tầng chính cho luồng profile và xác thực.
 * Tạo sườn cho module hồ sơ người dùng và các API `GET /profile`, `PATCH /profile` đầu tiên của project thật.
 
+Tuần này là thời điểm kiến trúc backend bắt đầu chuyển thành hệ thống chạy thật. Các ghi chú nên làm rõ phần nào đã trở thành hạ tầng, phần nào đã trở thành API, và phần nào còn đang chờ frontend nối vào ở tuần sau.
+
 ### Các công việc thực hiện trong tuần
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
