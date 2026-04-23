@@ -14,10 +14,12 @@ chapter: false
 
 ## AWS cần bám
 - CloudWatch logs, deployment commands, kiểm thử tích hợp, theo dõi lỗi, tối ưu cấu hình hoặc luồng gọi.
+- Có thể nhắc thêm `sam logs`, browser devtools, route guard, auth callback và các lệnh kiểm tra lại build/deploy nếu đã dùng trong thực tế.
 
 ## Cần liên hệ với Lexi
 - Kiểm tra toàn bộ flow của Lexi từ public pages đến app shell và các màn hình học tập.
 - Nêu rõ phần nào đã ổn định và phần nào còn phải sửa.
+- Ưu tiên các luồng thật như auth, profile, onboarding và các bước hiển thị dữ liệu từ backend thay vì chỉ kiểm thử giao diện tĩnh.
 
 ## Khung viết bắt buộc
 - Mục tiêu tuần.
@@ -30,6 +32,7 @@ chapter: false
 ## Gợi ý nội dung nên mô tả
 - Xem log, sửa lỗi runtime, kiểm tra route guard, rà soát response time.
 - Xác nhận deploy lại hoạt động đúng.
+- Ghi lại rõ lỗi nằm ở frontend env, backend IAM, response mapping hay database state.
 - Ghi lại quy trình phát hiện -> chẩn đoán -> sửa -> xác nhận lại.
 
 ## Cách viết cho đúng chất kỹ thuật

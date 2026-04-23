@@ -14,11 +14,12 @@ chapter: false
 
 ## AWS cần bám
 - API Gateway, Lambda, DynamoDB, Cognito, CloudWatch, Postman hoặc công cụ test API.
+- Nếu có phần frontend, phải ghi rõ biến môi trường đã dùng như `NEXT_PUBLIC_API_URL`, `NEXT_PUBLIC_AWS_REGION`, `NEXT_PUBLIC_COGNITO_USER_POOL_ID`, `NEXT_PUBLIC_COGNITO_CLIENT_ID` và `NEXT_PUBLIC_WS_URL`.
 - Nên ghi rõ công cụ nào dùng để test và kiểm tra lỗi.
 
 ## Cần liên hệ với Lexi
 - Nối frontend vào backend thật.
-- Kiểm tra login, profile, onboarding hoặc các luồng có dữ liệu thật.
+- Kiểm tra login, profile, onboarding hoặc các luồng có dữ liệu thật, đồng thời nêu rõ người dùng đi từ public marketing sang auth, protected app và onboarding guard như thế nào.
 
 ## Khung viết bắt buộc
 - Mục tiêu tuần.
@@ -32,6 +33,7 @@ chapter: false
 ## Gợi ý nội dung nên mô tả
 - Xác thực token, gọi API từ frontend, debug lỗi tích hợp, đối chiếu response với database.
 - Thử end-to-end để xác nhận dữ liệu đi đúng đường.
+- Nếu speaking session hoặc realtime được nhắc đến, phải nói rõ đang dùng mock mode hay `NEXT_PUBLIC_WS_URL` thật.
 - Ghi lại lỗi phát hiện trong quá trình nối hệ thống.
 
 ## Cách viết cho đúng chất kỹ thuật

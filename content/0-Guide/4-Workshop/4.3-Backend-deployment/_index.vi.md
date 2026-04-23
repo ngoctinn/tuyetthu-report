@@ -11,6 +11,7 @@ chapter: false
 ## Mục tiêu hướng dẫn
 - Deploy backend Lexi lên AWS và xác minh các đầu ra cần thiết cho frontend.
 - Hiểu rõ luồng từ infrastructure đến API hoạt động thật.
+- Làm rõ backend stack của Lexi gồm `template.yaml`, nested stack database/auth và các Lambda/API/WebSocket dùng chung cho ứng dụng.
 
 ## Các file guide con
 
@@ -18,12 +19,13 @@ chapter: false
 - [4.3.2 Test backend API](4.3.2-test-backend-api/_index.vi.md)
 
 ## AWS cần bám
-- AWS SAM, CloudFormation, API Gateway, Lambda, DynamoDB, Cognito, CloudWatch.
+- AWS SAM, CloudFormation, API Gateway, Lambda, DynamoDB, Cognito, CloudWatch, WebSocket API, S3, `template.yaml`, `config/database.yaml`, `config/auth.yaml`.
 - Nếu kiểm thử API, có thể dùng Postman hoặc công cụ tương đương.
 
 ## Liên hệ với Lexi
 - Nêu backend deployment tạo ra các output cần cho frontend, đặc biệt là API URL và các giá trị cấu hình Cognito cho Lexi.
 - Chỉ ra backend đã trở thành hợp đồng thực tế cho frontend như thế nào.
+- Khi viết, ưu tiên các output thật như `ApiUrl`, `WebSocketUrl`, `UserPoolId`, `UserPoolClientId` và `LoginUrl`.
 
 ## Khung viết bắt buộc
 - Mục tiêu deploy.
@@ -37,6 +39,7 @@ chapter: false
 - Chạy deploy stack.
 - Kiểm tra output và trạng thái resource.
 - Gọi thử endpoint, xem log, xác minh dữ liệu ghi xuống DynamoDB.
+- Nên chèn ảnh ngay sau bước deploy hoặc sau khi kiểm tra output và log để minh họa stack, API URL và trạng thái xác minh.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Phải mô tả request đi qua đâu và kết quả trả về là gì.

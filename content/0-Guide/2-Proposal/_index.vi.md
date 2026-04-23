@@ -13,9 +13,9 @@ Trang này dùng để viết phần đề xuất và tổng quan dự án Lexi.
 ## Những ý chính cần có
 
 - Bối cảnh vấn đề: người học cần một hệ thống luyện tiếng Anh có cá nhân hóa và lưu trạng thái liên tục.
-- Giải pháp Lexi: kết hợp backend AWS serverless, frontend Next.js và report site Hugo trong một trải nghiệm thống nhất.
-- Kiến trúc: mô tả rõ backend, frontend, xác thực, dữ liệu và cách chúng nối với nhau.
-- Tính năng cốt lõi: authentication, profile, onboarding, speaking sessions, flashcards, vocabulary translation, progress tracking và dashboard.
+- Giải pháp Lexi: backend `lexi-be` chạy bằng AWS SAM/Python 3.12 với REST API, WebSocket realtime, Cognito, DynamoDB single-table và S3; frontend `lexi-fe` chạy Next.js App Router/React 19/Tailwind CSS v4 với Amplify, React Query và WebSocket hook; report site `lexi-report` viết bằng Hugo.
+- Kiến trúc: mô tả rõ backend, frontend, xác thực, dữ liệu, route công khai/được bảo vệ và luồng public marketing -> auth -> protected app -> onboarding guard -> dashboard.
+- Tính năng cốt lõi: authentication, profile, onboarding, speaking sessions, flashcards, vocabulary translation, admin/scenario flows, progress tracking và dashboard.
 - Lý do chọn công nghệ: giải thích vì sao các công nghệ đó phù hợp với một sản phẩm nhỏ nhưng thực tế.
 
 ## Cách trình bày nên đi theo
@@ -35,3 +35,4 @@ Trang này dùng để viết phần đề xuất và tổng quan dự án Lexi.
 - Tránh viết như một bản kế hoạch chưa thực hiện.
 - Nên dùng ví dụ từ profile, onboarding hoặc speaking session để mô tả cách hệ thống hoạt động.
 - Nếu nhắc tới flashcards, dashboard, leaderboard hoặc shop, chỉ mô tả đúng mức độ đã hoàn thiện trong Lexi; không gán số liệu live hay luồng API khi phần đó chưa có dữ liệu thật.
+- Nên chèn ảnh ngay sau sơ đồ kiến trúc, mockup hoặc phần mô tả tính năng để minh họa trực quan giải pháp tổng thể của Lexi.

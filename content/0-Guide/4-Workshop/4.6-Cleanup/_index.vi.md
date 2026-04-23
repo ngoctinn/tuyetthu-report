@@ -14,10 +14,12 @@ chapter: false
 
 ## AWS cần bám
 - CloudWatch, deployment review, teardown/cleanup commands, IAM/config review, git cleanup nếu có.
+- Có thể nhắc rõ cleanup các artefact phát sinh từ `lexi-be` và `lexi-fe` như `.aws-sam`, `.next`, stack tạm, test data trong DynamoDB hoặc file tạm trong S3 nếu có.
 
 ## Liên hệ với Lexi
-- Nêu cách cleanup giúp giữ backend, frontend và report của Lexi ở trạng thái sẵn sàng nộp.
+- Nêu cách cleanup giúp giữ backend, frontend  của Lexi ở trạng thái sẵn sàng nộp.
 - Chỉ ra những gì cần giữ lại và những gì cần xóa bỏ.
+- Hãy nói rõ trạng thái bàn giao cuối cùng phải khớp giữa `lexi-be`, `lexi-fe` , không chỉ dừng ở việc xóa tài nguyên tạm.
 
 ## Khung viết bắt buộc
 - Final verification.
@@ -30,6 +32,7 @@ chapter: false
 - Kiểm tra build/deploy lần cuối.
 - Dọn tài nguyên tạm, cấu hình thừa, file không còn dùng.
 - Rà lỗi link, hình ảnh, tài liệu, trạng thái cuối của hệ thống.
+- Nên chèn ảnh ngay sau phần final verification hoặc sau khi dọn tài nguyên để minh họa trạng thái trước/sau và kết quả bàn giao.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Viết như một bước đóng chuỗi delivery.

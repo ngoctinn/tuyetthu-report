@@ -14,10 +14,12 @@ chapter: false
 
 ## AWS cần bám
 - API Gateway, Lambda, DynamoDB, Cognito, CloudWatch, Postman, browser devtools.
+- Ưu tiên các luồng thật như profile và onboarding, vì đây là những màn hình frontend của Lexi đã dùng dữ liệu backend rõ nhất.
 
 ## Liên hệ với Lexi
 - Nêu cách profile, onboarding hoặc các màn hình khác của Lexi lấy dữ liệu thật từ backend.
 - Giải thích luồng dữ liệu từ request đến UI state.
+- Nếu có phần nào vẫn còn mock, hãy nêu rõ để không làm quá mức độ hoàn thiện của `lexi-fe`.
 
 ## Khung viết bắt buộc
 - Mục tiêu xác minh.
@@ -30,6 +32,8 @@ chapter: false
 - Mở màn hình frontend và kích hoạt request.
 - Kiểm tra payload, response, headers và log.
 - So sánh dữ liệu hiển thị với dữ liệu trong backend.
+- Đối chiếu response với endpoint tương ứng như `GET /profile` hoặc `POST /onboarding/complete` để người đọc thấy rõ contract đang chạy thật.
+- Nên chèn ảnh ngay sau lúc request chạy hoặc khi đối chiếu UI với backend để minh họa luồng dữ liệu thật.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Phải nêu rõ frontend nhận dữ liệu gì và dùng nó thế nào.

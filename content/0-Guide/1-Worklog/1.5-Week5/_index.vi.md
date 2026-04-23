@@ -13,11 +13,11 @@ chapter: false
 - Chuyển từ học kiến thức sang triển khai đầu tiên của Lexi.
 
 ## AWS cần bám
-- Lambda, API Gateway, DynamoDB, SAM, CloudWatch logs, request/response testing.
+- Lambda, API Gateway, DynamoDB, SAM, CloudWatch logs, request/response testing, `template.yaml`, `config/database.yaml`, `config/auth.yaml`, `LexiApi`, `SpeakingWebSocketApi`.
 - Phải nói rõ đây là dịch vụ nào và dùng vào bước nào.
 
 ## Cần liên hệ với Lexi
-- Nối phần học này vào các API nền tảng của Lexi như profile, auth, onboarding hoặc luồng dữ liệu chính.
+- Nối phần học này vào các API nền tảng của Lexi như profile, auth, onboarding, speaking sessions, vocabulary translation hoặc luồng dữ liệu chính.
 - Nếu backend có thay đổi, phải chỉ ra request đi qua đâu và dữ liệu được lưu thế nào.
 
 ## Khung viết bắt buộc
@@ -31,6 +31,7 @@ chapter: false
 ## Gợi ý nội dung nên mô tả
 - Tạo hoặc sửa Lambda, deploy API bằng SAM, test endpoint, đọc logs.
 - Kiểm tra dữ liệu ghi vào DynamoDB.
+- Ghi rõ output nào đã kiểm tra được như `ApiUrl`, `WebSocketUrl`, `UserPoolId` hoặc `UserPoolClientId`.
 - Ghi lại lỗi backend nếu có và cách chẩn đoán.
 
 ## Cách viết cho đúng chất kỹ thuật

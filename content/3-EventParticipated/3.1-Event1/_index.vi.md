@@ -4,6 +4,8 @@
 **Địa điểm:** Văn phòng AWS Việt Nam (Tầng 26), TP. Hồ Chí Minh
 **Vai trò:** Người tham dự (FCJ Cloud Intern - Team NeuraX)
 
+Sự kiện này hữu ích vì nó nối ba ý rất gần với Lexi: AI agents, delivery serverless và các dịch vụ AI đám mây có thể dùng ngay trong sản phẩm thật. Thay vì đọc như một bài tường thuật chung chung, phần này được dùng như một mốc tham chiếu cho cách AWS ảnh hưởng đến kiến trúc và cách triển khai của một sản phẩm thực tế.
+
 ## Mô tả sự kiện
 
 Sự kiện là buổi chia sẻ chuyên sâu dành cho cộng đồng công nghệ Việt Nam, quy tụ các lập trình viên và những người đam mê điện toán đám mây để tìm hiểu về các ứng dụng thực tế của AI và dịch vụ AWS thông qua các dự án cụ thể được đúc kết từ quá trình thực hành.
@@ -28,3 +30,11 @@ Trình bày các dự án ứng dụng AI giải quyết bài toán thực tế.
 - Kiến trúc Serverless cực kỳ tối ưu: Sự kết hợp giữa AWS Lambda, Cognito, S3 và API Gateway cung cấp một backend với khả năng mở rộng cao, không cần quản lý máy chủ và tiết kiệm chi phí tối đa cho các dự án AI.
 - Sức mạnh của Amazon Rekognition: Cung cấp khả năng nhận diện khuôn mặt và vật thể vượt trội, có thể sử dụng Custom Labels để huấn luyện nhận diện riêng cho các dự án phần cứng/IoT với chi phí hợp lý.
 - Vượt qua giới hạn của OCR truyền thống: Amazon Textract được hỗ trợ bởi AI giúp hiểu được ngữ cảnh của tài liệu, phân biệt rõ ràng giữa tên sản phẩm và giá tiền, lý tưởng để xử lý các biểu mẫu phức tạp như hóa đơn mà OCR thông thường thường xuyên đọc lỗi.
+
+## Liên hệ với Lexi
+
+- Phiên 1 giúp nhìn AI agent như một cách xử lý workflow phức tạp bằng tool calling và memory, rất hữu ích khi nghĩ về các luồng tự động hóa trong Lexi.
+- Phiên 2 gần với kiến trúc `lexi-be` nhất vì cho thấy API Gateway, Lambda, Cognito, DynamoDB và S3 có thể ghép thành một ứng dụng serverless hoàn chỉnh.
+- Phiên 3 cho thấy các dịch vụ AI như Rekognition và Textract có thể đi vào sản phẩm thật, nên rất hợp để dùng làm góc nhìn khi mô tả Lexi như một hệ thống thực tế thay vì một demo mẫu.
+
+Nhìn chung, sự kiện này cho tôi một ví dụ cụ thể về cách cloud AI và serverless architecture đi vào đường triển khai của sản phẩm, chứ không chỉ dừng ở phần trình bày kiến trúc.

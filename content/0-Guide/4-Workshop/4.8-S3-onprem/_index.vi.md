@@ -25,6 +25,7 @@ chapter: false
 ## Liên hệ với Lexi
 - Nêu đây là nhánh giúp người viết hiểu thêm về private connectivity và cách nghĩ về deployment network cho Lexi.
 - Phần này hỗ trợ tư duy kiến trúc hơn là chức năng người dùng.
+- Khi viết, có thể liên hệ nhánh này với cách Lexi sẽ bảo vệ truy cập tới tài nguyên nội bộ hoặc tài nguyên S3 thay vì chỉ phơi public endpoint.
 
 ## Khung viết bắt buộc
 - Mục tiêu nhánh.
@@ -38,6 +39,7 @@ chapter: false
 - Chuẩn bị host test hoặc môi trường mô phỏng.
 - Tạo endpoint và private DNS.
 - Kiểm thử truy cập, thay đổi DNS, so sánh kết quả.
+- Nên chèn ảnh ngay sau phần cấu hình DNS hoặc bài test truy cập để so sánh trực quan trước và sau khi bật private connectivity.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Nhấn vào cách private connectivity hoạt động chứ không chỉ cấu hình.

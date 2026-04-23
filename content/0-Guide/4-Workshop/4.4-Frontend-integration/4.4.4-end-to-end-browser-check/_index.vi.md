@@ -18,6 +18,7 @@ chapter: false
 ## Liên hệ với Lexi
 - Nêu rõ người dùng đi qua public pages, đăng nhập, vào app shell, xem dashboard/profile và hoàn tất luồng.
 - Giải thích vì sao đây là bằng chứng cuối cho tích hợp frontend/backend.
+- Có thể nhắc rõ các điểm xác nhận như auth state, route protection và việc dữ liệu profile/onboarding đã hiện đúng trên giao diện.
 
 ## Khung viết bắt buộc
 - Mục tiêu kiểm thử.
@@ -30,7 +31,9 @@ chapter: false
 - Mở app trên trình duyệt.
 - Đăng nhập và điều hướng qua các trang chính.
 - Kiểm tra hiển thị, trạng thái auth và phản hồi dữ liệu.
+- Nếu có speaking session hoặc các màn hình khác, chỉ nhắc khi đã được xác minh thật trong trình duyệt, không suy diễn thêm.
 - Ghi lại những lỗi nhỏ nếu có.
+- Nên chèn ảnh ngay sau luồng người dùng chính hoặc lúc xác nhận màn hình cuối để minh họa bằng chứng end-to-end.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Viết theo kịch bản end-to-end, không chỉ chụp màn hình.

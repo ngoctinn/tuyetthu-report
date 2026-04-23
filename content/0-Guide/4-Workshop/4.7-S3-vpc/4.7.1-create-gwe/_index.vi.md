@@ -14,10 +14,12 @@ chapter: false
 
 ## AWS cần bám
 - VPC, gateway endpoint, route table, S3, IAM.
+- Nếu muốn bám sát Lexi, có thể diễn giải gateway endpoint như một cách nghĩ về private access cho S3 bucket dùng để lưu artifact hoặc audio.
 
 ## Liên hệ với Lexi
 - Giải thích bài học này giúp người viết hiểu thêm về thiết kế mạng an toàn cho Lexi.
 - Có thể dùng để diễn giải cách một môi trường deploy nên kiểm soát đường đi tới tài nguyên AWS.
+- Nên nhắc đúng mức rằng Lexi dùng S3 cho tài nguyên phụ trợ, nên hiểu gateway endpoint giúp hình dung cách bảo vệ `SpeakingAudioBucket` hoặc bucket tương tự.
 
 ## Khung viết bắt buộc
 - Mục tiêu tạo endpoint.
@@ -30,6 +32,7 @@ chapter: false
 - Tạo endpoint.
 - Gắn route table.
 - Xác minh cấu hình endpoint và policy liên quan.
+- Nên chèn ảnh ngay sau lúc tạo endpoint hoặc gắn route table để minh họa thay đổi mạng nội bộ của S3.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Nêu rõ endpoint này phục vụ việc gì và vì sao phải tạo.

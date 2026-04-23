@@ -13,11 +13,11 @@ chapter: false
 - Bắt buộc nối kiến thức nhập môn vào việc chuẩn bị cho Lexi.
 
 ## AWS cần bám
-- IAM, AWS Management Console, AWS CLI, CloudShell, MFA, cấu hình profile local.
+- IAM, AWS Management Console, AWS CLI, CloudShell, MFA, cấu hình profile local, Python 3.12 cho `lexi-be` và Node.js 20+ cho `lexi-fe`.
 - Nguồn học phải được dẫn từ Cloud Journey, GitHub repo hoặc playlist YouTube tương ứng.
 
 ## Cần liên hệ với Lexi
-- Nêu cách tuần này giúp chuẩn bị workspace cho `lexi-be`, `lexi-fe`, `lexi-report`.
+- Nêu cách tuần này giúp chuẩn bị workspace cho `lexi-be`, `lexi-fe`, `lexi-report` và xác minh môi trường ban đầu để sau này deploy backend SAM và chạy frontend Next.js.
 - Nếu có setup môi trường, phải nói rõ công cụ nào phục vụ phần nào của dự án.
 
 ## Khung viết bắt buộc
@@ -32,6 +32,7 @@ chapter: false
 - Đọc chapter/lab/video liên quan đến IAM và account setup.
 - Tạo hoặc kiểm tra user, role, policy, MFA, CLI profile.
 - Cài môi trường làm việc ban đầu cho repo Lexi.
+- Ghi rõ phiên bản công cụ nào đã được xác minh để phục vụ cho `lexi-be` và `lexi-fe`.
 - Ghi nhận vấn đề môi trường và cách xử lý.
 
 ## Cách viết cho đúng chất kỹ thuật

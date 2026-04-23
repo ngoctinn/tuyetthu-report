@@ -13,12 +13,13 @@ chapter: false
 - Hiểu cách hạ tầng và mã nguồn backend chuyển thành stack thật.
 
 ## AWS cần bám
-- AWS SAM, CloudFormation, IAM, API Gateway, Lambda, DynamoDB, Cognito, CloudWatch.
+- AWS SAM, CloudFormation, IAM, API Gateway, Lambda, DynamoDB, Cognito, CloudWatch, `template.yaml`, `SpeakingAudioBucket`, `LEXI_TABLE_NAME`.
 - Có thể ghi thêm các lệnh deploy hoặc build nếu cần làm rõ bước thực hiện.
 
 ## Liên hệ với Lexi
 - Nêu rõ backend stack tạo ra những output nào cho `lexi-fe`.
 - Giải thích vì sao bước này biến backend thành nền tảng mà các phần sau có thể dùng được.
+- Phần này nên chạm tới `ApiUrl`, `WebSocketUrl`, `UserPoolId`, `UserPoolClientId` và nói rõ chúng được frontend dùng để đi vào `lexi-fe`.
 
 ## Khung viết bắt buộc
 - Mục tiêu deploy.
@@ -32,7 +33,9 @@ chapter: false
 - Chạy build/deploy stack.
 - Xác nhận tài nguyên được tạo đúng.
 - Kiểm tra output như API URL, các giá trị cấu hình Cognito hoặc các giá trị cấu hình khác.
+- Nếu stack tạo ra bucket hay bảng cho Lexi, hãy ghi rõ tài nguyên đó phục vụ cho phần nào của ứng dụng.
 - Nếu có lỗi, ghi cách đọc log và sửa.
+- Nên chèn ảnh ngay sau bước deploy hoặc sau khi kiểm tra output để minh họa stack, tài nguyên được tạo và các giá trị đầu ra.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Phải cho thấy đây không chỉ là chạy lệnh deploy mà còn là xác minh backend đã sẵn sàng.

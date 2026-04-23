@@ -15,10 +15,12 @@ chapter: false
 ## AWS cần bám
 - IAM, Cognito, token validation, policy/role configuration, CloudWatch nếu cần xác minh.
 - Có thể nhắc thêm S3 hoặc các tài nguyên liên quan nếu policy chạm tới chúng.
+- Nếu có luồng speaking realtime, có thể nhắc quyền `execute-api:ManageConnections`; nếu có tài nguyên dữ liệu, nói rõ quyền DynamoDB/S3 chỉ mở đúng phạm vi Lexi cần.
 
 ## Liên hệ với Lexi
 - Giải thích cách policy bảo vệ app shell, API và dữ liệu người dùng của Lexi.
 - Nêu rõ vì sao chỉ người dùng đã xác thực mới đi vào phần private.
+- Nêu rõ policy đang bảo vệ gì trong `lexi-be`: bảng `LexiApp`, Cognito-authenticated routes, hoặc kết nối WebSocket cho speaking nếu bài viết có nhắc đến.
 
 ## Khung viết bắt buộc
 - Mục tiêu policy.
@@ -31,6 +33,7 @@ chapter: false
 - Định nghĩa hoặc rà soát roles/policies.
 - Test các trường hợp được phép và bị chặn.
 - Xác nhận token hoặc quyền truy cập hoạt động đúng.
+- Nên chèn ảnh ngay sau phần test allowed/denied hoặc sơ đồ policy để làm rõ ranh giới truy cập của Lexi.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Viết theo hướng least privilege và access boundary rõ ràng.

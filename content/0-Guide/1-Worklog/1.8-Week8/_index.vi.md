@@ -14,10 +14,12 @@ chapter: false
 
 ## AWS cần bám
 - Deployment review, CloudWatch kiểm tra cuối, dọn tài nguyên tạm, kiểm tra IAM/cấu hình còn sót, xác nhận trạng thái cuối.
+- Có thể nhắc rõ các output cuối như `ApiUrl`, `WebSocketUrl`, `UserPoolId`, `UserPoolClientId`, cũng như những artefact cần dọn như `.aws-sam` hoặc `.next` nếu đã tạo trong quá trình làm việc.
 
 ## Cần liên hệ với Lexi
 - Chốt phiên bản cuối của backend, frontend và report.
 - Nêu rõ hệ thống đã sẵn sàng nộp/bàn giao như thế nào.
+- Nhắc rằng phần cuối cùng phải khớp giữa `lexi-be`, `lexi-fe` và `lexi-report`, không chỉ riêng backend hay frontend.
 
 ## Khung viết bắt buộc
 - Mục tiêu tuần.
@@ -31,6 +33,7 @@ chapter: false
 ## Gợi ý nội dung nên mô tả
 - Kiểm tra lại build/deploy, dọn cấu hình thừa, rà lỗi link/tài liệu.
 - Lưu ảnh chụp trạng thái cuối và ghi nhận đầu ra cuối cùng.
+- Nếu có tài nguyên tạm trong DynamoDB hoặc S3, phải nói rõ đã xử lý như thế nào trước khi bàn giao.
 - Xác nhận không còn tài nguyên hoặc cấu hình nào bị bỏ sót.
 
 ## Cách viết cho đúng chất kỹ thuật

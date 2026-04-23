@@ -14,10 +14,12 @@ chapter: false
 
 ## AWS cần bám
 - Interface endpoint, VPC, S3, DNS, CLI/curl, CloudWatch nếu cần debug.
+- Hãy mô tả kết quả test như một lần kiểm chứng đường đi private cho tài nguyên S3 mà Lexi có thể dùng cho file phụ trợ hoặc artifact.
 
 ## Liên hệ với Lexi
 - Nêu kỹ năng kiểm tra endpoint giúp người viết biết cách xác minh hạ tầng của Lexi khi deploy.
 - Đây là bài học về tính đúng của đường đi mạng và quyền truy cập.
+- Có thể nhắc đây là tư duy kiểm chứng hữu ích nếu Lexi cần bảo vệ bucket hoặc dịch vụ nội bộ trong môi trường deploy thật.
 
 ## Khung viết bắt buộc
 - Mục tiêu test.
@@ -30,6 +32,7 @@ chapter: false
 - Gửi request từ host test.
 - Kiểm tra phản hồi của dịch vụ.
 - So sánh trường hợp thành công và thất bại.
+- Nên chèn ảnh ngay sau lần test từ host mô phỏng để thể hiện phản hồi và dấu hiệu endpoint hoạt động đúng.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Ghi rõ cách test và dấu hiệu endpoint hoạt động.

@@ -23,6 +23,7 @@ chapter: false
 ## Liên hệ với Lexi
 - Nêu bài học này giúp người viết hiểu cách Lexi nên nghĩ về private access và deployment network.
 - Đây là nhánh hỗ trợ tư duy kiến trúc, không phải luồng người dùng chính.
+- Có thể liên hệ nó với cách Lexi giữ một số tài nguyên như bucket audio hoặc asset ở vùng truy cập được kiểm soát tốt hơn thay vì mở public không cần thiết.
 
 ## Khung viết bắt buộc
 - Mục tiêu nhánh.
@@ -35,6 +36,7 @@ chapter: false
 - Chuẩn bị VPC và route table.
 - Tạo gateway endpoint cho S3.
 - Kiểm tra traffic/permission truy cập S3.
+- Nên chèn ảnh ngay sau sơ đồ network hoặc bước kiểm thử endpoint để thể hiện đường đi private access của S3.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Nhấn vào đường đi của request và cách endpoint thay đổi network path.
