@@ -24,7 +24,7 @@ Tài liệu này ghi lại quá trình thực tập của dự án Lexi, một n
 
 &emsp; **Thời gian thực tập:** Từ ngày 09/03/2026 đến ngày 02/05/2026
 
-![Ảnh đại diện](/images/avatar.png)
+![Ảnh đại diện](/images/avatar.png?featherlight=false)
 
 Báo cáo này được chia thành các phần chính gồm worklog, proposal, events, workshop, tự đánh giá và feedback. Mỗi phần phản ánh một khía cạnh khác nhau của quá trình thực tập và cách hệ thống Lexi được xây dựng, kiểm thử và hoàn thiện.
 
@@ -33,7 +33,7 @@ Báo cáo này được chia thành các phần chính gồm worklog, proposal, 
 ### Nội dung báo cáo
 
 1.  [Worklog](1-Worklog/)
-2.  [Kết quả triển khai](2-Proposal/)
+2.  [Đề xuất và tổng quan dự án Lexi](2-Proposal/)
 3.  [Các events đã tham gia](3-EventParticipated/)
 4.  [Workshop](4-Workshop/)
 5.  [Tự đánh giá](5-Self-evaluation/)

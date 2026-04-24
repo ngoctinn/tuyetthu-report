@@ -5,42 +5,39 @@ weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
->Phần này ghi lại ý kiến cá nhân về trải nghiệm thực tập và làm việc trên dự án Lexi, đặc biệt là quá trình phối hợp với mentor và team trong các giai đoạn proposal, workshop, triển khai backend, tích hợp frontend và hoàn thiện report.
+# Chia sẻ, đóng góp ý kiến
 
-### Đánh giá chung
+Nhìn lại toàn bộ kỳ thực tập, tôi đánh giá cao môi trường làm việc, sự hỗ trợ từ mentor và các thành viên trong team, cũng như cơ hội được tham gia vào một dự án có cấu trúc rõ ràng như Lexi. Quá trình làm việc từ proposal, workshop, backend deployment, frontend integration đến report giúp tôi hiểu thực tế hơn về cách một sản phẩm được xây dựng, kiểm thử và bàn giao.
 
-Nhìn lại toàn bộ kỳ thực tập, phần feedback này tập trung vào những gì mình cảm nhận được khi tham gia dự án Lexi, làm việc với mentor và team, cũng như những điều có thể cải thiện để các khóa sau có trải nghiệm tốt hơn.
+## Đánh giá chung
 
-**1. Môi trường làm việc**  
-Môi trường làm việc rất thân thiện và cởi mở. Trong quá trình làm Lexi, mentor và các thành viên trong team luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Tuy nhiên, mình nghĩ có thể bổ sung thêm một số buổi trao đổi nội bộ hoặc team bonding để mọi người hiểu nhau hơn.
+### Môi trường làm việc
 
-**2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu các phần như kiến trúc backend, luồng auth, tích hợp frontend hoặc cách viết nội dung report Lexi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình đánh giá cao việc mentor cho phép mình thử và tự xử lý vấn đề thay vì chỉ đưa đáp án.
+Môi trường làm việc thân thiện và cởi mở. Trong quá trình làm Lexi, tôi luôn nhận được sự hỗ trợ khi gặp khó khăn, kể cả ở những giai đoạn cần phản hồi nhanh để xử lý lỗi hoặc hoàn thiện nội dung. Không gian làm việc gọn gàng và cách phối hợp trong team giúp tôi tập trung hơn vào công việc.
 
-**3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng được tiếp cận như backend serverless, frontend integration và cách tổ chức nội dung report cho Lexi. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
+### Sự hỗ trợ từ mentor và team
 
-**4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng AWS SAM, Cognito, Next.js, kiểm thử tích hợp, quản lý nội dung report, và cả cách giao tiếp chuyên nghiệp trong môi trường công ty. Mentor cũng chia sẻ nhiều kinh nghiệm thực tế giúp mình định hướng tốt hơn cho sự nghiệp.
+Mentor hướng dẫn rất chi tiết khi tôi chưa hiểu các phần như kiến trúc backend, luồng auth, tích hợp frontend hoặc cách viết report. Tôi đánh giá cao việc mentor cho phép tôi tự thử và tự xử lý vấn đề trước khi đưa ra lời giải cuối cùng, vì cách này giúp tôi học được nhiều hơn. Team admin cũng hỗ trợ tốt các thủ tục, tài liệu và điều kiện cần thiết để quá trình thực tập diễn ra thuận lợi.
 
-**5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực: mọi người tôn trọng lẫn nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi có dự án gấp, mọi người cùng nhau cố gắng, hỗ trợ không phân biệt vị trí. Điều này giúp mình cảm thấy mình là một phần của tập thể, dù chỉ là thực tập sinh.
+### Mức độ phù hợp với chuyên ngành
 
-**6. Chính sách / phúc lợi cho thực tập sinh**  
-Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian linh hoạt khi cần thiết. Ngoài ra, việc được tham gia các buổi chia sẻ nội bộ và các giai đoạn review cho Lexi là một điểm cộng lớn.
+Công việc tôi được giao phù hợp với nền tảng đã học ở trường, đồng thời mở rộng thêm những mảng mới mà trước đây tôi ít có cơ hội tiếp cận như backend serverless, frontend integration và cách tổ chức report kỹ thuật. Nhờ vậy, tôi vừa củng cố kiến thức nền tảng vừa học thêm được cách triển khai thực tế.
 
+### Cơ hội học hỏi và phát triển kỹ năng
 
-### Một số câu hỏi khác
-- Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?  
+Trong quá trình thực tập, tôi học được nhiều kỹ năng mới như sử dụng AWS SAM, Cognito, Next.js, kiểm thử tích hợp, quản lý nội dung report và giao tiếp chuyên nghiệp trong môi trường công ty. Những buổi review và phản hồi trong quá trình làm Lexi cũng giúp tôi định hướng tốt hơn cho cách làm việc về sau.
 
+### Văn hóa và tinh thần đồng đội
 
-### Đề xuất & mong muốn
-- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?  
-- Bạn có muốn tiếp tục chương trình này trong tương lai?
-- Góp ý khác (tự do chia sẻ):
+Văn hóa công ty tích cực, mọi người tôn trọng lẫn nhau và làm việc nghiêm túc nhưng vẫn cởi mở. Khi có công việc gấp, mọi người phối hợp khá tốt để xử lý đúng tiến độ. Điều này giúp tôi cảm thấy mình là một phần của tập thể dù chỉ trong vai trò thực tập sinh.
+
+### Chính sách và hỗ trợ cho thực tập sinh
+
+Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian khi cần thiết. Ngoài ra, việc được tham gia các buổi chia sẻ nội bộ và các giai đoạn review cho Lexi là một điểm cộng lớn vì giúp tôi học được nhiều hơn ngoài phạm vi công việc trực tiếp.
+
+## Đề xuất và mong muốn
+
+- Tôi đề xuất có thêm một số buổi trao đổi nội bộ hoặc team bonding để các thành viên hiểu nhau hơn và phối hợp tốt hơn trong những giai đoạn bận rộn.
+- Tôi mong muốn trong các kỳ sau, thực tập sinh tiếp tục được khuyến khích tự tìm hiểu và tự xử lý vấn đề trước khi nhận đáp án cuối cùng.
+- Nếu có cơ hội, tôi sẵn sàng giới thiệu chương trình thực tập này cho bạn bè vì môi trường học hỏi tốt, có tính thực tế cao và có sự hỗ trợ rõ ràng từ mentor và team.

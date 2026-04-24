@@ -8,19 +8,38 @@ pre: " <b> 1.7. </b> "
 
 # Worklog Tuần 7
 
+Tuần thứ bảy tập trung vào kiểm thử, debug và tối ưu hệ thống. Đây là giai đoạn dùng các dấu hiệu thật từ trình duyệt, log và output để xác định chỗ nào chưa ổn, sau đó sửa và kiểm chứng lại ngay trên cùng một luồng.
+
 ## Mục tiêu tuần
+
 - Kiểm thử, debug và tối ưu hệ thống.
 - Xử lý các lỗi auth, token hoặc route guard nếu có.
+- Đóng các lỗi còn tồn đọng để tiến gần hơn tới trạng thái sẵn sàng bàn giao.
 
-## Dàn ý cần viết
-- Quy trình test và điểm phát hiện lỗi.
-- Cách debug, cách sửa và cách chạy lại để xác nhận.
-- Kết quả sau tối ưu.
+## Các công việc thực hiện trong tuần
 
-## Dữ kiện phải có
-- Dấu hiệu kiểm thử thật.
-- Log, output hoặc ảnh trước/sau nếu có.
-- Nêu rõ lỗi nào đã được đóng.
+| Ngày | Công việc | Ghi nhận |
+| --- | --- | --- |
+| Ngày 1 | Chạy lại các luồng quan trọng để phát hiện lỗi còn sót. | Có bức tranh rõ hơn về nơi hệ thống chưa ổn. |
+| Ngày 2 | Kiểm tra log, browser devtools hoặc output liên quan tới lỗi. | Xác định được nguyên nhân gốc của vấn đề. |
+| Ngày 3 | Sửa các lỗi auth, token, route guard hoặc request flow nếu có. | Hệ thống bắt đầu ổn hơn sau mỗi lần chỉnh. |
+| Ngày 4 | Chạy lại test sau khi sửa để xác nhận lỗi đã được đóng. | Có bằng chứng before/after đủ rõ để ghi report. |
+| Ngày 5 | Tổng hợp các lỗi đã xử lý và ghi lại phần nào của hệ thống đã ổn định hơn. | Chốt tuần bằng trạng thái chắc hơn trước đó. |
 
-## Câu chốt cần hướng đến
-- Tuần này phải chứng minh hệ thống đã ổn hơn sau kiểm thử và tối ưu.
+## Kết quả đạt được trong tuần
+
+- Các lỗi phát sinh trong quá trình ghép hệ thống đã được phát hiện và xử lý theo hướng có kiểm chứng.
+- Bộ bằng chứng test, log và browser state giúp report có thể nói rõ quá trình debug chứ không chỉ nói kết quả cuối.
+- Lexi đã tiến gần hơn tới trạng thái ổn định nhờ việc kiểm thử và xác nhận lại liên tục.
+
+## Thách thức & bài học kinh nghiệm
+
+- Thách thức lớn nhất là debug những vấn đề nằm giữa nhiều lớp như auth, route guard và request flow.
+- Bài học quan trọng là sửa xong chưa đủ, phải chạy lại đúng luồng cũ để chứng minh lỗi thật sự đã được đóng.
+- Khi đã có cách ghi nhận before/after rõ ràng, việc mô tả chất lượng hệ thống trở nên đáng tin cậy hơn nhiều.
+
+## Kế hoạch tuần sau
+
+- Chuyển sang cleanup, final verification và bàn giao.
+- Rà lại trạng thái cuối của hệ thống sau khi đã xử lý các lỗi chính.
+- Chốt phần cuối của report bằng bằng chứng rõ ràng về việc hệ thống đã sẵn sàng nộp.
