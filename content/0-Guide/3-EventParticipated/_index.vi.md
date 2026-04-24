@@ -36,3 +36,6 @@ Trang này dùng để ghi lại các sự kiện đã tham gia trong thời gia
 - Nếu sau này có thêm sự kiện khác, hãy giữ cùng một mẫu trình bày để phần này thống nhất.
 - Nếu chỉ có một sự kiện chính, hãy viết nó như một mốc bổ trợ cho Lexi chứ không phải như bài tường thuật hội thảo.
 - Nên chèn ảnh ngay sau phần giới thiệu sự kiện hoặc từng phiên quan trọng để làm rõ bối cảnh và điểm đáng chú ý.
+- Mỗi sự kiện nên kết bằng một câu chốt giá trị học được và liên hệ trực tiếp sang kỹ năng hoặc công việc trên Lexi.
+- Nếu sự kiện có nhiều phiên, chỉ chọn các phiên thật sự giúp ích cho Lexi hoặc cho năng lực thực tập, tránh ghi dàn trải.
+- Nếu không rút ra được một giá trị áp dụng thật cho Lexi, sự kiện đó chưa đủ mạnh để giữ lại trong phần này.

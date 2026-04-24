@@ -39,3 +39,4 @@ chapter: false
 - Viết cụ thể đã cấu hình gì, kiểm tra gì, lỗi gì phát sinh.
 - Tránh câu chung chung như “làm quen AWS”.
 - Phải thể hiện đây là bước khởi động của cả chuỗi 8 tuần, đóng vai trò nền cho triển khai chính.
+- Nên chốt rõ trạng thái sẵn sàng của workspace, tài khoản và quyền truy cập trước khi sang tuần sau.

@@ -36,3 +36,4 @@ Tài liệu này đã được chia nhỏ theo từng folder của `content`. H�
 - Nên chèn ảnh ngay sau bước hoặc kết quả cần minh họa, nhất là ở các đoạn xác nhận, lỗi phát sinh, và trạng thái cuối.
 
 Mỗi file con bên dưới giữ một phạm vi rõ ràng để người viết có thể đi thẳng vào nội dung cần hoàn thiện mà không phải đọc lại toàn bộ tài liệu mỗi lần.
+Khi sửa guide, hãy ưu tiên câu bắt buộc, đầu ra cần có và bằng chứng phải đính kèm; phần nào chưa có ảnh, log hoặc output thì chưa nên xem là hoàn thiện.

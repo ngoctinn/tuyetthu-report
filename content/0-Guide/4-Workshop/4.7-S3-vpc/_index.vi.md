@@ -42,3 +42,4 @@ chapter: false
 - Nhấn vào đường đi của request và cách endpoint thay đổi network path.
 - Đừng viết như một cấu hình đơn lẻ; hãy cho thấy nó là một bài học về private access.
 - Gắn với Lexi ở mức tư duy hạ tầng và bảo mật.
+- Nên mô tả luôn đường đi của request để người đọc thấy vì sao gateway endpoint làm đổi network path.

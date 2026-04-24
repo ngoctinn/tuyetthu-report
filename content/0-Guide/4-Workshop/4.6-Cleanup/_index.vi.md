@@ -38,3 +38,6 @@ chapter: false
 - Viết như một bước đóng chuỗi delivery.
 - Phải nói rõ đã xác nhận gì và đã dọn gì.
 - Tránh biến cleanup thành một đoạn tổng kết chung chung, vì mục tiêu chính là bàn giao.
+- Nên chốt bằng trạng thái cuối của hệ thống để người đọc biết phần nào đã sẵn sàng nộp.
+- Nếu còn tài nguyên giữ lại, phải nói rõ vì sao giữ; nếu đã xóa, phải nói rõ đã xóa gì và đã kiểm tra lại ra sao.
+- Nếu chưa chốt được trạng thái cuối kèm bằng chứng, cleanup vẫn chưa đạt yêu cầu bàn giao.

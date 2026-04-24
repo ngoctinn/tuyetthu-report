@@ -38,3 +38,4 @@ chapter: false
 - Ghi cụ thể lệnh/công cụ nào được dùng và đã xác minh gì.
 - Không viết kiểu “chuẩn bị môi trường” mà không có dấu hiệu kỹ thuật.
 - Phần này nên cho thấy đây là nền cho các tuần triển khai tiếp theo.
+- Nếu một công cụ hoặc version chưa xác minh được, phải ghi rõ là chưa đạt chuẩn để tránh nhầm với trạng thái sẵn sàng.

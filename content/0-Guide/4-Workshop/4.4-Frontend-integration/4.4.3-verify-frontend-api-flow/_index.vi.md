@@ -39,3 +39,4 @@ chapter: false
 - Phải nêu rõ frontend nhận dữ liệu gì và dùng nó thế nào.
 - Nếu có lỗi mapping hoặc auth, hãy ghi cách phát hiện và sửa.
 - Đây là phần chứng minh backend và frontend đã nối được với nhau.
+- Nên chỉ ra màn hình nào kích hoạt request, request đi qua đâu, và UI thay đổi thế nào sau phản hồi.

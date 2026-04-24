@@ -38,3 +38,4 @@ chapter: false
 - Hãy viết theo hướng xác minh thay vì chỉ liệt kê cấu hình.
 - Nêu rõ service nào đang được expose qua endpoint.
 - Cho thấy đây là một bước kiến trúc, không phải thao tác lẻ.
+- Cần ghi luôn private DNS hoặc security group được dùng để chứng minh kết nối riêng đã được thiết lập.

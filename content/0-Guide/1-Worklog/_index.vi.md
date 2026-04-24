@@ -45,6 +45,27 @@ Khi viết, phải ghi rõ tuần đó học từ chapter/lab/video nào, đã l
 - Mở đúng file tuần tương ứng trước khi viết.
 - Dùng file tuần đó làm checklist, không dùng như nội dung để chép nguyên văn.
 - Giữ nhịp tiến triển rõ: tuần đầu là nền tảng, tuần giữa là hạ tầng và backend, tuần cuối là kiểm thử và bàn giao.
+- Mỗi tuần phải có bảng công việc theo ngày, kết quả, khó khăn và kế hoạch tuần sau, tương tự cách FCAJ ghi timeline thực tập.
+- Nếu tuần đó có ảnh, log hoặc output xác nhận, phải gắn ngay ở đúng mốc thực hiện thay vì để cuối bài.
+
+## Mẫu bắt buộc cho mỗi file tuần
+
+Mỗi file tuần phải giữ cùng một khung để người viết không bị lan man và để người đọc nhìn được tiến trình thật của kỳ thực tập.
+
+- Mục tiêu tuần.
+- Bảng công việc theo ngày.
+- Kết quả đạt được.
+- Thách thức và bài học kinh nghiệm.
+- Kế hoạch tuần tiếp theo.
+
+Nếu tuần đó có xác nhận kỹ thuật, phải ghi rõ 3 thứ: đã làm gì, đã kiểm chứng bằng gì, và kết quả đã được chuyển sang Lexi như thế nào.
+
+## Cách ghi kết quả cho đúng chuẩn
+
+- Mỗi kết quả phải trả lời được câu hỏi: tuần đó Lexi đã tiến gần hơn đến trạng thái nào.
+- Không dừng ở mô tả học AWS; luôn chốt bằng tác động lên `lexi-be`, `lexi-fe` hoặc `lexi-report`.
+- Nếu có lỗi, phải ghi nguyên nhân, cách sửa, và cách xác nhận sau khi sửa.
+- Ảnh chụp, log, output terminal, hoặc bằng chứng chạy thực tế phải được đặt ngay sau bước liên quan, không dồn về cuối.
 
 ## Nhịp tiến triển bắt buộc
 
@@ -52,3 +73,4 @@ Khi viết, phải ghi rõ tuần đó học từ chapter/lab/video nào, đã l
 - Tuần 3-4: infrastructure & architecture, đặc biệt là cách Lexi tổ chức backend, dữ liệu, auth và các tài nguyên liên quan.
 - Tuần 5-6: backend & integration, bao gồm deploy, API, Cognito, profile/onboarding hoặc các luồng dữ liệu chính.
 - Tuần 7-8: testing, optimization, deployment, cleanup và handover, với trọng tâm là xác minh hệ thống đã chạy ổn định.
+- Phần kết quả mỗi tuần phải quay về Lexi, không dừng ở ghi chú học AWS.

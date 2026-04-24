@@ -41,3 +41,4 @@ chapter: false
 - Phải có phần “đã cân nhắc gì” và “chọn vì sao”.
 - Đây là tuần thể hiện tư duy kiến trúc, không chỉ thực hành lẻ.
 - Tránh nhồi kiến thức chung chung mà không gắn vào Lexi.
+- Nếu loại bỏ một phương án hạ tầng, cần nói rõ trade-off và lý do phù hợp hơn với Lexi.

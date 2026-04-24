@@ -39,3 +39,4 @@ chapter: false
 - Giữ phần overview ngắn, không lặp lại chi tiết của các mục sau.
 - Viết như một bản dẫn nhập cho chuỗi triển khai, không phải phần tổng kết.
 - Chỉ nói những gì giúp người đọc hiểu toàn bộ mạch workshop.
+- Nếu overview không chỉ ra được checkpoint hoặc đầu ra chính của từng chặng, phần này vẫn còn quá chung.

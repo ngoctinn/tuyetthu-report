@@ -36,3 +36,6 @@ Trang này dùng để tổng kết năng lực, thái độ làm việc và bà
 - Giữ giọng văn trung thực, điềm tĩnh và mang tính phản tỉnh.
 - Nếu có bảng đánh giá, hãy làm cho bảng và phần diễn giải phía dưới khớp nhau.
 - Nếu có ảnh minh họa, nên đặt ngay sau bảng đánh giá hoặc phần phản tỉnh để hỗ trợ nhận xét cụ thể.
+- Mỗi tiêu chí nên đi kèm một ví dụ thật từ Lexi và một điểm cần cải thiện để rubric không bị chung chung.
+- Nên chốt bằng một đoạn ngắn nêu bài học lớn nhất và hướng cải thiện cho giai đoạn làm việc tiếp theo.
+- Nếu một tiêu chí chưa gắn được với ví dụ thật hoặc nhận xét cụ thể, phần tự đánh giá đó chưa đủ chặt.

@@ -45,3 +45,5 @@ chapter: false
 - Phải mô tả request đi qua đâu và kết quả trả về là gì.
 - Đừng chỉ nói “deploy backend”; phải cho thấy đã kiểm chứng thành công như thế nào.
 - Nếu có lỗi, ghi cách sửa và cách test lại.
+- Mỗi mục con nên chỉ rõ output hoặc kiểm chứng nào chứng minh bước deploy đó đã hoàn tất.
+- Nên nêu luôn checkpoint nào mở đường cho bước frontend integration, để người đọc thấy backend deployment không đứng riêng lẻ.

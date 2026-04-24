@@ -40,3 +40,4 @@ chapter: false
 - Đừng chỉ nói “connect auth”; phải mô tả luồng người dùng cụ thể.
 - Nên ghi rõ trạng thái public/protected thay đổi thế nào.
 - Đây là chỗ để cho thấy frontend đã bắt đầu vận hành như một ứng dụng thật.
+- Cần nêu rõ luồng login/logout, redirect và route guard để thấy trạng thái public/protected đã thay đổi ra sao.

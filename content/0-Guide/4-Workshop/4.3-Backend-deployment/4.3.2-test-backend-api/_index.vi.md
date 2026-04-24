@@ -39,3 +39,4 @@ chapter: false
 - Mô tả request, phản hồi và thay đổi dữ liệu theo thứ tự rõ ràng.
 - Nếu phát hiện lỗi, phải ghi cách chẩn đoán và xác nhận sau khi sửa.
 - Đây là bước chứng minh backend không chỉ deploy được mà còn hoạt động đúng.
+- Nên trình bày theo thứ tự request -> response -> log -> persistence để người đọc thấy rõ luồng kiểm thử.

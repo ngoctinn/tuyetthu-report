@@ -38,3 +38,4 @@ chapter: false
 - Đừng chỉ nói “test thành công”; hãy nêu cách test và dấu hiệu thành công.
 - Phải chỉ rõ request đi qua endpoint như thế nào.
 - Giữ trọng tâm ở kết quả kỹ thuật, không biến thành ghi chú học chung.
+- Nếu có trước/sau khi gắn endpoint, hãy ghi rõ sự khác biệt để chứng minh private path đã hoạt động.

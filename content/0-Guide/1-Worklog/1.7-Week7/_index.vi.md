@@ -39,3 +39,4 @@ chapter: false
 - Đây là tuần phải có dấu hiệu debug thực tế.
 - Không viết chỉ toàn kết quả cuối; phải có quá trình tìm lỗi.
 - Mục tiêu là chứng minh hệ thống đã ổn hơn sau kiểm thử và tối ưu.
+- Nếu có lỗi OAuth, route guard hay token, phải nói rõ cách sửa và cách xác nhận lại sau khi sửa.

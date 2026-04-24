@@ -37,3 +37,4 @@ chapter: false
 - Nên giải thích DNS đang quyết định gì trong bài lab.
 - Đừng chỉ mô tả kết quả; phải nói vì sao kết quả đó quan trọng.
 - Liên hệ về sau khi viết phần hạ tầng hoặc deploy của Lexi.
+- Nên so sánh trước/sau khi bật private DNS để người đọc thấy DNS ảnh hưởng trực tiếp đến truy cập.

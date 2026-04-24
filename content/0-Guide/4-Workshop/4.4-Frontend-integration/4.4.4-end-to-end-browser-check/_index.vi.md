@@ -39,3 +39,4 @@ chapter: false
 - Viết theo kịch bản end-to-end, không chỉ chụp màn hình.
 - Nêu rõ điều gì đã chứng minh hệ thống sẵn sàng bàn giao.
 - Phần này nên đọc như bước xác nhận cuối trước khi cleanup.
+- Nên kèm ảnh hoặc dấu hiệu trình duyệt để chốt hành trình người dùng đã đi hết luồng chính.

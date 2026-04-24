@@ -39,3 +39,4 @@ chapter: false
 - Phải nói rõ biến nào đến từ backend và dùng vào đâu.
 - Không viết như một bước setup chung chung.
 - Gắn chặt với `lexi-fe` và mục tiêu tích hợp ở các bước sau.
+- Nên nói rõ biến nào map từ backend output sang frontend env và đã kiểm tra chạy local như thế nào.

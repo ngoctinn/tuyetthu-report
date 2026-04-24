@@ -45,3 +45,4 @@ chapter: false
 - Nhấn vào cách private connectivity hoạt động chứ không chỉ cấu hình.
 - Giải thích vì sao DNS quan trọng trong nhánh này.
 - Gắn bài học với tư duy thiết kế hạ tầng của Lexi.
+- Nên nêu trước/sau của private DNS hoặc name resolution để người đọc thấy tác động thực tế.

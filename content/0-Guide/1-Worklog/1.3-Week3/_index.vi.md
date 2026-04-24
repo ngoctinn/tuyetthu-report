@@ -40,3 +40,4 @@ chapter: false
 - Dùng động từ cụ thể: tạo, kết nối, truy cập, kiểm tra, so sánh.
 - Tránh viết theo kiểu mô tả khái niệm tổng quát.
 - Phải thể hiện tuần này là bước chuyển sang tư duy hạ tầng và kiến trúc.
+- Nếu có lỗi môi trường hoặc hành vi quyền truy cập, phải ghi rõ cách phát hiện và cách đã sửa.

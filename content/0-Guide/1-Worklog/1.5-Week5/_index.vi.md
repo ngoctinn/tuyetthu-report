@@ -38,3 +38,4 @@ chapter: false
 - Phải mô tả rõ luồng request và data flow.
 - Không được chỉ viết “triển khai backend” mà không có service cụ thể.
 - Tuần này phải cho thấy kiến thức AWS đã bắt đầu đi vào sản phẩm thật.
+- Nếu có output deploy hoặc xác nhận runtime, phải ghi rõ chúng được dùng cho phần nào của Lexi.

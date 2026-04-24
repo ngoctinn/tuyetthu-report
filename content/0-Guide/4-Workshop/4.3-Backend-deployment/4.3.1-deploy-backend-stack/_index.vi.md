@@ -41,3 +41,4 @@ chapter: false
 - Phải cho thấy đây không chỉ là chạy lệnh deploy mà còn là xác minh backend đã sẵn sàng.
 - Nêu cụ thể output nào phục vụ cho frontend.
 - Tránh mô tả chung chung; ưu tiên chi tiết về stack, resource và kết quả.
+- Nên chốt lại bằng ảnh hoặc log deploy để người đọc thấy stack đã tạo ra resource và output thật.

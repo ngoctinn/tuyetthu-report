@@ -36,3 +36,6 @@ Trang này dùng để ghi lại ý kiến cá nhân về trải nghiệm thực
 - Giữ giọng văn lịch sự, rõ ràng và có tính xây dựng.
 - Nếu có câu hỏi phụ trong form, hãy trả lời ngắn gọn nhưng đủ ý.
 - Nếu cần minh họa, nên đặt ảnh ngay sau nhận xét tổng quan hoặc mục phản hồi cụ thể để giữ trọng tâm vào cảm nhận và đề xuất.
+- Nếu có thể, hãy kết lại bằng một câu ngắn nêu điều hài lòng nhất và điều muốn cải thiện nhất của toàn bộ kỳ thực tập.
+- Nếu đề xuất cải thiện, nên ưu tiên những thay đổi thực tế có thể áp dụng ngay cho khóa sau hoặc cho quy trình làm việc.
+- Nếu phản hồi chỉ là nhận xét chung mà không có ví dụ thực tế hay đề xuất áp dụng được, phần này vẫn chưa đạt yêu cầu.

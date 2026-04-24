@@ -36,3 +36,5 @@ Trang này dùng để viết phần đề xuất và tổng quan dự án Lexi.
 - Nên dùng ví dụ từ profile, onboarding hoặc speaking session để mô tả cách hệ thống hoạt động.
 - Nếu nhắc tới flashcards, dashboard, leaderboard hoặc shop, chỉ mô tả đúng mức độ đã hoàn thiện trong Lexi; không gán số liệu live hay luồng API khi phần đó chưa có dữ liệu thật.
 - Nên chèn ảnh ngay sau sơ đồ kiến trúc, mockup hoặc phần mô tả tính năng để minh họa trực quan giải pháp tổng thể của Lexi.
+- Nên có một bảng hoặc danh sách tóm tắt vai trò từng dịch vụ, output chính và phần nào của hệ thống đang được hoàn thiện.
+- Nếu một tính năng còn mock hoặc partial, phải ghi rõ ngay trong phần mô tả hoặc bảng tóm tắt để tránh diễn giải quá tay.

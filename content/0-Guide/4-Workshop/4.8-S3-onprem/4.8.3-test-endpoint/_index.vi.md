@@ -38,3 +38,4 @@ chapter: false
 - Ghi rõ cách test và dấu hiệu endpoint hoạt động.
 - Nêu lỗi cụ thể nếu không truy cập được.
 - Không chỉ nói về thành công, phải có bằng chứng xác minh.
+- Nên so sánh rõ trường hợp thành công và thất bại để thấy endpoint hoạt động thật.

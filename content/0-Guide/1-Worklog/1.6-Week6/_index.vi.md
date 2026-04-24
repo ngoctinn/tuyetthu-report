@@ -40,3 +40,4 @@ chapter: false
 - Không được dừng ở mức “tích hợp frontend và backend”.
 - Phải nêu lỗi gì đã phát hiện, kiểm tra bằng gì, và sửa ở lớp nào.
 - Tuần này phải cho thấy Lexi đã bắt đầu hoạt động như một hệ thống liền mạch.
+- Nếu frontend đã nối backend thật, phải ghi rõ đang dùng biến môi trường, client hay endpoint nào để xác nhận luồng đó.

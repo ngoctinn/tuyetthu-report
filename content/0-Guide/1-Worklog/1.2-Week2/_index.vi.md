@@ -36,3 +36,4 @@ chapter: false
 - Đừng chỉ kể lại lý thuyết; phải có lab hoặc thao tác thực tế đi kèm.
 - Nêu rõ vì sao bài học này đáng giá cho Lexi, không chỉ vì “đã học được”.
 - Tuần 2 vẫn là nền tảng, nhưng phải cho thấy đã bắt đầu nhìn hệ thống như một sản phẩm thật.
+- Nếu nhắc chi phí, giám sát hay storage, phải có dấu hiệu thực hành hoặc con số/quan sát thực tế đi kèm.

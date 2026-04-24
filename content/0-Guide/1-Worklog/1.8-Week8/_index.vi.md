@@ -40,3 +40,4 @@ chapter: false
 - Không viết chung chung về “tổng kết”.
 - Phải nêu rõ đã xác nhận gì, đã dọn gì, còn rủi ro nào nếu có.
 - Tuần 8 là điểm đóng chuỗi học tập và triển khai, nên ngôn ngữ phải cho thấy sự hoàn tất.
+- Phần kết quả phải chốt trạng thái bàn giao và cleanup, không chỉ tổng kết hoạt động.

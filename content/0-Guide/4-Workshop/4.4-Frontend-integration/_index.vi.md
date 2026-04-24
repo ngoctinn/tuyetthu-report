@@ -47,3 +47,5 @@ chapter: false
 - Phải nêu rõ chuyển biến của frontend sau khi có backend output.
 - Mô tả lỗi tích hợp nếu có và cách xác nhận đã sửa.
 - Ưu tiên mô tả luồng người dùng thay vì chỉ nói về component.
+- Mỗi bước nên chỉ ra biến môi trường, route, hoặc màn hình nào xác nhận frontend đã nối đúng backend.
+- Phần kết phải cho thấy frontend đã chuyển từ trạng thái public sang protected app thật.

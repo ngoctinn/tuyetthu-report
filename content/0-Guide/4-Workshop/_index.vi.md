@@ -39,3 +39,6 @@ Trang này là mục lục hướng dẫn cho chuỗi Workshop của Lexi. Mỗi
 - Dùng guide như checklist, không dùng để chép nguyên văn.
 - Giữ nhịp tiến triển từ setup -> backend deployment -> frontend integration -> policy -> cleanup.
 - Nếu cần nêu output, ưu tiên các giá trị thật của Lexi như `ApiUrl`, `WebSocketUrl`, `UserPoolId` và `UserPoolClientId`.
+- Mỗi bước nên ghi rõ checkpoint phải kiểm chứng, ảnh hoặc log cần chèn, và trạng thái cuối của bước đó.
+- Nếu một bước chưa có checkpoint, ảnh, log hoặc output xác nhận thì chưa được xem là hoàn tất.
+- Mỗi mục con phải đọc như một mốc delivery đã kiểm chứng xong, không phải mô tả ý tưởng hay ghi chú học tập.

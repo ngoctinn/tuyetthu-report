@@ -38,3 +38,4 @@ chapter: false
 - Nêu rõ endpoint này phục vụ việc gì và vì sao phải tạo.
 - Trình bày sự thay đổi ở network path thay vì chỉ mô tả thao tác.
 - Viết theo hướng xác minh được, không chỉ nói “đã tạo xong”.
+- Nên nhắc route table nào được gắn và ảnh/chứng cứ nào chứng minh endpoint đã sẵn sàng.

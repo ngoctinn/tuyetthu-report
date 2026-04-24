@@ -37,3 +37,4 @@ chapter: false
 - Phải nói rõ đang chuẩn bị cái gì và để làm gì.
 - Đừng viết kiểu chung chung “setup environment”.
 - Đây là nền để các bước endpoint và DNS có ý nghĩa.
+- Nên chốt rõ host test hoặc prerequisite nào đã sẵn sàng trước khi sang bước tạo endpoint.

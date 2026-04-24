@@ -39,3 +39,6 @@ chapter: false
 - Viết theo hướng least privilege và access boundary rõ ràng.
 - Đừng chỉ kể tên policy; hãy nói policy đó bảo vệ cái gì trong Lexi.
 - Phần này nên cho thấy lớp bảo vệ chứ không phải chỉ là cấu hình kỹ thuật.
+- Mỗi policy nên chỉ ra rõ tài nguyên nào được bảo vệ và request nào bị chặn để người đọc thấy ranh giới truy cập.
+- Nên có ít nhất một phép thử allowed/denied để chứng minh policy không chỉ tồn tại trên giấy.
+- Nếu chưa có test case hoặc dấu hiệu xác minh, phần policy vẫn chưa đủ để coi là hoàn tất.
