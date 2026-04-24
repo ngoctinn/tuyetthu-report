@@ -18,13 +18,13 @@ Tuần thứ năm là tuần đi vào backend triển khai thật. Đây là m�
 
 ## Các công việc thực hiện trong tuần
 
-| Ngày | Công việc | Ghi nhận |
-| --- | --- | --- |
-| Ngày 1 | Chuẩn bị template và cấu hình trước khi deploy backend. | Đảm bảo môi trường triển khai đủ điều kiện để lên AWS. |
-| Ngày 2 | Chạy quy trình build/deploy backend. | Có stack hoặc resource thật để làm mốc cho report. |
-| Ngày 3 | Rà lại output sinh ra sau deploy như `ApiUrl`, `WebSocketUrl`, `UserPoolId`, `UserPoolClientId`, `LoginUrl`. | Có bộ giá trị dùng lại cho frontend integration. |
-| Ngày 4 | Gọi thử API hoặc kiểm tra log để xác nhận backend đang phản hồi đúng. | Biết backend đã chạy chứ không chỉ “deploy xong trên giấy”. |
-| Ngày 5 | Tổng hợp kết quả và lưu lại phần nào của backend phục vụ trực tiếp cho các phần sau. | Chốt backend như một contract thật cho Lexi. |
+| Ngày | Công việc | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Ngày 1 | Chuẩn bị template và cấu hình trước khi deploy backend. | 06/04/2026 | 06/04/2026 | - |
+| Ngày 2 | Chạy quy trình build/deploy backend. | 07/04/2026 | 07/04/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 3 | Rà lại output sinh ra sau deploy như `ApiUrl`, `WebSocketUrl`, `UserPoolId`, `UserPoolClientId`, `LoginUrl`. | 08/04/2026 | 08/04/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 4 | Gọi thử API hoặc kiểm tra log để xác nhận backend đang phản hồi đúng. | 09/04/2026 | 09/04/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 5 | Tổng hợp kết quả và lưu lại phần nào của backend phục vụ trực tiếp cho các phần sau. | 10/04/2026 | 10/04/2026 | - |
 
 ## Kết quả đạt được trong tuần
 

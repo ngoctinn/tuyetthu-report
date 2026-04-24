@@ -18,13 +18,13 @@ Tuần thứ tư là tuần chuyển từ học hạ tầng sang chốt hướng
 
 ## Các công việc thực hiện trong tuần
 
-| Ngày | Công việc | Ghi nhận |
-| --- | --- | --- |
-| Ngày 1 | Rà lại các thành phần chính của Lexi và cách chúng nối với nhau. | Có được sơ đồ tư duy ban đầu cho backend, frontend và report. |
-| Ngày 2 | So sánh các phương án triển khai hoặc tổ chức hệ thống có thể dùng cho Lexi. | Nhìn rõ hơn đâu là lựa chọn phù hợp với sản phẩm đã hoàn thiện. |
-| Ngày 3 | Ghi chú lại trade-off giữa cách làm đơn giản và cách làm có khả năng mở rộng hơn. | Có cơ sở để giải thích các quyết định kỹ thuật trong proposal. |
-| Ngày 4 | Liên hệ kiến trúc với các luồng người dùng public -> auth -> protected app -> dashboard. | Câu chuyện hệ thống bắt đầu rõ ràng hơn và ít bị đứt đoạn. |
-| Ngày 5 | Tổng hợp lại phương án đã chọn và lý do vì sao phương án đó phù hợp nhất. | Chốt được nền kiến trúc để đi sang backend deployment. |
+| Ngày | Công việc | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Ngày 1 | Rà lại các thành phần chính của Lexi và cách chúng nối với nhau. | 30/03/2026 | 30/03/2026 | - |
+| Ngày 2 | So sánh các phương án triển khai hoặc tổ chức hệ thống có thể dùng cho Lexi. | 31/03/2026 | 31/03/2026 | - |
+| Ngày 3 | Ghi chú lại trade-off giữa cách làm đơn giản và cách làm có khả năng mở rộng hơn. | 01/04/2026 | 01/04/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 4 | Liên hệ kiến trúc với các luồng người dùng public -> auth -> protected app -> dashboard. | 02/04/2026 | 02/04/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 5 | Tổng hợp lại phương án đã chọn và lý do vì sao phương án đó phù hợp nhất. | 03/04/2026 | 03/04/2026 | - |
 
 ## Kết quả đạt được trong tuần
 

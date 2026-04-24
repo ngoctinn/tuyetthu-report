@@ -8,9 +8,9 @@ pre: " <b> 1. </b> "
 
 # Worklog
 
-Phần worklog ghi lại mạch thời gian 8 tuần của kỳ thực tập tại Lexi. Nội dung được sắp theo tiến trình tự nhiên của dự án: bắt đầu từ chuẩn bị môi trường và quyền truy cập, đi qua các kiến thức nền tảng AWS, sau đó chuyển sang hạ tầng, kiến trúc hệ thống, backend, frontend, kiểm thử, tối ưu và cuối cùng là cleanup, bàn giao.
+Phần worklog ghi lại mạch thời gian 8 tuần của kỳ thực tập tại Lexi. Nội dung được sắp theo tiến trình tự nhiên của dự án: bắt đầu từ chuẩn bị môi trường và quyền truy cập, đi qua các kiến thức nền tảng AWS từ Cloud Journey và các tài liệu tham chiếu, sau đó chuyển sang hạ tầng, kiến trúc hệ thống, backend, frontend, kiểm thử, tối ưu và cuối cùng là cleanup, bàn giao.
 
-Mỗi tuần trong phần này phản ánh một mốc triển khai cụ thể. Các ảnh chụp, log, output hoặc xác nhận thực tế được đặt ngay cạnh mốc liên quan để người đọc nhìn được tiến độ của dự án theo đúng trình tự thực hiện.
+Mỗi tuần trong phần này phản ánh một mốc triển khai cụ thể. Các ảnh chụp, log, output hoặc xác nhận thực tế được đặt ngay cạnh mốc liên quan để người đọc nhìn được tiến độ của dự án theo đúng trình tự thực hiện. Nếu một tuần có chapter, lab hoặc video tham chiếu, cần ghi rõ trong phần nội dung của tuần đó.
 
 ## Các tuần trong worklog
 

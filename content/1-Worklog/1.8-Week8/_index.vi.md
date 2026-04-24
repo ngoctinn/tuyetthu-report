@@ -18,13 +18,13 @@ Tuần cuối cùng là tuần chốt cleanup, bàn giao và xác nhận trạng
 
 ## Các công việc thực hiện trong tuần
 
-| Ngày | Công việc | Ghi nhận |
-| --- | --- | --- |
-| Ngày 1 | Chạy final verification để kiểm tra trạng thái cuối của Lexi. | Có điểm xác nhận rằng hệ thống vẫn ở trạng thái đúng. |
-| Ngày 2 | Liệt kê những tài nguyên cần xóa hoặc giữ lại. | Tách được phần nào cần cleanup và phần nào cần bàn giao. |
-| Ngày 3 | Dọn các tài nguyên không còn cần thiết. | Hệ thống được đưa về trạng thái gọn hơn và an toàn hơn. |
-| Ngày 4 | Kiểm tra lại sau cleanup để xác nhận không có phần nào bị sót. | Có bằng chứng cho thấy dọn xong nhưng hệ thống vẫn đúng. |
-| Ngày 5 | Tổng hợp handover notes và rủi ro còn lại nếu có. | Kết thúc report bằng trạng thái sẵn sàng nộp. |
+| Ngày | Công việc | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Ngày 1 | Chạy final verification để kiểm tra trạng thái cuối của Lexi. | 27/04/2026 | 27/04/2026 | - |
+| Ngày 2 | Liệt kê những tài nguyên cần xóa hoặc giữ lại. | 28/04/2026 | 28/04/2026 | - |
+| Ngày 3 | Dọn các tài nguyên không còn cần thiết. | 29/04/2026 | 29/04/2026 | - |
+| Ngày 4 | Kiểm tra lại sau cleanup để xác nhận không có phần nào bị sót. | 30/04/2026 | 30/04/2026 | - |
+| Ngày 5 | Tổng hợp handover notes và rủi ro còn lại nếu có. | 01/05/2026 | 01/05/2026 | - |
 
 ## Kết quả đạt được trong tuần
 

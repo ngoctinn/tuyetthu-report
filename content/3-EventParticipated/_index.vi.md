@@ -11,7 +11,7 @@ pre: " <b> 3. </b> "
 
 Phần này ghi lại một sự kiện kỹ thuật thật đã tham gia trong thời gian thực tập: AWS Cloud Mastery 1. Sự kiện diễn ra vào ngày 14/03/2026 tại AWS Vietnam Office (Tầng 26, TP. Hồ Chí Minh), với vai trò tham dự là FCJ Cloud Intern - Team NeuraX.
 
-Mục tiêu của phần này không phải kể lại toàn bộ chương trình sự kiện mà là giữ lại đúng một mốc có giá trị cho report: cách AI agents, prompt engineering và kiến trúc serverless được trình bày như những kỹ thuật có thể áp dụng ngay vào sản phẩm thật. Đây là kiểu nội dung giúp nối tự nhiên sang câu chuyện của Lexi, đặc biệt ở góc nhìn backend serverless, AI integration và tư duy triển khai thực tế.
+Mục tiêu của phần này không phải kể lại toàn bộ chương trình sự kiện mà là giữ lại đúng một mốc có giá trị cho report: cách AI agents, prompt engineering và kiến trúc serverless được trình bày như những kỹ thuật có thể áp dụng ngay vào sản phẩm thật. Đây là kiểu nội dung giúp nối tự nhiên sang câu chuyện của Lexi, đặc biệt ở góc nhìn backend serverless, AI integration và tư duy triển khai thực tế. Nếu thêm ảnh, hãy đặt ngay sau phần giới thiệu hoặc sau từng phiên quan trọng để người đọc thấy bối cảnh và điểm đáng chú ý.
 
 ## Điểm cần nhấn mạnh
 
@@ -28,3 +28,5 @@ Mục tiêu của phần này không phải kể lại toàn bộ chương trìn
 ## Chi tiết sự kiện
 
 Xem phần viết đầy đủ tại [AWS Cloud Mastery 1](3.1-Event1/).
+
+Phần sự kiện chỉ nên giữ lại những gì thật sự giúp giải thích kỹ năng hoặc tư duy có thể đem sang Lexi, không nên biến thành bài tường thuật hội thảo thuần túy.

@@ -18,13 +18,13 @@ Tuần thứ ba là bước chuyển từ học dịch vụ nền sang nhìn Lex
 
 ## Các công việc thực hiện trong tuần
 
-| Ngày | Công việc | Ghi nhận |
-| --- | --- | --- |
-| Ngày 1 | Phác lại sơ đồ hạ tầng ở mức khái quát để nhìn ra các vùng public và protected. | Có được bức tranh đầu tiên về cách Lexi nên được kể trong report. |
-| Ngày 2 | Ôn lại VPC, subnet, route table, security group và internet gateway. | Hiểu rõ hơn ranh giới truy cập ảnh hưởng thế nào đến cách mô tả hệ thống. |
-| Ngày 3 | Liên hệ các khái niệm network với backend, frontend và lớp tài nguyên hỗ trợ của Lexi. | Bắt đầu nhìn ra nơi nào cần giải thích kỹ trong proposal và workshop. |
-| Ngày 4 | Ghi lại các điểm có thể dùng làm bằng chứng khi trình bày hạ tầng hoặc xử lý lỗi. | Có sẵn danh sách output, log và sơ đồ cần giữ cho các phần sau. |
-| Ngày 5 | Tổng hợp bài học của tuần thành nhận xét cho kiến trúc tổng thể của Lexi. | Sẵn sàng chuyển sang phần mô tả kiến trúc và quyết định kỹ thuật. |
+| Ngày | Công việc | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Ngày 1 | Phác lại sơ đồ hạ tầng ở mức khái quát để nhìn ra các vùng public và protected. | 23/03/2026 | 23/03/2026 | - |
+| Ngày 2 | Ôn lại VPC, subnet, route table, security group và internet gateway. | 24/03/2026 | 24/03/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 3 | Liên hệ các khái niệm network với backend, frontend và lớp tài nguyên hỗ trợ của Lexi. | 25/03/2026 | 25/03/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 4 | Ghi lại các điểm có thể dùng làm bằng chứng khi trình bày hạ tầng hoặc xử lý lỗi. | 26/03/2026 | 26/03/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 5 | Tổng hợp bài học của tuần thành nhận xét cho kiến trúc tổng thể của Lexi. | 27/03/2026 | 27/03/2026 | - |
 
 ## Kết quả đạt được trong tuần
 

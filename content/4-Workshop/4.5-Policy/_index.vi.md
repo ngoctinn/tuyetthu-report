@@ -10,6 +10,8 @@ pre: " <b> 4.5. </b> "
 
 Phần này ghi lại cách Lexi khóa ranh giới giữa public và protected bằng policy, role và token. Mục tiêu là chứng minh rằng hệ thống không chỉ có auth ở mức giao diện mà còn có kiểm soát truy cập ở mức tài nguyên và request thật.
 
+Các quyền được mô tả theo hướng least privilege: mỗi policy chỉ mở đúng tài nguyên và đúng hành vi mà Lexi cần để vận hành.
+
 ## Mục tiêu
 
 - Khóa ranh giới giữa public và protected.

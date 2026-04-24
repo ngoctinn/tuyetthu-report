@@ -18,13 +18,13 @@ Tuần thứ bảy tập trung vào kiểm thử, debug và tối ưu hệ thố
 
 ## Các công việc thực hiện trong tuần
 
-| Ngày | Công việc | Ghi nhận |
-| --- | --- | --- |
-| Ngày 1 | Chạy lại các luồng quan trọng để phát hiện lỗi còn sót. | Có bức tranh rõ hơn về nơi hệ thống chưa ổn. |
-| Ngày 2 | Kiểm tra log, browser devtools hoặc output liên quan tới lỗi. | Xác định được nguyên nhân gốc của vấn đề. |
-| Ngày 3 | Sửa các lỗi auth, token, route guard hoặc request flow nếu có. | Hệ thống bắt đầu ổn hơn sau mỗi lần chỉnh. |
-| Ngày 4 | Chạy lại test sau khi sửa để xác nhận lỗi đã được đóng. | Có bằng chứng before/after đủ rõ để ghi report. |
-| Ngày 5 | Tổng hợp các lỗi đã xử lý và ghi lại phần nào của hệ thống đã ổn định hơn. | Chốt tuần bằng trạng thái chắc hơn trước đó. |
+| Ngày | Công việc | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Ngày 1 | Chạy lại các luồng quan trọng để phát hiện lỗi còn sót. | 20/04/2026 | 20/04/2026 | - |
+| Ngày 2 | Kiểm tra log, browser devtools hoặc output liên quan tới lỗi. | 21/04/2026 | 21/04/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 3 | Sửa các lỗi auth, token, route guard hoặc request flow nếu có. | 22/04/2026 | 22/04/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 4 | Chạy lại test sau khi sửa để xác nhận lỗi đã được đóng. | 23/04/2026 | 23/04/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 5 | Tổng hợp các lỗi đã xử lý và ghi lại phần nào của hệ thống đã ổn định hơn. | 24/04/2026 | 24/04/2026 | - |
 
 ## Kết quả đạt được trong tuần
 

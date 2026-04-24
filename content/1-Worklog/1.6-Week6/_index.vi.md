@@ -18,13 +18,13 @@ Tuần thứ sáu là tuần nối frontend với backend thật. Đây là lúc
 
 ## Các công việc thực hiện trong tuần
 
-| Ngày | Công việc | Ghi nhận |
-| --- | --- | --- |
-| Ngày 1 | Map các biến môi trường frontend từ output backend. | Cấu hình local có thể đọc đúng API và auth values. |
-| Ngày 2 | Chạy frontend với cấu hình đã map để kiểm tra khả năng khởi động. | Xác nhận dev server và config đang hoạt động đúng chỗ. |
-| Ngày 3 | Ghép auth flow vào app layout và route guard. | Tách được vùng public và protected trên giao diện. |
-| Ngày 4 | Kiểm tra request thật từ UI sang backend và phản hồi trả về. | Có bằng chứng cho thấy frontend đang nói chuyện với backend thật. |
-| Ngày 5 | Tổng hợp lại kết quả và ghi chú điểm nào cần sửa nếu route hay auth chưa khớp. | Hoàn chỉnh mạch public -> auth -> protected app cho report. |
+| Ngày | Công việc | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Ngày 1 | Map các biến môi trường frontend từ output backend. | 13/04/2026 | 13/04/2026 | - |
+| Ngày 2 | Chạy frontend với cấu hình đã map để kiểm tra khả năng khởi động. | 14/04/2026 | 14/04/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 3 | Ghép auth flow vào app layout và route guard. | 15/04/2026 | 15/04/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 4 | Kiểm tra request thật từ UI sang backend và phản hồi trả về. | 16/04/2026 | 16/04/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 5 | Tổng hợp lại kết quả và ghi chú điểm nào cần sửa nếu route hay auth chưa khớp. | 17/04/2026 | 17/04/2026 | - |
 
 ## Kết quả đạt được trong tuần
 

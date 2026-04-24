@@ -18,13 +18,13 @@ Tuần thứ hai chuyển trọng tâm từ việc ổn định môi trường s
 
 ## Các công việc thực hiện trong tuần
 
-| Ngày | Công việc | Ghi nhận |
-| --- | --- | --- |
-| Ngày 1 | Ôn lại IAM và nguyên tắc phân quyền tối thiểu. | Có được khung để mô tả cách bảo vệ tài nguyên và endpoint trong Lexi. |
-| Ngày 2 | Tìm hiểu cách S3 được dùng cho tài nguyên tĩnh, file và các đầu ra hỗ trợ báo cáo. | Biết cách đưa lưu trữ vào ngôn ngữ report mà không viết lan man. |
-| Ngày 3 | Đọc lại phần CloudWatch và vai trò của log, metric, output trong quá trình kiểm thử. | Có thêm tiêu chí để chọn bằng chứng cho workshop và worklog. |
-| Ngày 4 | Liên hệ các kiến thức nền với luồng auth, deployment và vận hành của Lexi. | Nhìn rõ hơn vì sao report phải nhắc đến quyền, log và trạng thái hệ thống. |
-| Ngày 5 | Tổng hợp các điểm quan trọng thành ghi chú có thể dùng lại ở các phần sau. | Tạo ra bộ ý chính cho proposal, workshop và kiểm thử về sau. |
+| Ngày | Công việc | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Ngày 1 | Ôn lại IAM và nguyên tắc phân quyền tối thiểu. | 16/03/2026 | 16/03/2026 | - |
+| Ngày 2 | Tìm hiểu cách S3 được dùng cho tài nguyên tĩnh, file và các đầu ra hỗ trợ báo cáo. | 17/03/2026 | 17/03/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 3 | Đọc lại phần CloudWatch và vai trò của log, metric, output trong quá trình kiểm thử. | 18/03/2026 | 18/03/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 4 | Liên hệ các kiến thức nền với luồng auth, deployment và vận hành của Lexi. | 19/03/2026 | 19/03/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 5 | Tổng hợp các điểm quan trọng thành ghi chú có thể dùng lại ở các phần sau. | 20/03/2026 | 20/03/2026 | - |
 
 ## Kết quả đạt được trong tuần
 

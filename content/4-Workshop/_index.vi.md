@@ -8,7 +8,7 @@ pre: " <b> 4. </b> "
 
 # Workshop
 
-Phần workshop ghi lại chuỗi delivery thật của Lexi. Thay vì kể như các lab rời rạc, phần này đi theo một mạch thống nhất: chuẩn bị môi trường, triển khai backend, nối frontend, kiểm soát truy cập, xác nhận đầu ra rồi mới cleanup. Nếu có các nhánh mạng riêng, chúng được giữ như phần mở rộng của cùng một câu chuyện chứ không tách khỏi luồng chính.
+Phần workshop ghi lại chuỗi delivery thật của Lexi. Thay vì kể như các lab rời rạc, phần này đi theo một mạch thống nhất: chuẩn bị môi trường, triển khai backend, nối frontend, kiểm soát truy cập, xác nhận đầu ra rồi mới cleanup. Nếu có các nhánh mạng riêng, chúng được giữ như phần mở rộng của cùng một câu chuyện chứ không tách khỏi luồng chính. Mỗi chặng phải có checkpoint, evidence và đầu ra dùng lại cho các chặng sau.
 
 Mỗi checkpoint trong workshop đều được viết theo cùng một logic: đã làm gì, đã kiểm chứng ra sao, và đầu ra nào sẽ được dùng tiếp ở bước sau. Những giá trị như `ApiUrl`, `WebSocketUrl`, `UserPoolId`, `UserPoolClientId` và `LoginUrl` xuất hiện nhiều lần vì chúng là cầu nối giữa backend, frontend và phần mô tả kỹ thuật trong report.
 

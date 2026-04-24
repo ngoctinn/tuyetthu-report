@@ -10,6 +10,8 @@ pre: " <b> 4.6. </b> "
 
 Đây là chặng chốt lại toàn bộ workshop bằng việc kiểm tra trạng thái cuối, xóa đúng phần không còn cần thiết và giữ lại những tài nguyên phải tồn tại cho bàn giao hoặc tham chiếu. Phần này cho người đọc thấy Lexi đã đi đến trạng thái ổn định trước khi khép report.
 
+Chỉ xem bước này là hoàn tất khi đã có final verification trước cleanup, danh sách tài nguyên cần giữ/xóa, và ảnh hoặc log xác nhận sau cleanup.
+
 ## Mục tiêu
 
 - Chốt trạng thái cuối và bàn giao.

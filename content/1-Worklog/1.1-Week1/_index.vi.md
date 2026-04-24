@@ -8,7 +8,7 @@ pre: " <b> 1.1. </b> "
 
 # Worklog Tuần 1
 
-Tuần đầu tiên tập trung vào việc ổn định môi trường làm việc, xác nhận đúng cấu trúc của ba phần chính trong dự án và bảo đảm các công cụ cục bộ đủ sẵn sàng để bắt đầu viết report. Đây là tuần đặt nền cho toàn bộ mạch kể của Lexi report, nên nội dung ưu tiên sự rõ ràng, nhất quán và có thể kiểm chứng.
+Tuần đầu tiên tập trung vào việc ổn định môi trường làm việc, xác nhận đúng cấu trúc của ba phần chính trong dự án và bảo đảm các công cụ cục bộ đủ sẵn sàng để bắt đầu viết report. Đây là tuần đặt nền cho toàn bộ mạch kể của Lexi report, nên nội dung ưu tiên sự rõ ràng, nhất quán và có thể kiểm chứng. Các ghi chú AWS ở tuần này chủ yếu lấy từ Cloud Journey để làm nền cho những tuần sau.
 
 ## Mục tiêu tuần
 
@@ -18,13 +18,13 @@ Tuần đầu tiên tập trung vào việc ổn định môi trường làm vi�
 
 ## Các công việc thực hiện trong tuần
 
-| Ngày | Công việc | Ghi nhận |
-| --- | --- | --- |
-| Ngày 1 | Rà cấu trúc workspace, xác định rõ đâu là phần code của Lexi và đâu là phần báo cáo. | Có được bức tranh tổng thể về `lexi-be`, `lexi-fe` và `lexi-report`. |
-| Ngày 2 | Kiểm tra các công cụ cục bộ cần dùng cho quá trình viết và đối chiếu với stack của dự án. | Xác nhận được những công cụ nền tảng phải ổn định trước khi đi tiếp. |
-| Ngày 3 | Đọc guide trong `content/0-Guide` để hiểu đúng phạm vi của Worklog, Proposal, Events và Workshop. | Chốt được thứ tự viết và vai trò của từng phần trong report. |
-| Ngày 4 | Rà lại cách mô tả môi trường, quyền truy cập và các output cần dùng về sau. | Có danh sách nhắc lại những chỗ cần bằng chứng khi viết các phần kỹ thuật. |
-| Ngày 5 | Tổng hợp nhận xét đầu tuần và khóa lại kế hoạch cho tuần kế tiếp. | Sẵn sàng chuyển sang học nền tảng AWS và cách chuyển nó thành nội dung cho Lexi. |
+| Ngày | Công việc | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Ngày 1 | Rà cấu trúc workspace, xác định rõ đâu là phần code của Lexi và đâu là phần báo cáo. | 09/03/2026 | 09/03/2026 | - |
+| Ngày 2 | Kiểm tra các công cụ cục bộ cần dùng cho quá trình viết và đối chiếu với stack của dự án. | 10/03/2026 | 10/03/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 3 | Đọc guide trong `content/0-Guide` để hiểu đúng phạm vi của Worklog, Proposal, Events và Workshop. | 11/03/2026 | 11/03/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 4 | Rà lại cách mô tả môi trường, quyền truy cập và các output cần dùng về sau. | 12/03/2026 | 12/03/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Ngày 5 | Tổng hợp nhận xét đầu tuần và khóa lại kế hoạch cho tuần kế tiếp. | 13/03/2026 | 13/03/2026 | - |
 
 ## Kết quả đạt được trong tuần
 

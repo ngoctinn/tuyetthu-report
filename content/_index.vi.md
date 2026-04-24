@@ -7,7 +7,7 @@ chapter: false
 
 # Báo cáo thực tập
 
-Tài liệu này ghi lại quá trình thực tập của dự án Lexi, một nền tảng học tiếng Anh được xây dựng theo hướng cá nhân hóa. Báo cáo được tổ chức để người đọc có thể theo dõi một mạch xuyên suốt từ bối cảnh dự án, kiến trúc hệ thống, quá trình triển khai cho đến kết quả cuối cùng của kỳ thực tập.
+Tài liệu này ghi lại quá trình thực tập của dự án Lexi, một nền tảng học tiếng Anh được xây dựng theo hướng cá nhân hóa. Báo cáo được tổ chức để người đọc có thể theo dõi một mạch xuyên suốt từ bối cảnh dự án, kiến trúc hệ thống, quá trình triển khai cho đến kết quả cuối cùng của kỳ thực tập, đồng thời giữ chỗ cho ảnh, log và output ngay sau các checkpoint quan trọng.
 
 ### Thông tin sinh viên:
 &emsp; **Họ và tên:** Nguyễn Thị Tuyết Thư

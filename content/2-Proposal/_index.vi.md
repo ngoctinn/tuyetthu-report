@@ -12,7 +12,7 @@ Phần này trình bày Lexi như một sản phẩm đã được xây dựng v
 
 ## 1. Tóm tắt dự án
 
-Lexi là một nền tảng học tiếng Anh được thiết kế để hỗ trợ người dùng luyện tập theo ngữ cảnh cá nhân, lưu trạng thái liên tục và đi qua một luồng sử dụng rõ ràng. Hệ thống được tách thành ba phần chính: `lexi-be` cho backend, `lexi-fe` cho frontend và `lexi-report` cho site tài liệu/báo cáo. Mỗi phần giữ một vai trò riêng nhưng cùng phục vụ một trải nghiệm thống nhất.
+Lexi là một nền tảng học tiếng Anh được thiết kế để hỗ trợ người dùng luyện tập theo ngữ cảnh cá nhân, lưu trạng thái liên tục và đi qua một luồng sử dụng rõ ràng. Hệ thống được tách thành ba phần chính: `lexi-be` cho backend chạy bằng AWS SAM và Python 3.12, `lexi-fe` cho frontend dùng Next.js App Router, React 19, Tailwind CSS v4, Amplify, React Query và WebSocket hook, và `lexi-report` cho site tài liệu/báo cáo viết bằng Hugo. Mỗi phần giữ một vai trò riêng nhưng cùng phục vụ một trải nghiệm thống nhất.
 
 ## 2. Bối cảnh và vấn đề cần giải quyết
 
@@ -35,7 +35,7 @@ Giải pháp này không cố gắng gom tất cả logic vào một nơi. Thay 
 | Thành phần | Vai trò | Trạng thái trong report |
 | --- | --- | --- |
 | `lexi-be` | Backend serverless, REST API, realtime flow, auth, dữ liệu và lưu trữ | Được mô tả như nguồn logic chính của hệ thống |
-| `lexi-fe` | Frontend Next.js, app shell, auth flow, profile, onboarding và trải nghiệm người dùng | Đã nối với backend thật ở các luồng cốt lõi |
+| `lexi-fe` | Frontend Next.js, app shell, auth flow, profile, onboarding và trải nghiệm người dùng | Auth/profile đã nối với backend thật; một số luồng local vẫn mock-first |
 | `lexi-report` | Site báo cáo và tài liệu nội bộ | Dùng để ghi lại tiến trình và kết quả thực tập |
 | Cognito | Xác thực và điều hướng người dùng | Dùng làm cổng vào cho app đã bảo vệ |
 | DynamoDB | Lưu dữ liệu nghiệp vụ và trạng thái liên quan | Là nơi lưu các thực thể chính của hệ thống |
@@ -63,5 +63,18 @@ Report site được giữ riêng trong `lexi-report` để nội dung báo cáo
 ## 7. Kết quả đã đạt được
 
 Lexi đã có một cấu trúc rõ ràng giữa backend, frontend và report site. Người đọc có thể nhìn thấy hệ thống đi từ vùng public sang vùng bảo vệ, từ xác thực sang ứng dụng, và từ ứng dụng sang dữ liệu một cách liền mạch. Các phần quan trọng như auth, profile và điều hướng chính đã đủ để mô tả Lexi như một sản phẩm có thể bàn giao, thay vì chỉ là một ý tưởng đang triển khai.
+
+## 8. Trạng thái xác minh nhanh
+
+| Tính năng | Trạng thái |
+| --- | --- |
+| Authentication | Đã nối thật với Cognito |
+| Profile | Đã nối thật với backend |
+| Onboarding | Đã có luồng bảo vệ và điều hướng |
+| Speaking sessions | Đã có nền tảng kiến trúc và realtime hook |
+| Flashcards | Một phần luồng vẫn mock-first ở local UX |
+| Dashboard | Đã dùng trong luồng ứng dụng đã bảo vệ |
+
+Chèn sơ đồ kiến trúc hoặc ảnh minh họa ngay sau bảng này nếu muốn làm rõ luồng public -> auth -> protected app shell -> onboarding guard -> dashboard.
 
 Ở mức độ trình bày báo cáo, phần proposal này đóng vai trò khóa câu chuyện chung cho các phần còn lại: worklog sẽ kể tiến trình triển khai, workshop sẽ kể các mốc kỹ thuật có kiểm chứng, còn self-evaluation và feedback sẽ khép lại bằng góc nhìn cá nhân về quá trình thực tập.
