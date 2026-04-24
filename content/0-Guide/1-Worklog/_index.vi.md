@@ -8,18 +8,18 @@ chapter: false
 
 # Hướng dẫn Worklog
 
-Trang này là mục lục hướng dẫn cho Worklog 8 tuần của Lexi. Mỗi tuần có một file riêng để người viết không bị trộn lẫn giữa học AWS và áp dụng vào hệ thống. Bộ guide này nên bám đúng cách Lexi được triển khai: `lexi-be` cho backend, `lexi-fe` cho frontend và `lexi-report` cho phần ghi chép.
+Trang này là mục lục hướng dẫn cho Worklog 8 tuần của Lexi. Mỗi tuần có một file riêng để người viết không bị trộn lẫn giữa học AWS và áp dụng vào hệ thống. Bộ guide này bám đúng cách Lexi được triển khai: `lexi-be` cho backend, `lexi-fe` cho frontend, `lexi-report` cho site báo cáo.
 
 ## Quy tắc chung
 
 - Mỗi tuần phải có đủ 2 lớp nội dung: học AWS từ course/lab và áp dụng vào Lexi.
 - Mỗi tuần phải nêu rõ dịch vụ AWS, công cụ, lab hoặc bài thực hành đã làm.
 - Mỗi tuần phải chỉ ra kiến thức đó ảnh hưởng thế nào đến backend, frontend hoặc deployment của Lexi.
-- Mỗi tuần nên nói rõ đang làm việc với phần nào của Lexi: setup workspace, backend, frontend, report hay deployment.
+- Mỗi tuần phải nói rõ đang làm việc với phần nào của Lexi: setup workspace, backend, frontend hay deployment.
 - Nếu nhắc dịch vụ AWS hoặc thư viện frontend, hãy nối chúng với stack thật của Lexi như AWS SAM, Cognito, API Gateway, Lambda, DynamoDB, S3, Next.js, React 19, Tailwind CSS v4, Amplify, React Query hoặc WebSocket hook.
 - Không viết kiểu chung chung như “learned AWS basics” hoặc chỉ kể lại lý thuyết.
 - Không biến worklog thành ghi chú học tập rời rạc; mọi ý phải quay về một kết quả cụ thể.
-- Nên chèn ảnh ngay sau mốc tuần, kết quả thực hành hoặc bước xác nhận để người đọc thấy rõ tiến độ của từng tuần.
+- Chèn ảnh ngay sau mốc tuần, kết quả thực hành hoặc bước xác nhận để người đọc thấy rõ tiến độ của từng tuần.
 
 ## Nguồn học phải bám
 
@@ -46,7 +46,7 @@ Khi viết, phải ghi rõ tuần đó học từ chapter/lab/video nào, đã l
 - Dùng file tuần đó làm checklist, không dùng như nội dung để chép nguyên văn.
 - Giữ nhịp tiến triển rõ: tuần đầu là nền tảng, tuần giữa là hạ tầng và backend, tuần cuối là kiểm thử và bàn giao.
 - Mỗi tuần phải có bảng công việc theo ngày, kết quả, khó khăn và kế hoạch tuần sau, tương tự cách FCAJ ghi timeline thực tập.
-- Nếu tuần đó có ảnh, log hoặc output xác nhận, phải gắn ngay ở đúng mốc thực hiện thay vì để cuối bài.
+- Nếu tuần đó có ảnh, log hoặc output xác nhận thì phải gắn ngay ở đúng mốc thực hiện, không được để cuối bài.
 
 ## Mẫu bắt buộc cho mỗi file tuần
 
@@ -69,7 +69,7 @@ Nếu tuần đó có xác nhận kỹ thuật, phải ghi rõ 3 thứ: đã là
 
 ## Nhịp tiến triển bắt buộc
 
-- Tuần 1-2: fundamentals, IAM, setup, AWS basics, và chuẩn bị workspace cho `lexi-be`, `lexi-fe`, `lexi-report`.
+- Tuần 1-2: fundamentals, IAM, setup, AWS basics, và chuẩn bị workspace.
 - Tuần 3-4: infrastructure & architecture, đặc biệt là cách Lexi tổ chức backend, dữ liệu, auth và các tài nguyên liên quan.
 - Tuần 5-6: backend & integration, bao gồm deploy, API, Cognito, profile/onboarding hoặc các luồng dữ liệu chính.
 - Tuần 7-8: testing, optimization, deployment, cleanup và handover, với trọng tâm là xác minh hệ thống đã chạy ổn định.

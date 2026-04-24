@@ -19,7 +19,7 @@ chapter: false
 
 ## Cần liên hệ với Lexi
 - Nối frontend vào backend thật.
-- Kiểm tra login, profile, onboarding hoặc các luồng có dữ liệu thật, đồng thời nêu rõ người dùng đi từ public marketing sang auth, protected app và onboarding guard như thế nào.
+- Kiểm tra login, profile, onboarding hoặc các luồng có dữ liệu thật, đồng thời nêu rõ người dùng đi từ public marketing sang auth, protected app shell và onboarding guard như thế nào.
 
 ## Khung viết bắt buộc
 - Mục tiêu tuần.
@@ -33,7 +33,7 @@ chapter: false
 ## Gợi ý nội dung nên mô tả
 - Xác thực token, gọi API từ frontend, debug lỗi tích hợp, đối chiếu response với database.
 - Thử end-to-end để xác nhận dữ liệu đi đúng đường.
-- Nếu speaking session hoặc realtime được nhắc đến, phải nói rõ đang dùng mock mode hay `NEXT_PUBLIC_WS_URL` thật.
+- Khi speaking session hoặc realtime được nhắc đến, phải ghi rõ đây là WebSocket của speaking session và đối chiếu với `NEXT_PUBLIC_WS_URL`.
 - Ghi lại lỗi phát hiện trong quá trình nối hệ thống.
 
 ## Cách viết cho đúng chất kỹ thuật

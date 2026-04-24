@@ -15,7 +15,7 @@ chapter: false
 
 ## AWS cần bám
 - AWS SAM, API Gateway, Lambda, Cognito, DynamoDB single-table, CloudWatch, IAM, WebSocket API, S3.
-- Nếu cần, chỉ nhắc công cụ ở mức tổng quan; không sa vào setup chi tiết.
+- Chỉ nhắc công cụ ở mức tổng quan; không sa vào setup chi tiết.
 
 ## Liên hệ với Lexi
 - Nêu workshop này giúp ghép backend, frontend, access control và report thành một hệ thống thống nhất như thế nào.
@@ -33,7 +33,7 @@ chapter: false
 - Review toàn bộ chuỗi workshop.
 - Vẽ hoặc đọc lại sơ đồ delivery.
 - Xác định đầu ra nào đến từ từng giai đoạn.
-- Nên chèn ảnh ngay sau sơ đồ hoặc đoạn tổng quan luồng để người đọc nhìn được mạch delivery trước khi vào chi tiết.
+- Chèn ảnh ngay sau sơ đồ hoặc đoạn tổng quan luồng để người đọc nhìn được mạch delivery trước khi vào chi tiết.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Giữ phần overview ngắn, không lặp lại chi tiết của các mục sau.

@@ -9,7 +9,7 @@ chapter: false
 # Hướng dẫn Worklog Tuần 4
 
 ## Mục tiêu hướng dẫn
-- Hoàn thiện góc nhìn kiến trúc trước khi vào backend thực thi.
+- Chốt góc nhìn kiến trúc trước khi vào backend thực thi.
 - Buộc người viết phải nêu trade-off, không chỉ ghi thao tác.
 
 ## AWS cần bám
@@ -20,7 +20,7 @@ chapter: false
 ## Cần liên hệ với Lexi
 - Giải thích vì sao Lexi cần phân tách backend, frontend và dữ liệu rõ ràng.
 - Nêu cách kiến thức tuần này ảnh hưởng đến cách chọn dịch vụ ở các tuần sau.
-- Nhắc rõ luồng public marketing -> auth -> protected app -> onboarding guard -> dashboard để người viết thấy kiến trúc không chỉ là tài nguyên mà còn là hành trình người dùng.
+- Nhắc rõ luồng public marketing -> auth -> protected app shell -> onboarding guard -> dashboard để người viết thấy kiến trúc không chỉ là tài nguyên mà còn là hành trình người dùng.
 
 ## Khung viết bắt buộc
 - Mục tiêu tuần.

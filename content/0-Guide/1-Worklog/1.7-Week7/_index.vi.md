@@ -9,7 +9,7 @@ chapter: false
 # Hướng dẫn Worklog Tuần 7
 
 ## Mục tiêu hướng dẫn
-- Kiểm thử, tối ưu và ổn định hệ thống trước khi chốt bản nộp.
+- Kiểm thử, tối ưu và ổn định hệ thống đã triển khai trước khi chốt bản nộp.
 - Buộc người viết mô tả quy trình phát hiện và sửa lỗi.
 
 ## AWS cần bám

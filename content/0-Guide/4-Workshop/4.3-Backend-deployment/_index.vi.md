@@ -20,7 +20,7 @@ chapter: false
 
 ## AWS cần bám
 - AWS SAM, CloudFormation, API Gateway, Lambda, DynamoDB, Cognito, CloudWatch, WebSocket API, S3, `template.yaml`, `config/database.yaml`, `config/auth.yaml`.
-- Nếu kiểm thử API, có thể dùng Postman hoặc công cụ tương đương.
+- Khi kiểm thử API, dùng Postman hoặc công cụ tương đương.
 
 ## Liên hệ với Lexi
 - Nêu backend deployment tạo ra các output cần cho frontend, đặc biệt là API URL và các giá trị cấu hình Cognito cho Lexi.
@@ -39,11 +39,11 @@ chapter: false
 - Chạy deploy stack.
 - Kiểm tra output và trạng thái resource.
 - Gọi thử endpoint, xem log, xác minh dữ liệu ghi xuống DynamoDB.
-- Nên chèn ảnh ngay sau bước deploy hoặc sau khi kiểm tra output và log để minh họa stack, API URL và trạng thái xác minh.
+- Chèn ảnh ngay sau bước deploy hoặc sau khi kiểm tra output và log để minh họa stack, API URL và trạng thái xác minh.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Phải mô tả request đi qua đâu và kết quả trả về là gì.
 - Đừng chỉ nói “deploy backend”; phải cho thấy đã kiểm chứng thành công như thế nào.
 - Nếu có lỗi, ghi cách sửa và cách test lại.
 - Mỗi mục con nên chỉ rõ output hoặc kiểm chứng nào chứng minh bước deploy đó đã hoàn tất.
-- Nên nêu luôn checkpoint nào mở đường cho bước frontend integration, để người đọc thấy backend deployment không đứng riêng lẻ.
+- Phải nêu rõ checkpoint nào mở đường cho bước frontend integration, để người đọc thấy backend deployment không đứng riêng lẻ.

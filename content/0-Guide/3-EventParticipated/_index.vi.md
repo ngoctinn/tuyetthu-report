@@ -25,7 +25,7 @@ Trang này dùng để ghi lại các sự kiện đã tham gia trong thời gia
 1. Giới thiệu nhanh về sự kiện.
 2. Mô tả nội dung chính và các phiên trình bày.
 3. Nêu những điểm đáng chú ý nhất.
-4. Liên hệ trực tiếp với công việc trên Lexi hoặc với định hướng nghề nghiệp, đặc biệt nếu bài học có thể dùng cho serverless backend, frontend integration, AI/voice hoặc cloud security.
+4. Liên hệ trực tiếp với công việc trên Lexi hoặc với định hướng nghề nghiệp, đặc biệt nếu bài học dùng được cho serverless backend, frontend integration, AI/voice hoặc cloud security.
 5. Kết lại bằng giá trị học được sau sự kiện.
 
 ## Lưu ý khi viết
@@ -35,7 +35,8 @@ Trang này dùng để ghi lại các sự kiện đã tham gia trong thời gia
 - Nếu sự kiện có tính kỹ thuật, hãy chọn đúng ý liên quan nhất thay vì liệt kê quá nhiều nội dung.
 - Nếu sau này có thêm sự kiện khác, hãy giữ cùng một mẫu trình bày để phần này thống nhất.
 - Nếu chỉ có một sự kiện chính, hãy viết nó như một mốc bổ trợ cho Lexi chứ không phải như bài tường thuật hội thảo.
-- Nên chèn ảnh ngay sau phần giới thiệu sự kiện hoặc từng phiên quan trọng để làm rõ bối cảnh và điểm đáng chú ý.
+- Chèn ảnh ngay sau phần giới thiệu sự kiện hoặc từng phiên quan trọng để làm rõ bối cảnh và điểm đáng chú ý.
 - Mỗi sự kiện nên kết bằng một câu chốt giá trị học được và liên hệ trực tiếp sang kỹ năng hoặc công việc trên Lexi.
 - Nếu sự kiện có nhiều phiên, chỉ chọn các phiên thật sự giúp ích cho Lexi hoặc cho năng lực thực tập, tránh ghi dàn trải.
 - Nếu không rút ra được một giá trị áp dụng thật cho Lexi, sự kiện đó chưa đủ mạnh để giữ lại trong phần này.
+- Chừa chỗ cho ảnh sự kiện, ghi chú tham dự và tài liệu liên quan ngay sau phần mở đầu hoặc từng phiên quan trọng.

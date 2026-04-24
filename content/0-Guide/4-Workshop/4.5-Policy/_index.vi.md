@@ -14,8 +14,8 @@ chapter: false
 
 ## AWS cần bám
 - IAM, Cognito, token validation, policy/role configuration, CloudWatch nếu cần xác minh.
-- Có thể nhắc thêm S3 hoặc các tài nguyên liên quan nếu policy chạm tới chúng.
-- Nếu có luồng speaking realtime, có thể nhắc quyền `execute-api:ManageConnections`; nếu có tài nguyên dữ liệu, nói rõ quyền DynamoDB/S3 chỉ mở đúng phạm vi Lexi cần.
+- Nhắc thêm S3 hoặc các tài nguyên liên quan nếu policy chạm tới chúng.
+- Nếu có luồng speaking WebSocket, nhắc quyền `execute-api:ManageConnections`; nếu có tài nguyên dữ liệu, nói rõ quyền DynamoDB/S3 chỉ mở đúng phạm vi Lexi cần.
 
 ## Liên hệ với Lexi
 - Giải thích cách policy bảo vệ app shell, API và dữ liệu người dùng của Lexi.
@@ -33,12 +33,12 @@ chapter: false
 - Định nghĩa hoặc rà soát roles/policies.
 - Test các trường hợp được phép và bị chặn.
 - Xác nhận token hoặc quyền truy cập hoạt động đúng.
-- Nên chèn ảnh ngay sau phần test allowed/denied hoặc sơ đồ policy để làm rõ ranh giới truy cập của Lexi.
+- Chèn ảnh ngay sau phần test allowed/denied hoặc sơ đồ policy để làm rõ ranh giới truy cập của Lexi.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Viết theo hướng least privilege và access boundary rõ ràng.
 - Đừng chỉ kể tên policy; hãy nói policy đó bảo vệ cái gì trong Lexi.
 - Phần này nên cho thấy lớp bảo vệ chứ không phải chỉ là cấu hình kỹ thuật.
 - Mỗi policy nên chỉ ra rõ tài nguyên nào được bảo vệ và request nào bị chặn để người đọc thấy ranh giới truy cập.
-- Nên có ít nhất một phép thử allowed/denied để chứng minh policy không chỉ tồn tại trên giấy.
+- Phải có ít nhất một phép thử allowed/denied để chứng minh policy không chỉ tồn tại trên giấy.
 - Nếu chưa có test case hoặc dấu hiệu xác minh, phần policy vẫn chưa đủ để coi là hoàn tất.

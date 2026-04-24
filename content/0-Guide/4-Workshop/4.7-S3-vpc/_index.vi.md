@@ -10,7 +10,7 @@ chapter: false
 
 ## Mục tiêu hướng dẫn
 - Hiểu cách truy cập S3 qua VPC bằng mô hình gateway endpoint.
-- Nhìn workshop này như một bài học về mạng và kiểm soát đường đi của traffic.
+- Xác nhận workshop này như một bài học về mạng và kiểm soát đường đi của traffic.
 
 ## Các file guide con
 
@@ -23,7 +23,7 @@ chapter: false
 ## Liên hệ với Lexi
 - Nêu bài học này giúp người viết hiểu cách Lexi nên nghĩ về private access và deployment network.
 - Đây là nhánh hỗ trợ tư duy kiến trúc, không phải luồng người dùng chính.
-- Có thể liên hệ nó với cách Lexi giữ một số tài nguyên như bucket audio hoặc asset ở vùng truy cập được kiểm soát tốt hơn thay vì mở public không cần thiết.
+- Liên hệ nó với cách Lexi giữ một số tài nguyên như bucket audio hoặc asset ở vùng truy cập được kiểm soát tốt hơn thay vì mở public không cần thiết.
 
 ## Khung viết bắt buộc
 - Mục tiêu nhánh.
@@ -36,10 +36,10 @@ chapter: false
 - Chuẩn bị VPC và route table.
 - Tạo gateway endpoint cho S3.
 - Kiểm tra traffic/permission truy cập S3.
-- Nên chèn ảnh ngay sau sơ đồ network hoặc bước kiểm thử endpoint để thể hiện đường đi private access của S3.
+- Chèn ảnh ngay sau sơ đồ network hoặc bước kiểm thử endpoint để thể hiện đường đi private access của S3.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Nhấn vào đường đi của request và cách endpoint thay đổi network path.
 - Đừng viết như một cấu hình đơn lẻ; hãy cho thấy nó là một bài học về private access.
 - Gắn với Lexi ở mức tư duy hạ tầng và bảo mật.
-- Nên mô tả luôn đường đi của request để người đọc thấy vì sao gateway endpoint làm đổi network path.
+- Phải mô tả luôn đường đi của request để người đọc thấy vì sao gateway endpoint làm đổi network path.

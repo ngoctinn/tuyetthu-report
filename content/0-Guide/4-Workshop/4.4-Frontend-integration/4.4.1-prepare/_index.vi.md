@@ -31,12 +31,12 @@ chapter: false
 - Cấu hình biến môi trường.
 - Cài dependency.
 - Kiểm tra app khởi động được và nhận đúng config.
-- Nếu frontend tạm dùng mock mode vì thiếu WebSocket URL, hãy ghi rõ để người đọc không hiểu nhầm là đã nối realtime thật.
+- Xác nhận ứng dụng đã nhận đúng `NEXT_PUBLIC_WS_URL` để kết nối WebSocket của speaking session.
 - Ghi lại vấn đề nếu biến nào chưa khớp.
-- Nên chèn ảnh ngay sau phần cấu hình env hoặc chạy local để minh họa frontend đã nhận đúng output từ backend.
+- Chèn ảnh ngay sau phần cấu hình env hoặc chạy local để minh họa frontend đã nhận đúng output từ backend.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Phải nói rõ biến nào đến từ backend và dùng vào đâu.
 - Không viết như một bước setup chung chung.
 - Gắn chặt với `lexi-fe` và mục tiêu tích hợp ở các bước sau.
-- Nên nói rõ biến nào map từ backend output sang frontend env và đã kiểm tra chạy local như thế nào.
+- Phải nói rõ biến nào map từ backend output sang frontend env và đã kiểm tra chạy local như thế nào.

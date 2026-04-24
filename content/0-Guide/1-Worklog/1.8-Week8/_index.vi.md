@@ -10,7 +10,7 @@ chapter: false
 
 ## Mục tiêu hướng dẫn
 - Chốt deployment cuối, cleanup và bàn giao.
-- Kết thúc worklog bằng trạng thái sẵn sàng nộp.
+- Kết thúc worklog bằng trạng thái sẵn sàng nộp đã được xác nhận.
 
 ## AWS cần bám
 - Deployment review, CloudWatch kiểm tra cuối, dọn tài nguyên tạm, kiểm tra IAM/cấu hình còn sót, xác nhận trạng thái cuối.

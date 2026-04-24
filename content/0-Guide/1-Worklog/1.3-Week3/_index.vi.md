@@ -9,7 +9,7 @@ chapter: false
 # Hướng dẫn Worklog Tuần 3
 
 ## Mục tiêu hướng dẫn
-- Chuyển sang hạ tầng và kiến trúc.
+- Hoàn tất bước chuyển sang hạ tầng và kiến trúc.
 - Bắt đầu cho thấy sự tiến triển từ học cơ bản sang hiểu hệ thống có thể triển khai.
 
 ## AWS cần bám

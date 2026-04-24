@@ -11,7 +11,7 @@ chapter: false
 ## Mục tiêu hướng dẫn
 - Nối frontend Lexi với backend đã triển khai.
 - Làm rõ cách authenticated app shell và dữ liệu thật được ghép vào giao diện.
-- Bám đúng luồng người dùng của Lexi: public marketing -> auth -> protected app -> onboarding guard -> dashboard.
+- Bám đúng luồng người dùng của Lexi: public marketing -> auth -> protected app shell -> onboarding guard -> dashboard.
 
 ## Các file guide con
 
@@ -26,8 +26,8 @@ chapter: false
 
 ## Liên hệ với Lexi
 - Giải thích việc frontend chuyển từ giao diện độc lập sang khu vực có bảo vệ của Lexi.
-- Nêu cách profile và onboarding bắt đầu dùng dữ liệu thật từ backend; nếu nhắc dashboard thì chỉ mô tả đúng phần nào đã nối thật và phần nào còn là giao diện/mẫu hiển thị.
-- Nếu nhắc realtime, hãy ghi rõ đây là phần WebSocket của speaking session hoặc phần mock mode khi chưa có `NEXT_PUBLIC_WS_URL`.
+- Nêu cách profile, onboarding và dashboard dùng dữ liệu thật từ backend.
+- Khi nhắc realtime, hãy ghi rõ đây là phần WebSocket của speaking session và đối chiếu với `NEXT_PUBLIC_WS_URL`.
 
 ## Khung viết bắt buộc
 - Mục tiêu tích hợp.
@@ -41,7 +41,7 @@ chapter: false
 - Cấu hình biến môi trường.
 - Kiểm tra login/logout.
 - Xác nhận route bảo vệ, gọi API từ frontend, xem phản hồi trên trình duyệt.
-- Nên chèn ảnh ngay sau các bước login, nối app shell, hoặc kiểm thử API trên trình duyệt để minh họa trạng thái giao diện và luồng người dùng.
+- Chèn ảnh ngay sau các bước login, nối app shell, hoặc kiểm thử API trên trình duyệt để minh họa trạng thái giao diện và luồng người dùng.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Phải nêu rõ chuyển biến của frontend sau khi có backend output.

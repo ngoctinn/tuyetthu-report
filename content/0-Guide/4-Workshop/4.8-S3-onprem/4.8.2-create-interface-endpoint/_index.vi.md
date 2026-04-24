@@ -14,7 +14,7 @@ chapter: false
 
 ## AWS cần bám
 - VPC, interface endpoint, private DNS, Route 53, security group, S3.
-- Có thể diễn giải đây là kiểu kết nối riêng phù hợp để nghĩ về tài nguyên phụ trợ của Lexi như S3 bucket hoặc dịch vụ nội bộ.
+- Diễn giải đây là kiểu kết nối riêng phù hợp để nghĩ về tài nguyên phụ trợ của Lexi như S3 bucket hoặc dịch vụ nội bộ.
 
 ## Liên hệ với Lexi
 - Nêu bài học này giúp người viết hiểu cách thiết kế truy cập private cho các tài nguyên của Lexi.
@@ -32,10 +32,10 @@ chapter: false
 - Tạo endpoint.
 - Cấu hình security group.
 - Xác nhận DNS trỏ đúng.
-- Nên chèn ảnh ngay sau khi tạo endpoint hoặc bật private DNS để minh họa kết nối riêng đã được thiết lập.
+- Chèn ảnh ngay sau khi tạo endpoint hoặc bật private DNS để minh họa kết nối riêng đã được thiết lập.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Hãy viết theo hướng xác minh thay vì chỉ liệt kê cấu hình.
 - Nêu rõ service nào đang được expose qua endpoint.
 - Cho thấy đây là một bước kiến trúc, không phải thao tác lẻ.
-- Cần ghi luôn private DNS hoặc security group được dùng để chứng minh kết nối riêng đã được thiết lập.
+- Phải ghi luôn private DNS hoặc security group được dùng để chứng minh kết nối riêng đã được thiết lập.

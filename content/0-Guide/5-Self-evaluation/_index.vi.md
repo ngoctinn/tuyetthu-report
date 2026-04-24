@@ -23,8 +23,8 @@ Trang này dùng để tổng kết năng lực, thái độ làm việc và bà
 ## Cách viết phần nhận xét
 
 1. Nêu bối cảnh thực tập và vai trò của Lexi.
-2. Tóm tắt những gì đã học được qua backend, frontend và cách các phần đó phản ánh năng lực trong kỳ thực tập; có thể nêu các mảng cụ thể như AWS SAM, Cognito, Next.js, React Query, WebSocket, DynamoDB hoặc Tailwind CSS v4.
-3. Đánh giá các điểm làm tốt bằng ví dụ cụ thể.
+2. Tóm tắt những gì đã học được qua backend, frontend, report writing và cách các phần đó phản ánh năng lực trong kỳ thực tập; có thể nêu các mảng cụ thể như AWS SAM, Cognito, Next.js, React Query, WebSocket, DynamoDB hoặc Tailwind CSS v4.
+3. Đánh giá các điểm làm tốt bằng ví dụ cụ thể từ Lexi.
 4. Chỉ ra phần cần cải thiện một cách thực tế, không vòng vo.
 5. Kết lại bằng bài học chính cho giai đoạn sau.
 
@@ -35,7 +35,7 @@ Trang này dùng để tổng kết năng lực, thái độ làm việc và bà
 - Nếu có bảng đánh giá, hãy để mức điểm khớp với những phần đã thực sự làm trên Lexi, không nên ghi cao hơn thực tế chỉ để đẹp.
 - Giữ giọng văn trung thực, điềm tĩnh và mang tính phản tỉnh.
 - Nếu có bảng đánh giá, hãy làm cho bảng và phần diễn giải phía dưới khớp nhau.
-- Nếu có ảnh minh họa, nên đặt ngay sau bảng đánh giá hoặc phần phản tỉnh để hỗ trợ nhận xét cụ thể.
+- Nếu có ảnh minh họa, đặt ngay sau bảng đánh giá hoặc phần phản tỉnh để hỗ trợ nhận xét cụ thể.
 - Mỗi tiêu chí nên đi kèm một ví dụ thật từ Lexi và một điểm cần cải thiện để rubric không bị chung chung.
-- Nên chốt bằng một đoạn ngắn nêu bài học lớn nhất và hướng cải thiện cho giai đoạn làm việc tiếp theo.
+- Chốt bằng một đoạn ngắn nêu bài học lớn nhất và hướng cải thiện cho giai đoạn làm việc tiếp theo.
 - Nếu một tiêu chí chưa gắn được với ví dụ thật hoặc nhận xét cụ thể, phần tự đánh giá đó chưa đủ chặt.

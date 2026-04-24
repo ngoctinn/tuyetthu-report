@@ -9,7 +9,7 @@ chapter: false
 # Hướng dẫn Worklog Tuần 1
 
 ## Mục tiêu hướng dẫn
-- Định hướng tuần đầu như giai đoạn làm quen môi trường, tài khoản và quy tắc học AWS.
+- Định nghĩa tuần đầu như giai đoạn làm quen môi trường, tài khoản và quy tắc học AWS đã hoàn tất.
 - Bắt buộc nối kiến thức nhập môn vào việc chuẩn bị cho Lexi.
 
 ## AWS cần bám
@@ -39,4 +39,5 @@ chapter: false
 - Viết cụ thể đã cấu hình gì, kiểm tra gì, lỗi gì phát sinh.
 - Tránh câu chung chung như “làm quen AWS”.
 - Phải thể hiện đây là bước khởi động của cả chuỗi 8 tuần, đóng vai trò nền cho triển khai chính.
-- Nên chốt rõ trạng thái sẵn sàng của workspace, tài khoản và quyền truy cập trước khi sang tuần sau.
+- Chốt rõ trạng thái sẵn sàng của workspace, tài khoản và quyền truy cập trước khi sang tuần sau.
+- Chừa chỗ cho ảnh hoặc output xác nhận workspace đã sẵn sàng.

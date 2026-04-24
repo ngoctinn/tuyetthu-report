@@ -9,7 +9,7 @@ chapter: false
 # Hướng dẫn Worklog Tuần 2
 
 ## Mục tiêu hướng dẫn
-- Chuyển từ IAM và setup sang các dịch vụ AWS cơ bản hơn.
+- Hoàn tất việc chuyển từ IAM và setup sang các dịch vụ AWS cơ bản hơn.
 - Buộc tuần này vẫn phải có học AWS + áp dụng vào Lexi.
 
 ## AWS cần bám

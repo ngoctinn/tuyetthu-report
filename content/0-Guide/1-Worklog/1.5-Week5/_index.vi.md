@@ -9,7 +9,7 @@ chapter: false
 # Hướng dẫn Worklog Tuần 5
 
 ## Mục tiêu hướng dẫn
-- Đi vào backend serverless.
+- Đi vào backend serverless đã được triển khai.
 - Chuyển từ học kiến thức sang triển khai đầu tiên của Lexi.
 
 ## AWS cần bám

@@ -14,7 +14,7 @@ chapter: false
 
 ## AWS cần bám
 - AWS CLI, AWS SAM CLI, credentials, CloudShell nếu có dùng, Git, Node.js 20+, pnpm, Hugo, Postman và Python 3.12 cho `lexi-be`.
-- Có thể nhắc version hoặc cấu hình cụ thể nếu được kiểm tra trong thực tế.
+- Nhắc version hoặc cấu hình cụ thể đã được kiểm tra trong thực tế.
 
 ## Liên hệ với Lexi
 - Giải thích cách chuẩn bị môi trường giúp làm việc với `lexi-be`, `lexi-fe`.
@@ -32,7 +32,7 @@ chapter: false
 - Cài đặt hoặc xác minh công cụ.
 - Kiểm tra credential, profile, environment variable.
 - Clone repo, mở workspace, chạy thử lệnh cơ bản.
-- Nên chèn ảnh ngay sau phần xác minh công cụ hoặc cấu hình để minh họa kết quả setup và trạng thái sẵn sàng.
+- Chèn ảnh ngay sau phần xác minh công cụ hoặc cấu hình để minh họa kết quả setup và trạng thái sẵn sàng.
 
 ## Cách viết cho đúng chất kỹ thuật
 - Ghi cụ thể lệnh/công cụ nào được dùng và đã xác minh gì.
