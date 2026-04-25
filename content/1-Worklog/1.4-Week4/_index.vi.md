@@ -1,45 +1,41 @@
----
-title: "Worklog Tuần 4"
-date: 2026-04-24
-weight: 4
-chapter: false
-pre: " <b> 1.4. </b> "
----
+### Mục tiêu Tuần 4
 
-# Worklog Tuần 4
+* Nghiên cứu AWS WAF (Web Application Firewall) và các kỹ thuật phòng chống tấn công web.
+* Tìm hiểu Amazon CloudFront CDN và cấu hình HTTPS/SSL.
+* Khám phá Route 53 DNS management và kiến trúc hosted zone.
+* Giới thiệu Amazon Bedrock — danh mục Foundation Model và quy trình truy cập.
 
-Tuần thứ tư là tuần chuyển từ học hạ tầng sang chốt hướng kiến trúc cho Lexi. Ở giai đoạn này, mục tiêu không còn là hiểu từng dịch vụ riêng lẻ mà là xác định cách các lớp public, auth, protected app, backend và report sẽ cùng tồn tại trong một hệ thống thống nhất.
+### Các công việc thực hiện trong tuần
 
-## Mục tiêu tuần
-
-- Làm rõ các quyết định kiến trúc trước khi bước vào triển khai thật.
-- Ghi lại trade-off giữa các phương án có thể dùng cho Lexi.
-- Chốt một hướng tổ chức hệ thống có thể dùng xuyên suốt các phần sau của report.
-
-## Các công việc thực hiện trong tuần
-
-| Ngày | Công việc | Start Date | Completion Date | Reference Material |
+| Ngày | Công việc | Ngày Bắt Đầu | Ngày Hoàn Thành | Tài Liệu Tham Khảo |
 | --- | --- | --- | --- | --- |
-| Ngày 1 | Rà lại các thành phần chính của Lexi và cách chúng nối với nhau. | 30/03/2026 | 30/03/2026 | - |
-| Ngày 2 | So sánh các phương án triển khai hoặc tổ chức hệ thống có thể dùng cho Lexi. | 31/03/2026 | 31/03/2026 | - |
-| Ngày 3 | Ghi chú lại trade-off giữa cách làm đơn giản và cách làm có khả năng mở rộng hơn. | 01/04/2026 | 01/04/2026 | https://cloudjourney.awsstudygroup.com/ |
-| Ngày 4 | Liên hệ kiến trúc với các luồng người dùng public -> auth -> protected app -> dashboard. | 02/04/2026 | 02/04/2026 | https://cloudjourney.awsstudygroup.com/ |
-| Ngày 5 | Tổng hợp lại phương án đã chọn và lý do vì sao phương án đó phù hợp nhất. | 03/04/2026 | 03/04/2026 | - |
+| 1 | - AWS WAF Cơ bản <br>&emsp; + Nghiên cứu cấu trúc Web ACL: Rules, Rule Groups, và managed rule sets <br>&emsp; + Học các vector tấn công OWASP Top 10 (SQLi, XSS, CSRF) và cách WAF phòng chống | 10/02/2026 | 10/02/2026 | [AWS WAF Docs](https://docs.aws.amazon.com/waf/) |
+| 2 | - Amazon CloudFront CDN <br>&emsp; + Tìm hiểu kiến trúc CloudFront: edge locations, origins, cache behaviors <br>&emsp; + Nghiên cứu tích hợp HTTPS/SSL với AWS Certificate Manager (ACM) | 11/02/2026 | 11/02/2026 | [CloudFront Docs](https://docs.aws.amazon.com/cloudfront/) |
+| 3 | - Tích hợp WAF + CloudFront <br>&emsp; + Nghiên cứu cách gắn WAF Web ACLs vào CloudFront distributions <br>&emsp; + Tìm hiểu rate-based rules và geo-restriction configurations | 12/02/2026 | 12/02/2026 | [WAF + CloudFront](https://000039.awsstudygroup.com) |
+| 4 | - Route 53 DNS chuyên sâu <br>&emsp; + Tìm hiểu hosted zones, loại record (A, CNAME, ALIAS), và routing policies <br>&emsp; + Nghiên cứu DNS failover và health check mechanisms | 13/02/2026 | 13/02/2026 | [Route 53 Docs](https://docs.aws.amazon.com/route53/) |
+| 5 | - Giới thiệu Amazon Bedrock <br>&emsp; + Khám phá danh mục Foundation Model và mô hình giá <br>&emsp; + Nghiên cứu khả năng các model mới và cách chúng có thể mở rộng các tính năng AI trong tương lai | 14/02/2026 | 14/02/2026 | [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/) |
+| 6 | - Tổng kết tuần & Chuẩn bị dự án <br>&emsp; + Tổng hợp ghi chú về WAF, CloudFront, Route 53, và Bedrock <br>&emsp; + Phác thảo yêu cầu hạ tầng cho Lexi ở giai đoạn khởi động dự án | 16/02/2026 | 16/02/2026 | [OWASP Top 10](https://owasp.org/www-project-top-ten/) |
 
-## Kết quả đạt được trong tuần
+### Kết quả đạt được trong Tuần 4
 
-- Xác định được cách kể Lexi như một hệ thống có lớp, chứ không phải một tập hợp màn hình hoặc dịch vụ rời rạc.
-- Có thể giải thích tại sao báo cáo cần nhấn vào luồng public, auth và protected app thay vì chỉ mô tả UI.
-- Trade-off giữa các phương án đã được ghi nhận đủ để dùng trong proposal và workshop khi cần làm rõ quyết định kỹ thuật.
+* **Nền tảng Bảo mật Web:**
+  * Nắm vững AWS WAF — rule groups, managed rules, và mô hình tích hợp với CloudFront để phòng chống OWASP Top 10.
 
-## Thách thức & bài học kinh nghiệm
+* **Thành thạo CDN & DNS:**
+  * Nghiên cứu kiến trúc CloudFront distribution và quản lý DNS Route 53, hiểu toàn bộ luồng request từ DNS resolution → CDN edge → origin server.
 
-- Thách thức của tuần này là chọn đúng mức độ chi tiết: đủ sâu để có giá trị kỹ thuật nhưng không sa vào mô tả kiến trúc thuần túy.
-- Một bài học quan trọng là kiến trúc chỉ có ý nghĩa khi nó phục vụ luồng người dùng và cách vận hành thật của Lexi.
-- Khi đã khóa được hướng đi tổng thể, các phần sau như deploy backend hay nối frontend sẽ dễ trình bày hơn vì có sẵn một khung chung.
+* **Nhận thức Dịch vụ AI:**
+  * Tiếp cận hệ sinh thái Foundation Model của Amazon Bedrock, đủ để so sánh các hướng AI cho tương lai và chuẩn bị cho quyết định kiến trúc của Lexi.
 
-## Kế hoạch tuần sau
+### Thách thức & Bài học kinh nghiệm
 
-- Chuyển từ quyết định kiến trúc sang triển khai backend thật.
-- Chuẩn bị để ghi lại các output deploy quan trọng phục vụ cho frontend.
-- Bắt đầu chốt các bước test backend và cách xác nhận trạng thái hệ thống.
+* **Thách thức:**
+  * Phạm vi dịch vụ rộng (WAF, CloudFront, Route 53, Bedrock) khiến việc đào sâu vào bất kỳ chủ đề nào trong một tuần trở nên khó khăn.
+* **Bài học:**
+  * Hiểu biết tổng quan về các dịch vụ AWS trước khi bắt đầu dự án giúp đưa ra quyết định kiến trúc tốt hơn. Nắm vững mô hình WAF + CloudFront sớm ngăn ngừa lỗ hổng bảo mật trong production.
+
+### Kế hoạch Tuần 5
+
+* Bắt đầu giai đoạn hạ tầng cho Lexi cùng IA-1 teammate.
+* Thiết lập sandbox backend và chốt output cho frontend.
+* Xây dựng ước tính chi phí AWS theo giá thị trường.

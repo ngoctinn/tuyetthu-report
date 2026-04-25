@@ -1,45 +1,40 @@
----
-title: "Worklog Tuần 2"
-date: 2026-04-24
-weight: 2
-chapter: false
-pre: " <b> 1.2. </b> "
----
+### Mục tiêu Tuần 2:
 
-# Worklog Tuần 2
+* Tham gia sự kiện AWS re:Invent 2025 Recap.
+* Bắt đầu phác thảo proposal cho Lexi và tổng hợp tài liệu tham chiếu.
+* Hoàn thành các bài Lab 5, 6, 8, và 10 (RDS, EC2, Route 53, CloudWatch).
+* Nghiên cứu về AWS Well-Architected Framework (6 trụ cột).
 
-Tuần thứ hai chuyển trọng tâm từ việc ổn định môi trường sang nền tảng AWS cơ bản. Mục tiêu của tuần này là hiểu những dịch vụ nền như IAM, S3 và CloudWatch không chỉ ở mức lý thuyết mà còn ở mức có thể chuyển thành ngôn ngữ mô tả cho Lexi report.
+### Các công việc thực hiện trong tuần:
 
-## Mục tiêu tuần
-
-- Làm rõ các khái niệm AWS nền tảng cần dùng trong report.
-- Hiểu cách IAM, S3 và CloudWatch liên quan đến quyền truy cập, lưu trữ và theo dõi của Lexi.
-- Chuyển kiến thức học được thành một bài học có thể áp dụng trực tiếp vào dự án.
-
-## Các công việc thực hiện trong tuần
-
-| Ngày | Công việc | Start Date | Completion Date | Reference Material |
+| Ngày | Công việc | Ngày Bắt Đầu | Ngày Hoàn Thành | Tài Liệu Tham Khảo |
 | --- | --- | --- | --- | --- |
-| Ngày 1 | Ôn lại IAM và nguyên tắc phân quyền tối thiểu. | 16/03/2026 | 16/03/2026 | - |
-| Ngày 2 | Tìm hiểu cách S3 được dùng cho tài nguyên tĩnh, file và các đầu ra hỗ trợ báo cáo. | 17/03/2026 | 17/03/2026 | https://cloudjourney.awsstudygroup.com/ |
-| Ngày 3 | Đọc lại phần CloudWatch và vai trò của log, metric, output trong quá trình kiểm thử. | 18/03/2026 | 18/03/2026 | https://cloudjourney.awsstudygroup.com/ |
-| Ngày 4 | Liên hệ các kiến thức nền với luồng auth, deployment và vận hành của Lexi. | 19/03/2026 | 19/03/2026 | https://cloudjourney.awsstudygroup.com/ |
-| Ngày 5 | Tổng hợp các điểm quan trọng thành ghi chú có thể dùng lại ở các phần sau. | 20/03/2026 | 20/03/2026 | - |
+| 1 | ⭐ **SỰ KIỆN:** AWS re:Invent 2025 Recap - Vietnam Edition <br>&emsp; - Soạn thảo proposal cho Lexi <br>&emsp; + Phối hợp cùng Hưng tinh chỉnh problem statement và đánh giá hướng triển khai cho MVP. | 27/01/2026 | 27/01/2026 | - |
+| 2 | - Lab 6: RDS Database <br>&emsp; + Dùng Linux qua EC2 để cài MySQL <br>&emsp; + Tạo Load Balancer & Target Groups | 28/01/2026 | 28/01/2026 | [Lab 6](https://000006.awsstudygroup.com/) |
+| 3 | - Lab 5: Hỗ trợ team fix lỗi script lab kết nối RDS <br> - Thiếu bước `cd` tới thư mục ứng dụng | 29/01/2026 | 29/01/2026 | [Lab 5](https://000005.awsstudygroup.com/) |
+| 4 | - Nghiên cứu các nền tảng tham chiếu để định hình Lexi: <br>&emsp; + Tìm hiểu Cal AI. <br>&emsp; + Khám phá các ý tưởng sản phẩm và luồng người dùng để chọn hướng phù hợp. | 30/01/2026 | 30/01/2026 | - |
+| 5-6 | - Làm lại Lab 10: Route 53 Hybrid DNS & Microsoft AD <br> - Lab 8: CloudWatch Metrics & Dashboard <br> - Khảo sát AWS Well-Architected Framework (6 Trụ cột: Vận hành, Bảo mật, Tin cậy, Hiệu suất, Chi phí, Bền vững) | 31/01/2026 | 01/02/2026 | [Lab 8](https://000008.awsstudygroup.com/) |
 
-## Kết quả đạt được trong tuần
+### Kết quả đạt được trong Tuần 2:
 
-- Hiểu rõ hơn cách quyền truy cập và lưu trữ ảnh hưởng trực tiếp đến cách mô tả hệ thống Lexi.
-- Biết chọn đúng loại bằng chứng cho report: output, log hay ảnh chụp màn hình, tùy vào từng mốc kỹ thuật.
-- Từ tuần này, việc viết report không còn là mô tả kiến thức chung mà đã gắn chặt hơn với cách Lexi vận hành thật.
+* **Lên ý tưởng & Hoạch định:**
+  * Đóng góp trực tiếp vào việc chốt problem statement cho Lexi và cùng nhóm phân tích hướng đi phù hợp cho MVP.
+  * Tham khảo và phân tích các nền tảng thực tế để rút ra định hướng thiết kế phù hợp.
 
-## Thách thức & bài học kinh nghiệm
+* **Triển khai Lưu trữ Đám mây:**
+  * Nắm bắt cách khởi tạo và quản lý hệ quản trị cơ sở dữ liệu trên RDS, thao tác tích hợp thành công MySQL Client từ EC2 vào môi trường ảo (Lab 6).
 
-- Thách thức của tuần là chuyển các khái niệm AWS nền tảng thành câu chữ có ích cho report thay vì chỉ dừng ở định nghĩa.
-- Một bài học rõ ràng là mỗi dịch vụ AWS chỉ có giá trị trong report khi nó được gắn vào một mục đích cụ thể của Lexi.
-- Khi đã xác định được vai trò của log, quyền và lưu trữ, các phần kỹ thuật sau sẽ dễ viết và dễ kiểm chứng hơn nhiều.
+* **Thiết lập Mạng & Đo lường:**
+  * Khảo sát thiết lập mô hình DNS lai (Hybrid DNS) thông qua Route 53 kết hợp dịch vụ Microsoft AD (Lab 10).
+  * Khai thác Amazon CloudWatch để xây dựng các biểu đồ giám sát và hệ thống cảnh báo tự động, theo dõi trực quan hiệu năng hệ thống (Lab 8).
 
-## Kế hoạch tuần sau
+### Thách thức & Bài học kinh nghiệm:
 
-- Chuyển sang tư duy hạ tầng và kiến trúc mạng.
-- Làm rõ cách subnet, route table, security group và các thành phần network ảnh hưởng đến Lexi.
-- Chuẩn bị nền cho phần trình bày kiến trúc hệ thống ở proposal và workshop.
+* **Thách thức:** Bài thực hành sử dụng rất nhiều tool / mã nguồn ngoài đã quá cũ không còn chạy được.
+* **Bài học:** Phải check lại nội dung trong tài liệu do có nhiều dịch vụ đã được cập nhật, làm theo tài liệu khiến bị lỗi.
+
+### Kế hoạch Tuần 3:
+
+* Hoàn thành Module 5.
+* Giới hạn quyền hạn IAM và triển khai KMS mã hóa.
+* Quét lỗi tự động với AWS Security Hub.

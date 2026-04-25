@@ -1,43 +1,36 @@
----
-title: "Internship Report"
+title: "Report Information"
 date: 2026-04-21
 weight: 1
 chapter: false
 ---
 
-    
-# Internship Report
+# Report Information
 
-This report documents the internship journey of Lexi, a personalized English learning platform. It is structured so readers can follow the project from its context and architecture to implementation, learning outcomes, and final results.
+## Lexi internship report overview
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+### 1. Report Details
 
-### Student Information:
-&emsp; **Full Name:** Nguyễn Thị Tuyết Thư
+- Student: Nguyễn Thị Tuyết Thư
+- School: Đại học Sài Gòn
+- Company: Công ty TNHH Amazon Web Services Vietnam
+- Role: Intern
+- Internship period: 09/03/2026 to 02/05/2026
 
-&emsp; **Phone Number:** 0866442903
+### 2. Project Snapshot
 
-&emsp; **Email:** nguyenthituyetthu.03@gmail.com
+Lexi is an MVP web app for English speaking practice with AI, flashcards and progress tracking. It is split into three clear parts: `lexi-be` is the backend built with AWS SAM and Python 3.12, `lexi-fe` is the frontend built with Next.js App Router, React 19 and Tailwind CSS v4, and `lexi-report` is the Hugo-based report site.
 
-&emsp; **University:** Saigon University
+The user journey follows public marketing -> auth -> protected app shell -> onboarding guard -> dashboard. Auth and profile are connected to the real backend, speaking uses a dedicated WebSocket path, and some internal screens still remain mock-first so local development stays stable while the product is being completed.
 
-&emsp; **Internship Company:** Amazon Web Services Vietnam Co., Ltd.
+### 3. Report Structure
 
-&emsp; **Internship Position:** Intern
+1. Worklog
+2. Proposal
+3. Events
+4. Workshop
+5. Self-evaluation
+6. Feedback
 
-&emsp; **Internship Duration:** From 09/03/2026 to 02/05/2026
+### 4. Notes
 
-![Profile picture](/images/avatar.png)
-
-The report is organized into worklog, proposal, events, workshop, self-evaluation, and feedback sections. Together, these chapters describe how Lexi was designed, implemented, tested, and wrapped up during the internship.
-
-### Report Content
-
-1.  [Worklog](1-Worklog/)
-2.  [Implementation Summary](2-Proposal/)
-3.  [Events Participated](3-EventParticipated/)
-4.  [Workshop](4-Workshop/)
-5.  [Self-evaluation](5-Self-evaluation/)
-6.  [Sharing and Feedback](6-Feedback/)
+This page is the general information entry for the report. The proposal section covers the project direction in more detail, and the remaining sections document the internship work in order.

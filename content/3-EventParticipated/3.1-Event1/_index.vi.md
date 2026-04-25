@@ -1,40 +1,40 @@
-# AWS Cloud Mastery 1
+# AWS re:Invent 2025 Recap - Phiên bản Việt Nam
 
-**Ngày:** 14 tháng 3, 2026
-**Địa điểm:** Văn phòng AWS Việt Nam (Tầng 26), TP. Hồ Chí Minh
+**Ngày:** 27 tháng 1, 2026
+**Địa điểm:** Văn phòng AWS Việt Nam (Tầng 26 & 36), TP. Hồ Chí Minh
 **Vai trò:** Người tham dự (FCJ Cloud Intern - Team NeuraX)
-
-Sự kiện này hữu ích vì nó nối ba ý rất gần với Lexi: AI agents, delivery serverless và các dịch vụ AI đám mây có thể dùng ngay trong sản phẩm thật. Thay vì đọc như một bài tường thuật chung chung, phần này được dùng như một mốc tham chiếu cho cách AWS ảnh hưởng đến kiến trúc và cách triển khai của một sản phẩm thực tế.
 
 ## Mô tả sự kiện
 
-Sự kiện là buổi chia sẻ chuyên sâu dành cho cộng đồng công nghệ Việt Nam, quy tụ các lập trình viên và những người đam mê điện toán đám mây để tìm hiểu về các ứng dụng thực tế của AI và dịch vụ AWS thông qua các dự án cụ thể được đúc kết từ quá trình thực hành.
+Sự kiện này là buổi tổng kết toàn diện về các cập nhật quan trọng nhất từ AWS re:Invent 2025 (tháng 12/2025), được tổ chức cho cộng đồng công nghệ Việt Nam ngay trước Tết 2026. Sự kiện quy tụ các builders, developers và những người đam mê cloud để học về các đổi mới mới nhất của AWS trực tiếp từ các AWS Solution Architects và Account Managers.
 
 ## Các hoạt động chính
 
-Sự kiện bao gồm 3 phiên trình bày kỹ thuật chính tập trung vào việc ứng dụng AI, tối ưu hóa Prompt và kiến trúc Serverless:
+Sự kiện bao gồm 5 phiên kỹ thuật về các thông báo mới nhất của AWS:
 
-**Phiên 1: Xây dựng AI Agents & Frameworks**  
-Giới thiệu cách xây dựng AI Agent bằng một open SDK framework giúp tự động hóa việc định nghĩa công cụ (tìm kiếm web, chạy code Python) và kết nối với các mô hình như Amazon Bedrock. Phiên trình bày cũng nhấn mạnh các khái niệm cốt lõi của Agent như bộ nhớ (memory), khả năng suy luận đa bước (multi-step reasoning) và gọi tool để giải quyết các luồng công việc phức tạp.
+**Phiên 1: Generative AI & Agents** (Diễn giả: Thi - Solution Architect)  
+Giới thiệu Amazon Bedrock & Nova Models, Bedrock Agents với Orchestration/Flow, Memory, Policy/Guardrails, và công cụ Evaluation.
 
-**Phiên 2: Prompt Engineering & Serverless Architecture**  
-Đi sâu vào các kỹ thuật Prompt Engineering (Role prompting, Chain of Thought, Tree of Thought) để tối ưu hóa kết quả AI đầu ra và giảm thiểu chi phí token đắt đỏ. Demo thực tế một tiện ích mở rộng (extension) "Prompt Optimizer" được xây dựng hoàn toàn trên kiến trúc AWS Serverless (bao gồm S3, CloudFront, Cognito, API Gateway, Lambda, DynamoDB và Bedrock) với chi phí vận hành gần như bằng không.
+**Phiên 2: SageMaker Unified Studio & S3 Updates**  
+IDE duy nhất cho Data Engineers, Data Scientists và AI Engineers. S3 Tables cho lưu trữ Iceberg native và S3 Vector cho lưu trữ vector native với chi phí giảm đáng kể.
 
-**Phiên 3: Ứng dụng AI vào Sản phẩm thực tế**  
-Trình bày các dự án ứng dụng AI giải quyết bài toán thực tế. Demo 1 là Tủ thông minh IoT (quản lý thiết bị của câu lạc bộ) sử dụng Raspberry Pi, AWS IoT Core, S3, DynamoDB và Amazon Rekognition để nhận diện khuôn mặt tự động. Demo 2 là ứng dụng Quản lý tài chính cá nhân sử dụng Amazon Textract để quét, phân tích và trích xuất hóa đơn mua hàng một cách chính xác theo ngữ cảnh.
+**Phiên 3: OpenSearch & Agentic Search** (Diễn giả: Tùng)  
+OpenSearch Serverless, tích hợp MCP, Agentic Memory, và các agents chuyên biệt với demo Flow Agent phân tích dữ liệu bán hàng.
+
+**Phiên 4: Advanced RAG & Multimodal AI**  
+Nova Multimodal Embeddings cho video/ảnh thành vectors, Bedrock Data Automation cho trích xuất đa phương tiện.
+
+**Phiên 5: AI Infrastructure & SageMaker Deep Dive**  
+SageMaker HyperPod cho quản lý cụm GPU, SageMaker MLflow cho vòng đời ML, và Bi-directional streaming cho ứng dụng Voice-to-Voice.
+
+Sự kiện kết thúc với cơ hội networking, quà tặng công nghệ, AWS Credits, và giải thưởng lớn Kindle Scribe.
 
 ## Kết quả
 
-- Agentic AI là xu hướng: Các AI Agents có thể tự động hóa quy trình làm việc phức tạp thông qua việc liên tục suy luận, đánh giá môi trường và sử dụng các công cụ bên ngoài.
-- Tối ưu chi phí bằng Prompt Engineering: Áp dụng các kỹ thuật cấu trúc prompt tốt và ưu tiên sử dụng tiếng Anh giúp giảm thiểu đáng kể chi phí token input/output khi gọi các mô hình AI lớn.
-- Kiến trúc Serverless cực kỳ tối ưu: Sự kết hợp giữa AWS Lambda, Cognito, S3 và API Gateway cung cấp một backend với khả năng mở rộng cao, không cần quản lý máy chủ và tiết kiệm chi phí tối đa cho các dự án AI.
-- Sức mạnh của Amazon Rekognition: Cung cấp khả năng nhận diện khuôn mặt và vật thể vượt trội, có thể sử dụng Custom Labels để huấn luyện nhận diện riêng cho các dự án phần cứng/IoT với chi phí hợp lý.
-- Vượt qua giới hạn của OCR truyền thống: Amazon Textract được hỗ trợ bởi AI giúp hiểu được ngữ cảnh của tài liệu, phân biệt rõ ràng giữa tên sản phẩm và giá tiền, lý tưởng để xử lý các biểu mẫu phức tạp như hóa đơn mà OCR thông thường thường xuyên đọc lỗi.
-
-## Liên hệ với Lexi
-
-- Phiên 1 giúp nhìn AI agent như một cách xử lý workflow phức tạp bằng tool calling và memory, rất hữu ích khi nghĩ về các luồng tự động hóa trong Lexi.
-- Phiên 2 gần với kiến trúc `lexi-be` nhất vì cho thấy API Gateway, Lambda, Cognito, DynamoDB và S3 có thể ghép thành một ứng dụng serverless hoàn chỉnh.
-- Phiên 3 cho thấy các dịch vụ AI như Rekognition và Textract có thể đi vào sản phẩm thật, nên rất hợp để dùng làm góc nhìn khi mô tả Lexi như một hệ thống thực tế thay vì một demo mẫu.
-
-Nhìn chung, sự kiện này cho tôi một ví dụ cụ thể về cách cloud AI và serverless architecture đi vào đường triển khai của sản phẩm, chứ không chỉ dừng ở phần trình bày kiến trúc.
+- Agentic AI là tương lai: Bedrock Agents với Memory và Guardrails cho phép các workflow tự động phức tạp.
+- SageMaker Unified Studio phá vỡ rào cản giữa các team data và AI.
+- S3 Vector mang lại tiết kiệm chi phí đáng kể cho lưu trữ vector so với các vector databases chuyên dụng.
+- Multimodal RAG vượt ra ngoài văn bản để bao gồm ảnh, video và audio.
+- Sự kiện giúp củng cố tư duy tách lớp rõ ràng giữa nền tảng, dữ liệu và giao diện, rất hữu ích khi thiết kế Lexi với backend, frontend và report tách bạch.
+- Các ghi chú về Cognito, S3 và serverless patterns từ buổi recap được dùng lại khi định hình hợp đồng backend/frontend cho Lexi.
+- Networking với AWS Solution Architects giúp hiểu rõ hơn cách đánh đổi giữa tham vọng tính năng và độ ổn định của một MVP.

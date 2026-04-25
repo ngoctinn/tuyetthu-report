@@ -1,46 +1,36 @@
----
-title: "Workshop"
-date: 2026-04-24
-weight: 4
-chapter: false
-pre: " <b> 4. </b> "
----
+# Hướng dẫn Workshop Lexi
 
-# Workshop
+## Tổng quan
+Hướng dẫn này ghi lại chuỗi delivery của Lexi theo thứ tự setup -> backend deployment -> frontend integration -> policy/hardening -> cleanup. Mỗi phần đều phải chỉ ra đầu ra đã xác minh và cách chúng được dùng lại trong `lexi-be`, `lexi-fe` và `lexi-report`.
 
-Phần workshop ghi lại chuỗi delivery thật của Lexi. Thay vì kể như các lab rời rạc, phần này đi theo một mạch thống nhất: chuẩn bị môi trường, triển khai backend, nối frontend, kiểm soát truy cập, xác nhận đầu ra rồi mới cleanup. Nếu có các nhánh mạng riêng, chúng được giữ như phần mở rộng của cùng một câu chuyện chứ không tách khỏi luồng chính. Mỗi chặng phải có checkpoint, evidence và đầu ra dùng lại cho các chặng sau.
+## Nội dung chính
 
-Mỗi checkpoint trong workshop đều được viết theo cùng một logic: đã làm gì, đã kiểm chứng ra sao, và đầu ra nào sẽ được dùng tiếp ở bước sau. Những giá trị như `ApiUrl`, `WebSocketUrl`, `UserPoolId`, `UserPoolClientId` và `LoginUrl` xuất hiện nhiều lần vì chúng là cầu nối giữa backend, frontend và phần mô tả kỹ thuật trong report.
+1. [Tổng quan](4.1-Overview/)
+2. [Điều kiện tiên quyết](4.2-Prerequisites/)
+3. [Thiết lập Frontend](4.3-Frontend/)
+4. [Thiết lập Backend](4.4-Backend/)
+5. [Kiểm thử policy và hardening](4.5-Policy-and-Hardening/)
+6. [CI/CD](4.6-CICD/)
+7. [Dọn dẹp tài nguyên](4.7-Cleanup/)
 
-## Cấu trúc workshop
+## Đầu ra cần chốt
 
-- [4.1 Workshop overview](4.1-Workshop-overview/)
-- [4.2 Prerequisite](4.2-Prerequisite/)
-- [4.3 Backend deployment](4.3-Backend-deployment/)
-- [4.4 Frontend integration](4.4-Frontend-integration/)
-- [4.5 Policy](4.5-Policy/)
-- [4.6 Cleanup](4.6-Cleanup/)
-- [4.7 S3 vpc](4.7-S3-vpc/)
-- [4.8 S3 onprem](4.8-S3-onprem/)
+- `ApiUrl`
+- `WebSocketUrl`
+- `UserPoolId`
+- `UserPoolClientId`
+- `LoginUrl`
+- Các biến `NEXT_PUBLIC_*` ở frontend
 
-## Cách đọc phần này
+## Cách dùng bộ workshop này
 
-- Phần 4.1 mở bối cảnh và khóa các đầu ra dùng lại.
-- Phần 4.2 ghi nhận những điều kiện cần có trước khi triển khai.
-- Phần 4.3 và 4.4 là hai chặng quan trọng nhất, vì chúng biến Lexi từ cấu hình thành hệ thống có thể dùng được.
-- Phần 4.5 và 4.6 chốt lại mức an toàn và trạng thái sẵn sàng bàn giao.
-- Phần 4.7 và 4.8 là các nhánh bổ trợ để giải thích network path và private connectivity khi cần.
+- Mỗi phần phải có checkpoint, ảnh hoặc log xác minh.
+- Mỗi phần phải ghi rõ trạng thái hoàn thiện hoặc mock-first nếu chưa live.
+- Mỗi phần phải cho thấy Lexi tiến gần hơn đến trạng thái bàn giao.
 
-## Khung viết chung
+### Chỗ trống bằng chứng
 
-- Mục tiêu của bước.
-- Những gì đã chuẩn bị.
-- Những gì đã thực hiện.
-- Cách kiểm chứng.
-- Kết quả cuối của bước đó.
-
-## Quy tắc chốt
-
-- Bước nào chưa có checkpoint, ảnh, log hoặc output thì chưa hoàn tất.
-- Mỗi phần cần chỉ rõ đầu ra nào sẽ dùng cho phần sau.
-- Nếu có phần mock hoặc conceptual, phải ghi rõ để không diễn giải quá tay.
+- Ảnh chụp:
+- Log:
+- Output:
+                                

@@ -1,15 +1,15 @@
----
-title: "Báo cáo thực tập"
+title: "Thông tin báo cáo"
 date: 2026-04-21
 weight: 1
 chapter: false
 ---
 
-# Báo cáo thực tập
+# Thông tin báo cáo
 
-Tài liệu này ghi lại quá trình thực tập của dự án Lexi, một nền tảng học tiếng Anh được xây dựng theo hướng cá nhân hóa. Báo cáo được tổ chức để người đọc có thể theo dõi một mạch xuyên suốt từ bối cảnh dự án, kiến trúc hệ thống, quá trình triển khai cho đến kết quả cuối cùng của kỳ thực tập, đồng thời giữ chỗ cho ảnh, log và output ngay sau các checkpoint quan trọng.
+## Tổng quan báo cáo thực tập Lexi
 
-### Thông tin sinh viên:
+### 1. Thông tin báo cáo
+
 &emsp; **Họ và tên:** Nguyễn Thị Tuyết Thư
 
 &emsp; **Số điện thoại:** 0866442903
@@ -26,15 +26,21 @@ Tài liệu này ghi lại quá trình thực tập của dự án Lexi, một n
 
 ![Ảnh đại diện](/images/avatar.png?featherlight=false)
 
-Báo cáo này được chia thành các phần chính gồm worklog, proposal, events, workshop, tự đánh giá và feedback. Mỗi phần phản ánh một khía cạnh khác nhau của quá trình thực tập và cách hệ thống Lexi được xây dựng, kiểm thử và hoàn thiện.
+### 2. Tổng quan dự án
 
+Lexi là một MVP web app luyện speaking tiếng Anh với AI, flashcards và progress tracking. Hệ thống được chia thành ba phần rõ ràng: `lexi-be` là backend chạy bằng AWS SAM và Python 3.12, `lexi-fe` là frontend chạy bằng Next.js App Router, React 19 và Tailwind CSS v4, còn `lexi-report` là site báo cáo viết bằng Hugo.
 
+Luồng người dùng đi theo thứ tự public marketing -> auth -> protected app shell -> onboarding guard -> dashboard. Hiện tại, auth và profile đã được nối với backend thật, speaking session dùng WebSocket riêng, và một số màn hình nội bộ vẫn giữ mock-first để local development không bị đứt mạch.
 
-### Nội dung báo cáo
+### 3. Cấu trúc báo cáo
 
-1.  [Worklog](1-Worklog/)
-2.  [Đề xuất và tổng quan dự án Lexi](2-Proposal/)
-3.  [Các events đã tham gia](3-EventParticipated/)
-4.  [Workshop](4-Workshop/)
-5.  [Tự đánh giá](5-Self-evaluation/)
-6.  [Chia sẻ, đóng góp ý kiến](6-Feedback/)
+1. [Worklog](1-Worklog/)
+2. [Proposal](2-Proposal/)
+3. [Events](3-EventParticipated/)
+4. [Workshop](4-Workshop/)
+5. [Tự đánh giá](5-Self-evaluation/)
+6. [Chia sẻ, đóng góp ý kiến](6-Feedback/)
+
+### 4. Ghi chú
+
+Trang này là điểm vào thông tin tổng quan của báo cáo. Phần proposal sẽ trình bày rõ hướng đề xuất dự án, còn các phần còn lại mô tả quá trình thực tập theo thứ tự.

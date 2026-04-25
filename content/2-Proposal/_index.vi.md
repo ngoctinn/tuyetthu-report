@@ -1,80 +1,99 @@
----
-title: "Đề xuất và tổng quan dự án Lexi"
-date: 2026-04-24
-weight: 2
+# Nền tảng Lexi
+
+## MVP web app luyện tiếng Anh với AI, flashcards và speaking session
+
+### 1. Tóm tắt dự án
+
+Lexi là một MVP web app luyện tiếng Anh được tách thành ba phần rõ ràng: `lexi-be` là backend chạy bằng AWS SAM và Python 3.12, `lexi-fe` là frontend chạy Next.js App Router với React 19 và Tailwind CSS v4, còn `lexi-report` là site báo cáo viết bằng Hugo.
+
+Luồng người dùng của Lexi đi theo thứ tự public marketing -> auth -> protected app shell -> onboarding guard -> dashboard. Ở trạng thái hiện tại, auth và profile đã được nối với backend thật, speaking session dùng WebSocket riêng, và một số màn hình nội bộ vẫn giữ mock-first để local development không bị đứt mạch.
+
+### 2. Bối cảnh và giải pháp
+
+#### Vấn đề hiện tại
+
+Người học tiếng Anh thường cần một hệ thống nhớ được trạng thái học, cho phép luyện nói có phản hồi, và không bắt buộc phải quay lại từ đầu ở mỗi phiên. Nếu chỉ có các màn hình tĩnh hoặc dữ liệu rời rạc, trải nghiệm học sẽ nhanh chóng bị ngắt quãng.
+
+#### Lexi giải quyết thế nào?
+
+Lexi gom các nhu cầu đó vào một sản phẩm thống nhất:
+
+- **AWS Cognito** xử lý đăng nhập, xác thực và token.
+- **AWS API Gateway + Lambda** cung cấp REST API cho profile, onboarding, vocabulary và các luồng nghiệp vụ chính.
+- **WebSocket API** phục vụ speaking session realtime.
+- **Amazon DynamoDB single-table** lưu trạng thái học, phiên speaking, flashcards và dữ liệu hồ sơ.
+- **Amazon S3** giữ file media và artifact phục vụ các luồng nội bộ.
+- **Next.js App Router** giúp `lexi-fe` chia rõ public, auth, app và admin routes.
+- **React Query** giữ dữ liệu server đồng bộ và giảm refetch không cần thiết.
+
+#### Trạng thái tính năng
+
+| Tính năng | Trạng thái | Ghi chú |
+|-----------|-----------|---------|
+| Đăng nhập / xác thực | Đã xác minh | Dùng Cognito và callback flow thật |
+| Hồ sơ / onboarding | Đã xác minh | Đọc và ghi dữ liệu thật từ backend |
+| Speaking session | Đã xác minh một phần | Có WebSocket realtime và fallback mock khi env chưa sẵn sàng |
+| Vocabulary translation | Đã xác minh | REST API phục vụ luồng học từ |
+| Flashcards | Mock-first / đang hoàn thiện | Giữ local UX ổn định trong lúc hoàn thiện |
+| Dashboard / progress | Đã xác minh một phần | Gắn với dữ liệu học và route bảo vệ |
+| Admin / scenario | Nội bộ / seed data | Dùng cho kiểm thử và quản trị trước khi mở rộng |
+
+### 3. Kiến trúc tổng quan
+
+title: "Đề xuất dự án Lexi"
+date: 2026-04-21
+weight: 1
 chapter: false
-pre: " <b> 2. </b> "
 ---
 
-# Đề xuất và tổng quan dự án Lexi
+# Đề xuất dự án Lexi
 
-Phần này trình bày Lexi như một sản phẩm đã được xây dựng và bàn giao theo hướng cá nhân hóa, với backend serverless, frontend hiện đại và site báo cáo riêng. Mục tiêu của phần này là mô tả rõ Lexi đã giải quyết bài toán gì, được tổ chức ra sao, và những quyết định kỹ thuật nào đã giúp hệ thống vận hành theo một luồng thống nhất từ public marketing đến khu vực ứng dụng được bảo vệ.
+## Thời gian thực tập: 09/03/2026 đến 02/05/2026
 
-## 1. Tóm tắt dự án
+### 1. Đề xuất dự án
 
-Lexi là một nền tảng học tiếng Anh được thiết kế để hỗ trợ người dùng luyện tập theo ngữ cảnh cá nhân, lưu trạng thái liên tục và đi qua một luồng sử dụng rõ ràng. Hệ thống được tách thành ba phần chính: `lexi-be` cho backend chạy bằng AWS SAM và Python 3.12, `lexi-fe` cho frontend dùng Next.js App Router, React 19, Tailwind CSS v4, Amplify, React Query và WebSocket hook, và `lexi-report` cho site tài liệu/báo cáo viết bằng Hugo. Mỗi phần giữ một vai trò riêng nhưng cùng phục vụ một trải nghiệm thống nhất.
+Lexi được đề xuất như một MVP web app luyện speaking tiếng Anh với AI, flashcards và progress tracking. Dự án được thiết kế để kết nối nội dung học, tiến độ người dùng và speaking realtime trong một trải nghiệm thống nhất.
 
-## 2. Bối cảnh và vấn đề cần giải quyết
+### 2. Vấn đề cần giải quyết
 
-Lexi được xây dựng để giải quyết tình trạng người học phải chuyển qua nhiều công cụ rời rạc khi luyện tiếng Anh. Người dùng cần một nơi vừa có xác thực tập trung, vừa có hồ sơ cá nhân, vừa có các luồng luyện tập như speaking session, flashcards và theo dõi tiến độ. Nếu các phần này không được nối với nhau bằng một kiến trúc rõ ràng, trải nghiệm học sẽ bị đứt đoạn và khó mở rộng.
+Người học tiếng Anh thường cần một hệ thống nhớ được trạng thái học, hỗ trợ luyện nói trực tiếp và giữ trải nghiệm nhất quán giữa login, profile và dashboard. Khi frontend, backend và dữ liệu học không đi cùng nhau, sản phẩm sẽ khó dùng và khó mở rộng.
 
-Trong quá trình phát triển, Lexi cũng phải cân bằng giữa tốc độ triển khai, độ ổn định của giao diện local và khả năng kết nối với backend thật. Vì vậy một số trải nghiệm được tổ chức theo hướng mock-first ở môi trường cục bộ, trong khi các thành phần cốt lõi như auth, profile, điều hướng và dữ liệu nền tảng vẫn được nối với hệ thống thật.
+### 3. Giải pháp đề xuất
 
-## 3. Giải pháp của Lexi
+Lexi giải quyết bài toán bằng ba phần phối hợp:
 
-Lexi đi theo mô hình public -> auth -> protected app shell -> onboarding guard -> dashboard. Luồng này giúp người dùng đi từ trang giới thiệu công khai sang vùng ứng dụng đã xác thực một cách tự nhiên, đồng thời giữ các bước khởi tạo tài khoản và hoàn tất hồ sơ trong một ngữ cảnh nhất quán.
+- `lexi-be`: AWS SAM, Python 3.12, Cognito, API Gateway, WebSocket API, DynamoDB và S3.
+- `lexi-fe`: Next.js App Router, React 19, Tailwind CSS v4 và React Query.
+- `lexi-report`: tài liệu song ngữ bằng Hugo để ghi lại dự án rõ ràng.
 
-- `lexi-be` xử lý backend serverless, API, dữ liệu và các logic nghiệp vụ trung tâm.
-- `lexi-fe` cung cấp giao diện người dùng, điều hướng, trạng thái xác thực và các màn hình tương tác.
-- `lexi-report` lưu trữ tài liệu báo cáo, hướng dẫn và phần trình bày tiến độ thực tập.
+### 4. Phạm vi
 
-Giải pháp này không cố gắng gom tất cả logic vào một nơi. Thay vào đó, mỗi lớp được giữ đúng vai trò để việc phát triển, kiểm thử và bàn giao sau cùng rõ ràng hơn.
+Đề xuất này bao gồm các phần sau:
 
-## 4. Kiến trúc hệ thống và luồng dữ liệu
+- Đăng nhập và xác thực
+- Hồ sơ và onboarding
+- Dashboard và theo dõi tiến độ
+- Vocabulary và flashcards
+- Speaking session qua WebSocket
+- Dữ liệu admin hoặc seed data dùng cho kiểm thử nội bộ
+- Tài liệu báo cáo cho kỳ thực tập
 
-| Thành phần | Vai trò | Trạng thái trong report |
-| --- | --- | --- |
-| `lexi-be` | Backend serverless, REST API, realtime flow, auth, dữ liệu và lưu trữ | Được mô tả như nguồn logic chính của hệ thống |
-| `lexi-fe` | Frontend Next.js, app shell, auth flow, profile, onboarding và trải nghiệm người dùng | Auth/profile đã nối với backend thật; một số luồng local vẫn mock-first |
-| `lexi-report` | Site báo cáo và tài liệu nội bộ | Dùng để ghi lại tiến trình và kết quả thực tập |
-| Cognito | Xác thực và điều hướng người dùng | Dùng làm cổng vào cho app đã bảo vệ |
-| DynamoDB | Lưu dữ liệu nghiệp vụ và trạng thái liên quan | Là nơi lưu các thực thể chính của hệ thống |
-| S3 | Lưu tài nguyên và file liên quan đến luồng ứng dụng | Dùng cho các tài nguyên hỗ trợ |
+### 5. Tiêu chí thành công
 
-Luồng dữ liệu chính bắt đầu từ trang public, đi qua xác thực, sau đó vào vùng ứng dụng được bảo vệ. Từ đó, frontend gọi backend để đọc và ghi dữ liệu, còn các luồng realtime hoặc đồng bộ trạng thái được điều phối qua các cơ chế riêng của hệ thống. Cách tổ chức này giúp report có một mạch kể thống nhất từ giao diện người dùng đến lớp dữ liệu bên dưới.
+Đề xuất được xem là đạt khi:
 
-## 5. Các quyết định kỹ thuật quan trọng
+- backend outputs có sẵn để frontend sử dụng
+- các route protected chỉ mở sau khi xác thực
+- speaking có đường realtime thật hoặc fallback được ghi rõ
+- báo cáo thể hiện dự án theo cấu trúc song ngữ rõ ràng
 
-Lexi chọn hướng serverless ở backend để giảm gánh nặng vận hành, giữ quy trình deploy nhất quán và giúp từng chức năng có thể được kiểm thử riêng. AWS SAM được dùng để mô tả hạ tầng và đồng bộ cách triển khai giữa môi trường phát triển và môi trường báo cáo.
+### 6. Hướng triển khai
 
-Ở phía frontend, Lexi dùng kiến trúc hiện đại để tách rõ phần app shell, trạng thái xác thực và các luồng nghiệp vụ. Điều này giúp giao diện không chỉ đẹp hơn mà còn dễ điều hướng hơn khi người dùng đi qua các bước public, login và onboarding.
+Công việc sẽ đi theo thứ tự nền tảng truy cập, dữ liệu người dùng, học tập và speaking, rồi đến ổn định và bàn giao. Cách làm này giúp giữ MVP tập trung nhưng vẫn còn dư địa mở rộng về sau.
 
-Report site được giữ riêng trong `lexi-report` để nội dung báo cáo không bị trộn với code chạy ứng dụng. Cách tách này làm cho phần trình bày kết quả thực tập rõ ràng hơn và dễ cập nhật hơn trong quá trình hoàn thiện báo cáo cuối.
+### 7. Sản phẩm mong đợi
 
-## 6. Rủi ro, giới hạn và cách xử lý
-
-| Rủi ro | Cách xử lý |
-| --- | --- |
-| Luồng auth và route dễ bị lệch giữa frontend và backend | Giữ các biến môi trường và output triển khai nhất quán, rồi kiểm thử lại theo luồng public -> auth -> protected app |
-| Realtime hoặc trạng thái đồng bộ có thể khó kiểm chứng | Dùng log, browser devtools và các bước xác nhận rõ ràng sau mỗi thay đổi |
-| Deploy giữa các môi trường có thể sinh sai lệch | Dùng quy trình triển khai lặp lại và đối chiếu output trước khi viết phần mô tả cuối |
-| Một số trải nghiệm local cần ổn định trước khi nối toàn bộ backend | Giữ mock-first cho các màn hình chưa cần live ngay, trong khi các luồng cốt lõi vẫn nối thật |
-
-## 7. Kết quả đã đạt được
-
-Lexi đã có một cấu trúc rõ ràng giữa backend, frontend và report site. Người đọc có thể nhìn thấy hệ thống đi từ vùng public sang vùng bảo vệ, từ xác thực sang ứng dụng, và từ ứng dụng sang dữ liệu một cách liền mạch. Các phần quan trọng như auth, profile và điều hướng chính đã đủ để mô tả Lexi như một sản phẩm có thể bàn giao, thay vì chỉ là một ý tưởng đang triển khai.
-
-## 8. Trạng thái xác minh nhanh
-
-| Tính năng | Trạng thái |
-| --- | --- |
-| Authentication | Đã nối thật với Cognito |
-| Profile | Đã nối thật với backend |
-| Onboarding | Đã có luồng bảo vệ và điều hướng |
-| Speaking sessions | Đã có nền tảng kiến trúc và realtime hook |
-| Flashcards | Một phần luồng vẫn mock-first ở local UX |
-| Dashboard | Đã dùng trong luồng ứng dụng đã bảo vệ |
-
-Chèn sơ đồ kiến trúc hoặc ảnh minh họa ngay sau bảng này nếu muốn làm rõ luồng public -> auth -> protected app shell -> onboarding guard -> dashboard.
-
-Ở mức độ trình bày báo cáo, phần proposal này đóng vai trò khóa câu chuyện chung cho các phần còn lại: worklog sẽ kể tiến trình triển khai, workshop sẽ kể các mốc kỹ thuật có kiểm chứng, còn self-evaluation và feedback sẽ khép lại bằng góc nhìn cá nhân về quá trình thực tập.
+- Backend outputs đã xác minh cho `lexi-fe`
+- Biến môi trường frontend cho API, auth và WebSocket
+- Các trang báo cáo song ngữ ghi lại dự án rõ ràng
+| Route guard sai | Kiểm tra lại luồng public -> auth -> protected app shell |

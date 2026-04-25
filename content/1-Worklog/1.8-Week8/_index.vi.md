@@ -1,45 +1,40 @@
----
-title: "Worklog Tuần 8"
-date: 2026-04-24
-weight: 8
-chapter: false
-pre: " <b> 1.8. </b> "
----
+### Mục tiêu Tuần 8
 
-# Worklog Tuần 8
+* Xây dựng các màn hình học tập cốt lõi của Lexi.
+* Tích hợp speaking session qua WebSocket.
+* Cải thiện dashboard và các trạng thái UI còn thiếu.
 
-Tuần cuối cùng là tuần chốt cleanup, bàn giao và xác nhận trạng thái cuối. Đây là mốc kết lại toàn bộ tiến trình 8 tuần của Lexi, nên nội dung phải thể hiện rõ hệ thống đã được kiểm tra, dọn dẹp và sẵn sàng nộp như thế nào.
+### Các công việc thực hiện trong tuần
 
-## Mục tiêu tuần
-
-- Chốt cleanup, bàn giao và xác nhận trạng thái cuối.
-- Kết thúc chuỗi học tập và triển khai một cách rõ ràng.
-- Ghi lại trạng thái cuối của hệ thống và phần nào được giữ lại cho bàn giao.
-
-## Các công việc thực hiện trong tuần
-
-| Ngày | Công việc | Start Date | Completion Date | Reference Material |
+| Ngày | Công việc | Ngày Bắt Đầu | Ngày Hoàn Thành | Tài Liệu Tham Khảo |
 | --- | --- | --- | --- | --- |
-| Ngày 1 | Chạy final verification để kiểm tra trạng thái cuối của Lexi. | 27/04/2026 | 27/04/2026 | - |
-| Ngày 2 | Liệt kê những tài nguyên cần xóa hoặc giữ lại. | 28/04/2026 | 28/04/2026 | - |
-| Ngày 3 | Dọn các tài nguyên không còn cần thiết. | 29/04/2026 | 29/04/2026 | - |
-| Ngày 4 | Kiểm tra lại sau cleanup để xác nhận không có phần nào bị sót. | 30/04/2026 | 30/04/2026 | - |
-| Ngày 5 | Tổng hợp handover notes và rủi ro còn lại nếu có. | 01/05/2026 | 01/05/2026 | - |
+| 1 | - Dựng màn hình Dashboard / Learn <br>&emsp; + Tạo khung nội dung cho các luồng học chính <br>&emsp; + Gom các component dùng chung cho trang nội bộ | 19/03/2026 | 19/03/2026 | - |
+| 2 | - Tạo Vocabulary / Flashcards state <br>&emsp; + Dựng dữ liệu mẫu và trạng thái tương tác cho từ vựng <br>&emsp; + Giữ UI ổn định khi backend chưa đủ dữ liệu thật | 20/03/2026 | 20/03/2026 | - |
+| 3 | - Tích hợp speaking session <br>&emsp; + Nối WebSocket hook vào luồng nói chuyện realtime <br>&emsp; + Kiểm tra fallback mock khi WebSocket chưa sẵn sàng | 21/03/2026 | 21/03/2026 | [WebSocket API](https://docs.aws.amazon.com/apigateway/latest/developerguide/websocket-api.html) |
+| 4 | - Kết nối hồ sơ và onboarding <br>&emsp; + Đảm bảo dữ liệu người dùng hiển thị đúng trong app shell <br>&emsp; + Rà lại các điểm cần fetch lại từ backend | 23/03/2026 | 23/03/2026 | - |
+| 5 | - Cải thiện UI/UX <br>&emsp; + Tinh chỉnh trạng thái rỗng, loading và lỗi <br>&emsp; + Đồng bộ ngôn ngữ, spacing và hierarchy giữa các màn hình | 24/03/2026 | 24/03/2026 | - |
+| 6 | - Kiểm tra tích hợp cuối tuần <br>&emsp; + Chạy thử toàn bộ luồng dashboard, learn và speaking <br>&emsp; + Ghi nhận các điểm còn cần hoàn thiện trước QA | 25/03/2026 | 25/03/2026 | - |
 
-## Kết quả đạt được trong tuần
+### Kết quả đạt được trong Tuần 8
 
-- Lexi đã được đưa về trạng thái sạch hơn, có kiểm chứng và phù hợp cho bàn giao.
-- Các tài nguyên đã xóa hoặc giữ lại được ghi nhận rõ ràng để report không bị mơ hồ ở phần cuối.
-- Toàn bộ chuỗi 8 tuần khép lại bằng một trạng thái hoàn chỉnh, thay vì dừng giữa chừng.
+* **Luồng Học Tập Cốt Lõi:**
+  * Dashboard, vocabulary, flashcards và speaking session đã có khung hoạt động rõ ràng để tiếp tục mở rộng.
 
-## Thách thức & bài học kinh nghiệm
+* **Realtime Path:**
+  * WebSocket speaking flow được nối vào frontend và có fallback khi môi trường chưa đầy đủ.
 
-- Thách thức của tuần cuối là giữ kỷ luật trong cleanup để không xóa nhầm thứ cần giữ cho bàn giao hoặc minh họa.
-- Bài học quan trọng là final verification phải đi trước cleanup và chạy lại sau cleanup để chứng minh trạng thái cuối vẫn đúng.
-- Khi kết thúc bằng evidence rõ ràng, report có được cảm giác hoàn tất chứ không chỉ là một tập ghi chú triển khai.
+* **Trải nghiệm UI ổn định:**
+  * Các trạng thái loading, lỗi và empty state được chuẩn hóa để người dùng không bị đứt mạch khi học.
 
-## Kế hoạch sau kỳ thực tập
+### Thách thức & Bài học kinh nghiệm
 
-- Rà lại toàn bộ report một lần cuối để đồng bộ giọng văn, tiêu đề và bằng chứng.
-- Chuyển sang phần tự đánh giá và feedback để khép lại trải nghiệm thực tập.
-- Bảo đảm report có thể nộp như một sản phẩm hoàn chỉnh của cả 8 tuần.
+* **Thách thức:**
+  * Realtime path và mock fallback phải được giữ đồng thời để local development không bị gián đoạn.
+* **Bài học:**
+  * Với Lexi, một màn hình học tốt không chỉ cần dữ liệu đúng mà còn cần trạng thái UI mượt và nhất quán.
+
+### Kế hoạch Tuần 9
+
+* Kiểm thử đầy đủ các luồng learn, profile và speaking.
+* Rà lại UX cho các màn hình nội bộ.
+* Kiểm tra bảo mật cho auth và WebSocket endpoint.

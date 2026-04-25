@@ -1,49 +1,65 @@
----
-title: "Sharing and Feedback"
-date: 2026-04-21
-weight: 6
-chapter: false
-pre: " <b> 6. </b> "
----
+# Sharing and Feedback
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+## 1. Feelings about the program
 
->This section records your personal feedback about the internship experience and working on the Lexi project, especially the collaboration with the mentor and the team during the proposal, workshop, backend implementation, frontend integration, and report finalization stages.
-
-### Overall Evaluation
-
-Looking back at the internship as a whole, this feedback focuses on what I experienced while working on Lexi, collaborating with the mentor and the team, and what could be improved so future interns have a better experience.
-
-**1. Working Environment**  
-The working environment is very friendly and open. During my work on Lexi, the mentor and team were always willing to help whenever I encountered difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more internal sharing sessions or team bonding activities to strengthen relationships.
-
-**2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand parts such as the backend architecture, auth flow, frontend integration, or Lexi report content, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
-
-**3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before such as serverless backend work, frontend integration, and report organization for Lexi. This allowed me to both strengthen my foundational knowledge and gain practical skills.
-
-**4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using AWS SAM, Cognito, Next.js, integration testing, report writing, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
-
-**5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
-
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal sharing sessions and project review checkpoints for Lexi is a big plus.
+The First Cloud AI Journey internship program has been a very practical learning experience. I felt challenged and supported throughout the 12 weeks. The combination of theory, AWS labs, and building Lexi helped me understand how a real web product comes together from architecture, authentication, frontend and backend work, to testing and handover. The guidance from the AWS team and mentors was invaluable.
 
 ---
 
-### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
+## 2. Satisfaction level
+
+I am highly satisfied with the program (9/10). The curriculum was well-structured, covering important AWS services from basic to advanced levels. The weekly sessions, community events, and the process of building Lexi significantly improved the learning experience. The only area for improvement would be more time for complex frontend/backend integration work.
 
 ---
 
-### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+## 3. Knowledge gained
+
+Throughout the program, I gained deep knowledge in:
+
+- AWS core services such as EC2, S3, Lambda, DynamoDB, and Cognito
+- AWS SAM and the serverless deployment model
+- Next.js App Router, React 19, Tailwind CSS v4, and React Query
+- Auth flow, route guards, and token handling for web applications
+- WebSocket for realtime speaking sessions
+- Security best practices with IAM and least privilege
+
+This knowledge directly contributed to my Lexi project.
+
+---
+
+## 4. Skills improved
+
+Beyond technical skills, I improved several soft skills, including:
+
+- Writing structured technical documentation
+- Explaining architecture and system flows more clearly
+- Collaborating in a team environment while integrating multiple parts
+- Managing time across study, project work, and testing
+- Solving problems under pressure when debugging cross-stack issues
+
+These skills will be valuable in future work.
+
+---
+
+## 5. Areas for improvement (for the program)
+
+Some suggestions for improving the program:
+
+1. More hands-on time for complex frontend/backend integration tasks
+2. Earlier introduction to the project requirements and delivery milestones
+3. More 1-on-1 mentoring sessions for difficult areas like auth and realtime
+4. More sample material for connecting backend outputs to frontend env vars
+5. More peer review sessions for report content and demo preparation
+
+---
+
+## 6. Would you recommend the program to friends? Why?
+
+Absolutely, I would highly recommend the FCJ internship program to anyone interested in cloud computing and building web products. The program provides:
+
+- Real-world experience with AWS
+- Access to industry mentors
+- A supportive community
+- The opportunity to build a portfolio product like Lexi
+
+It is an excellent launchpad for a career in cloud technology and full-stack development.

@@ -1,45 +1,33 @@
----
-title: "Worklog Tuần 1"
-date: 2026-04-24
-weight: 1
-chapter: false
-pre: " <b> 1.1. </b> "
----
+### Mục tiêu Tuần 1:
 
-# Worklog Tuần 1
+* Kết nối với các thành viên và thiết lập không gian làm việc.
+* Bắt đầu tìm hiểu các dịch vụ cơ bản của AWS thông qua lộ trình Cloud Journey (Module 1, 2, 3).
+* Ghi nhận cách tổ chức report và chi phí AWS để chuẩn bị nền cho Lexi.
 
-Tuần đầu tiên tập trung vào việc ổn định môi trường làm việc, xác nhận đúng cấu trúc của ba phần chính trong dự án và bảo đảm các công cụ cục bộ đủ sẵn sàng để bắt đầu viết report. Đây là tuần đặt nền cho toàn bộ mạch kể của Lexi report, nên nội dung ưu tiên sự rõ ràng, nhất quán và có thể kiểm chứng. Các ghi chú AWS ở tuần này chủ yếu lấy từ Cloud Journey để làm nền cho những tuần sau.
+### Các công việc thực hiện trong tuần:
 
-## Mục tiêu tuần
-
-- Làm quen với workspace và cấu trúc repo của Lexi.
-- Xác nhận môi trường phát triển cục bộ đủ sẵn sàng cho `lexi-be`, `lexi-fe` và `lexi-report`.
-- Khóa lại cách gọi tên, phạm vi và thứ tự viết của các phần trong report.
-
-## Các công việc thực hiện trong tuần
-
-| Ngày | Công việc | Start Date | Completion Date | Reference Material |
+| Ngày | Công việc | Ngày Bắt Đầu | Ngày Hoàn Thành | Tài Liệu Tham Khảo |
 | --- | --- | --- | --- | --- |
-| Ngày 1 | Rà cấu trúc workspace, xác định rõ đâu là phần code của Lexi và đâu là phần báo cáo. | 09/03/2026 | 09/03/2026 | - |
-| Ngày 2 | Kiểm tra các công cụ cục bộ cần dùng cho quá trình viết và đối chiếu với stack của dự án. | 10/03/2026 | 10/03/2026 | https://cloudjourney.awsstudygroup.com/ |
-| Ngày 3 | Đọc guide trong `content/0-Guide` để hiểu đúng phạm vi của Worklog, Proposal, Events và Workshop. | 11/03/2026 | 11/03/2026 | https://cloudjourney.awsstudygroup.com/ |
-| Ngày 4 | Rà lại cách mô tả môi trường, quyền truy cập và các output cần dùng về sau. | 12/03/2026 | 12/03/2026 | https://cloudjourney.awsstudygroup.com/ |
-| Ngày 5 | Tổng hợp nhận xét đầu tuần và khóa lại kế hoạch cho tuần kế tiếp. | 13/03/2026 | 13/03/2026 | - |
+| 1 | - Thiết lập Discord Server, GitHub Organization <br> - Tham gia server discord NeuraX HQ và pick role IA_2 | 20/01/2026 | 21/01/2026 | - |
+| 2 | - Tham gia GitHub Organization <br> - Khởi tạo tài khoản AWS <br>&emsp; + Lab 1: Quản lý nhóm người dùng IAM <br>&emsp; + Lab 7: Quản lý ngân sách (Budget) <br>&emsp; + Lab 9: Tìm hiểu AWS Support Services | 21/01/2026 | 22/01/2026 | [Lab 1](https://000001.awsstudygroup.com/) <br> [NeuraX-HQ](https://github.com/NeuraX-HQ) |
+| 3 | - Prepare Kick-off Meeting Agenda <br> - Tham gia buổi họp đầu tiên của nhóm với các vai trò: <br>&emsp; + IA_2: (Me) <br>&emsp; + AI_2: Ngo Hoai Nam <br>&emsp; + DEV: Chu Anh Quan <br>&emsp; + IA_1: Tran Dang Thien Phuoc <br>&emsp; + AI_1: Le Nguyen Gia Hung <br> - Bắt đầu lý thuyết Module 2: <br>&emsp; + Học về VPC, Subnets, Routetable, Security Groups | 22/01/2026 | 23/01/2026 | [Cloud Journey](https://cloudjourney.awsstudygroup.com/) |
+| 4 | - Hoàn thành Lab Module 2: <br>&emsp; + Lab 3: EC2 Instances và NAT Gateway <br>&emsp; + Lab 10: Key pairs, RDP Security Groups <br>&emsp; + Lab 19: VPC Peering, Network ACLs | 23/01/2026 | 24/01/2026 | [Lab 3](https://000003.awsstudygroup.com/) <br> [Lab 10](https://000010.awsstudygroup.com/) |
+| 5 | - Lab 20: Tạo AWS Transit Gateway | 24/01/2026 | 25/01/2026 | [Lab 20](https://000020.awsstudygroup.com/) |
+| 6-7 | - Bắt đầu lý thuyết Module 3 (EBS, S3, EFS) <br> - Lab 13: Tạo Backup Plan với AWS Backup <br> - Lab 24: Storage Gateway <br> - Lab 57: Host Static Website bằng S3 | 25/01/2026 | 26/01/2026 | [Lab 13](https://000013.awsstudygroup.com/) <br> [Lab 57](https://000057.awsstudygroup.com/)|
 
-## Kết quả đạt được trong tuần
+### Kết quả đạt được trong Tuần 1:
 
-- Cấu trúc tổng thể của report đã rõ ràng hơn, đặc biệt là mối quan hệ giữa guide và nội dung cần viết.
-- Ba thành phần chính của hệ thống đã được nhận diện đúng vai trò, giúp tránh lẫn giữa nội dung code và nội dung báo cáo.
-- Mạch viết cho các phần sau đã được đặt nền: Proposal sẽ khóa câu chuyện sản phẩm, Worklog sẽ kể tiến trình triển khai, còn Workshop sẽ ghi lại các mốc kỹ thuật có kiểm chứng.
+* Đã tạo và bảo vệ tài khoản AWS an toàn, bao gồm cả thiết lập báo động ngân sách (Lab 7).
+* Triển khai và kết nối thành công với EC2, cấu hình NAT Gateway và quản lý mạng VPC Peering, Transit Gateway (Lab 3, 19, 20).
+* Có kinh nghiệm thực hành lưu trữ (S3, Storage Gateway) và thiết lập sao lưu (Lab 13, 24, 57).
+* Đặt nền rất sớm cho cách tổ chức report và workflow sẽ dùng cho Lexi về sau.
 
-## Thách thức & bài học kinh nghiệm
+### Thách thức & Bài học kinh nghiệm:
 
-- Thách thức lớn nhất trong tuần này là giữ cho ngôn ngữ report nhất quán giữa phần kỹ thuật và phần kể lại tiến trình.
-- Một bài học quan trọng là phải tách rõ guide, report và codebase ngay từ đầu để tránh viết chồng ý hoặc lẫn phạm vi.
-- Việc chuẩn hóa cách gọi tên các thành phần của Lexi giúp các tuần sau viết nhanh hơn và ít phải chỉnh lại.
+* **Thách thức:** Bài học đắt giá về việc dọn dẹp tài nguyên (bị tính phí 5$ credits do quên tắt EC2 và NAT Gateway).
+* **Bài học:** Việc đầu tiên cần làm trên AWS là giám sát Resource và hiểu rõ Billing Alarm để không bị trừ tiền ngoài ý muốn.
 
-## Kế hoạch tuần sau
+### Kế hoạch Tuần 2:
 
-- Chuyển sang nền tảng AWS cơ bản và cách các dịch vụ đó liên hệ trực tiếp với Lexi.
-- Bắt đầu ghi nhận rõ hơn về IAM, lưu trữ, logging và các dấu hiệu có thể dùng làm bằng chứng trong report.
-- Rút ra những điểm có thể đưa thẳng vào phần mô tả dự án và workshop sau này.
+* Đi sâu vào Module 3 & 4 (Database và nâng cao Storage).
+* Bắt đầu phác thảo yêu cầu và hướng đi cho dự án Lexi.
