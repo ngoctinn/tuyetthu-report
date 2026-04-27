@@ -1,10 +1,13 @@
+### Tuần 1: Khởi động, Quản trị tài khoản và Bảo mật (Governance & Security)
+
 ### Mục tiêu Tuần 1:
 
-* Kết nối với các thành viên và thiết lập không gian làm việc.
-* Bắt đầu tìm hiểu các dịch vụ cơ bản của AWS thông qua lộ trình Cloud Journey (Module 1, 2, 3).
-* Ghi nhận cách tổ chức report và chi phí AWS để chuẩn bị nền cho Lexi.
+* Thiết lập tài khoản AWS an toàn với MFA và IAM cơ bản.
+* Cấu hình AWS Budgets để kiểm soát chi phí thực tập.
+* Bắt đầu tìm hiểu các dịch vụ cơ bản của AWS thông qua lộ trình Cloud Journey.
+* Xác định vai trò trong nhóm NeuraX và chuẩn bị nền cho dự án Lexi.
 
-### Các công việc thực hiện trong tuần:
+### Nội dung công việc:
 
 | Ngày | Công việc | Ngày Bắt Đầu | Ngày Hoàn Thành | Tài Liệu Tham Khảo |
 | --- | --- | --- | --- | --- |
@@ -15,19 +18,21 @@
 | 5 | - Lab 20: Tạo AWS Transit Gateway | 24/01/2026 | 25/01/2026 | [Lab 20](https://000020.awsstudygroup.com/) |
 | 6-7 | - Bắt đầu lý thuyết Module 3 (EBS, S3, EFS) <br> - Lab 13: Tạo Backup Plan với AWS Backup <br> - Lab 24: Storage Gateway <br> - Lab 57: Host Static Website bằng S3 | 25/01/2026 | 26/01/2026 | [Lab 13](https://000013.awsstudygroup.com/) <br> [Lab 57](https://000057.awsstudygroup.com/)|
 
-### Kết quả đạt được trong Tuần 1:
+### Kết quả:
 
+* Nắm vững cách quản trị tài khoản an toàn và quy trình vận hành bảo mật cơ bản trên Cloud.
 * Đã tạo và bảo vệ tài khoản AWS an toàn, bao gồm cả thiết lập báo động ngân sách (Lab 7).
 * Triển khai và kết nối thành công với EC2, cấu hình NAT Gateway và quản lý mạng VPC Peering, Transit Gateway (Lab 3, 19, 20).
 * Có kinh nghiệm thực hành lưu trữ (S3, Storage Gateway) và thiết lập sao lưu (Lab 13, 24, 57).
-* Đặt nền rất sớm cho cách tổ chức report và workflow sẽ dùng cho Lexi về sau.
+* Team roles được xác định rõ ràng.
 
-### Thách thức & Bài học kinh nghiệm:
+### Bài học:
 
-* **Thách thức:** Bài học đắt giá về việc dọn dẹp tài nguyên (bị tính phí 5$ credits do quên tắt EC2 và NAT Gateway).
-* **Bài học:** Việc đầu tiên cần làm trên AWS là giám sát Resource và hiểu rõ Billing Alarm để không bị trừ tiền ngoài ý muốn.
+* **Bài học 1:** Việc đầu tiên cần làm trên AWS là giám sát Resource và hiểu rõ Billing Alarm để không bị trừ tiền ngoài ý muốn.
+* **Bài học 2:** Least Privilege là nguyên tắc cơ bản trong quản lý IAM.
 
 ### Kế hoạch Tuần 2:
 
-* Đi sâu vào Module 3 & 4 (Database và nâng cao Storage).
-* Bắt đầu phác thảo yêu cầu và hướng đi cho dự án Lexi.
+* Hoàn thành Module 2 labs (VPC Peering, Transit Gateway).
+* Thực hành RDS Database (Lab 6).
+* Tham gia AWS re:Invent 2025 Recap event.

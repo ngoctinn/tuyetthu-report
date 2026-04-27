@@ -1,11 +1,13 @@
-### Mục tiêu Tuần 4
+### Tuần 4: Quản trị dữ liệu và Tích hợp hệ thống (Data & Integration)
 
-* Nghiên cứu AWS WAF (Web Application Firewall) và các kỹ thuật phòng chống tấn công web.
-* Tìm hiểu Amazon CloudFront CDN và cấu hình HTTPS/SSL.
-* Khám phá Route 53 DNS management và kiến trúc hosted zone.
-* Giới thiệu Amazon Bedrock — danh mục Foundation Model và quy trình truy cập.
+### Mục tiêu Tuần 4:
 
-### Các công việc thực hiện trong tuần
+* Thiết kế cấu trúc bảng trong Amazon DynamoDB.
+* Tìm hiểu SQS, SNS, EventBridge.
+* Nghiên cứu AWS WAF, CloudFront, Route 53 và Amazon Bedrock.
+* Chuẩn bị kiến thức bảo mật và networking cho Lexi.
+
+### Nội dung công việc:
 
 | Ngày | Công việc | Ngày Bắt Đầu | Ngày Hoàn Thành | Tài Liệu Tham Khảo |
 | --- | --- | --- | --- | --- |
@@ -16,7 +18,7 @@
 | 5 | - Giới thiệu Amazon Bedrock <br>&emsp; + Khám phá danh mục Foundation Model và mô hình giá <br>&emsp; + Nghiên cứu khả năng các model mới và cách chúng có thể mở rộng các tính năng AI trong tương lai | 14/02/2026 | 14/02/2026 | [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/) |
 | 6 | - Tổng kết tuần & Chuẩn bị dự án <br>&emsp; + Tổng hợp ghi chú về WAF, CloudFront, Route 53, và Bedrock <br>&emsp; + Phác thảo yêu cầu hạ tầng cho Lexi ở giai đoạn khởi động dự án | 16/02/2026 | 16/02/2026 | [OWASP Top 10](https://owasp.org/www-project-top-ten/) |
 
-### Kết quả đạt được trong Tuần 4
+### Kết quả:
 
 * **Nền tảng Bảo mật Web:**
   * Nắm vững AWS WAF — rule groups, managed rules, và mô hình tích hợp với CloudFront để phòng chống OWASP Top 10.
@@ -27,14 +29,14 @@
 * **Nhận thức Dịch vụ AI:**
   * Tiếp cận hệ sinh thái Foundation Model của Amazon Bedrock, đủ để so sánh các hướng AI cho tương lai và chuẩn bị cho quyết định kiến trúc của Lexi.
 
-### Thách thức & Bài học kinh nghiệm
+* **Hoàn thành modul lưu trữ dữ liệu cho Lexi với khả năng truy xuất nhanh chóng.**
 
-* **Thách thức:**
-  * Phạm vi dịch vụ rộng (WAF, CloudFront, Route 53, Bedrock) khiến việc đào sâu vào bất kỳ chủ đề nào trong một tuần trở nên khó khăn.
-* **Bài học:**
-  * Hiểu biết tổng quan về các dịch vụ AWS trước khi bắt đầu dự án giúp đưa ra quyết định kiến trúc tốt hơn. Nắm vững mô hình WAF + CloudFront sớm ngăn ngừa lỗ hổng bảo mật trong production.
+### Bài học:
 
-### Kế hoạch Tuần 5
+* **Bài học 1:** Hiểu biết tổng quan về các dịch vụ AWS trước khi bắt đầu dự án giúp đưa ra quyết định kiến trúc tốt hơn.
+* **Bài học 2:** Nắm vững mô hình WAF + CloudFront sớm ngăn ngừa lỗ hổng bảo mật trong production.
+
+### Kế hoạch Tuần 5:
 
 * Bắt đầu giai đoạn hạ tầng cho Lexi cùng IA-1 teammate.
 * Thiết lập sandbox backend và chốt output cho frontend.
