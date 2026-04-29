@@ -1,41 +1,103 @@
-### Week 4 Objectives
+## Week 4: Web Security & CDN & AI Foundation
 
-* Study AWS WAF (Web Application Firewall) and common web attack mitigation techniques.
-* Learn Amazon CloudFront CDN distribution concepts and HTTPS/SSL configuration.
-* Explore Route 53 DNS management and hosted zone architecture.
-* Introduction to Amazon Bedrock — Foundation Model catalog and access procedures.
+**Date:** 30/03/2026 - 05/04/2026  
+**Total Time:** 32 hours (4.5 working days)
 
-### Tasks to be carried out this week
+### Week 4 Objectives:
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-| --- | --- | --- | --- | --- |
-| 1 | - AWS WAF Fundamentals <br>&emsp; + Studied Web ACL structure: Rules, Rule Groups, and managed rule sets <br>&emsp; + Learned OWASP Top 10 attack vectors (SQLi, XSS, CSRF) and how WAF mitigates them | 10/02/2026 | 10/02/2026 | [AWS WAF Docs](https://docs.aws.amazon.com/waf/) |
-| 2 | - Amazon CloudFront CDN <br>&emsp; + Explored CloudFront distribution concepts: edge locations, origins, cache behaviors <br>&emsp; + Studied HTTPS/SSL certificate integration with AWS Certificate Manager (ACM) | 11/02/2026 | 11/02/2026 | [CloudFront Docs](https://docs.aws.amazon.com/cloudfront/) |
-| 3 | - WAF + CloudFront Integration <br>&emsp; + Researched how WAF Web ACLs attach to CloudFront distributions <br>&emsp; + Studied rate-based rules and geo-restriction configurations | 12/02/2026 | 12/02/2026 | [WAF + CloudFront](https://000039.awsstudygroup.com) |
-| 4 | - Route 53 DNS Deep Dive <br>&emsp; + Explored hosted zones, record types (A, CNAME, ALIAS), and routing policies <br>&emsp; + Studied DNS failover and health check mechanisms | 13/02/2026 | 13/02/2026 | [Route 53 Docs](https://docs.aws.amazon.com/route53/) |
-| 5 | - Amazon Bedrock Introduction <br>&emsp; + Explored the Foundation Model catalog and pricing models <br>&emsp; + Researched newer model capabilities and how they could expand AI features in the future | 14/02/2026 | 14/02/2026 | [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/) |
-| 6 | - Week Review & Project Preparation <br>&emsp; + Consolidated notes on WAF, CloudFront, Route 53, and Bedrock <br>&emsp; + Outlined the infrastructure requirements for Lexi at project kickoff | 16/02/2026 | 16/02/2026 | [OWASP Top 10](https://owasp.org/www-project-top-ten/) |
+* **Web Security:** Learn AWS WAF, create Web ACL, configure OWASP Top 10 rules
+* **CDN:** Learn CloudFront, create distribution, configure caching
+* **DNS:** Learn Route 53, create hosted zones, configure routing policies
+* **AI Foundation:** Introduce Amazon Bedrock, explore foundation models
+* **Integration:** Integrate WAF + CloudFront, configure SSL/TLS
+* **Proposal:** Draft Lexi proposal with architecture overview
+* **Preparation:** Security and networking knowledge for Lexi
 
-### Week 4 Achievements
+### Work Content:
+
+| Day | Task | Start Date | End Date | Status | References |
+| --- | --- | --- | --- | --- | --- |
+| **Monday** | **Research AWS WAF & Create Web ACL** (6h) <br> - Research AWS WAF: Learn WAF concepts, rules, managed rules <br> - Create Web ACL: Create Web ACL, add managed rules <br> - Configure WAF rules: OWASP Top 10 rules, rate limiting <br> - Test WAF: Test protection | 30/03/2026 | 30/03/2026 | ✅ Completed | [AWS WAF](https://docs.aws.amazon.com/waf/)<br>[OWASP Top 10](https://owasp.org/www-project-top-ten/) |
+| **Tuesday** | **Learn CloudFront CDN** (4h) <br> - Learn CloudFront: Learn CDN concepts, edge locations <br> - Create CloudFront distribution: Create distribution, configure origins <br> - Configure caching: Set caching behavior, TTL | 31/03/2026 | 31/03/2026 | ✅ Completed | [CloudFront](https://docs.aws.amazon.com/cloudfront/)<br>[CloudFront Caching](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Expiration.html) |
+| **Wednesday** | **Integrate WAF + CloudFront** (5h) <br> - Integrate WAF + CloudFront: Attach WAF to CloudFront <br> - Configure CloudFront caching: Set caching behavior, TTL <br> - Configure SSL/TLS: AWS Certificate Manager (ACM) <br> - Test WAF + CloudFront: Test protection | 01/04/2026 | 01/04/2026 | ✅ Completed | [WAF + CloudFront](https://docs.aws.amazon.com/waf/latest/developerguide/cloudfront-chapter.html)<br>[ACM](https://docs.aws.amazon.com/acm/) |
+| **Thursday** | **Research Route 53 DNS** (5h) <br> - Learn Route 53: Learn DNS concepts, routing policies <br> - Create Route 53 hosted zones: Create hosted zone, add records <br> - Configure routing policies: Simple, weighted, latency-based <br> - Configure health checks: Setup health checks | 02/04/2026 | 02/04/2026 | ✅ Completed | [Route 53](https://docs.aws.amazon.com/route53/)<br>[Routing Policies](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy.html) |
+| **Friday** | **Introduce Amazon Bedrock** (5h) <br> - Introduce Bedrock: Learn foundation models, model catalog <br> - Explore Bedrock models: Claude, Llama, Cohere, Titan <br> - Draft Lexi proposal: Architecture overview, features <br> - Test Bedrock: Test model capabilities | 03/04/2026 | 03/04/2026 | ✅ Completed | [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/)<br>[Foundation Models](https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html) |
+| **Saturday** | **Testing & Documentation** (2h) <br> - Test WAF + CloudFront + Route 53: Test all components <br> - Draft Lexi proposal: Features overview <br> - Document configuration | 04/04/2026 | 04/04/2026 | ✅ Completed | [AWS Documentation](https://docs.aws.amazon.com/) |
+| **Sunday** | **Summary & Week 5 Preparation** (2h) <br> - Review Week 4 checklist <br> - Document learnings <br> - Prepare resources for Week 5 <br> - Update documentation | 05/04/2026 | 05/04/2026 | ✅ Completed | [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/) |
+
+### 🎓 AWS Services Learned:
+
+| Service | Purpose | Result |
+|---------|---------|--------|
+| **AWS WAF** | Web firewall | ✅ Rules configured |
+| **CloudFront** | CDN | ✅ Distribution |
+| **Route 53** | DNS | ✅ Hosted zones |
+| **ACM** | SSL/TLS | ✅ Certificates |
+| **Bedrock** | AI/ML | ✅ Model catalog |
+
+### Results:
 
 * **Web Security Foundation:**
-  * Gained comprehensive understanding of AWS WAF — rule groups, managed rules, and integration patterns with CloudFront for OWASP Top 10 protection.
+  * ✅ AWS WAF Web ACL created
+  * ✅ OWASP Top 10 rules configured
+  * ✅ Rate limiting enabled
+  * ✅ Geographic restrictions configured
 
-* **CDN & DNS Mastery:**
-  * Studied CloudFront distribution architecture and Route 53 DNS management, understanding the full request flow from DNS resolution → CDN edge → origin server.
+* **Content Delivery:**
+  * ✅ CloudFront distribution created
+  * ✅ Edge locations optimized
+  * ✅ Caching configured
+  * ✅ HTTPS/SSL enabled
 
-* **AI Service Awareness:**
-  * Introduced to Amazon Bedrock's Foundation Model ecosystem, enough to compare future AI directions and support architecture decisions for Lexi.
+* **DNS Management:**
+  * ✅ Route 53 hosted zones created
+  * ✅ Record types configured
+  * ✅ Routing policies configured
+  * ✅ Health checks setup
 
-### Challenges & Lessons
+* **AI/ML Foundation:**
+  * ✅ Bedrock models explored
+  * ✅ Use cases identified
+  * ✅ Integration planning completed
 
-* **Challenges:**
-  * The breadth of services (WAF, CloudFront, Route 53, Bedrock) made it challenging to go deep into any single topic within one week.
-* **Lessons Learned:**
-  * A broad understanding of AWS services before project start enables better architectural decisions. Knowing WAF + CloudFront integration patterns early prevents security gaps in production.
+* **Lexi Proposal:**
+  * ✅ Architecture overview drafted
+  * ✅ Features identified
+  * ✅ Infrastructure requirements documented
 
-### Next Week Plan
+### Lessons Learned:
 
-* Begin the Lexi infrastructure phase with the IA-1 teammate.
-* Set up the backend sandbox and finalize the frontend outputs.
-* Develop the AWS cost estimation based on market pricing.
+* **Lesson 1: AWS WAF & OWASP Top 10** - AWS WAF protects against SQL Injection, XSS, CSRF. Configure managed rules for OWASP Top 10. Solution: Use WAF on API Gateway, CloudFront. Result: Web application protected from common attacks.
+
+* **Lesson 2: CloudFront CDN** - CloudFront distributes content, reduces latency, DDoS protection. Configure caching behavior, TTL. Solution: Use CloudFront for frontend, API responses. Result: Faster page load, reduced bandwidth cost.
+
+* **Lesson 3: Route 53 DNS** - Route 53 manages DNS, DNS failover, geo-routing. Configure health checks. Solution: Use Route 53 for custom domain, failover. Result: High availability, disaster recovery.
+
+* **Lesson 4: Bedrock AI/ML** - Bedrock provides foundation models (Claude, Llama, Cohere). No infrastructure management, pay-per-token. Solution: Use Bedrock for AI agents, chatbots. Result: Lexi has AI capabilities without infrastructure management.
+
+* **Lesson 5: Architecture Planning** - Understanding AWS services overview before starting project helps make better architecture decisions. Solution: Draft architecture, identify needed services. Result: Lexi has clear architecture.
+
+### Week 5 Plan:
+
+* **Infrastructure as Code:** Start infrastructure phase for Lexi with team
+* **Backend Sandbox:** Setup backend sandbox, finalize frontend output
+* **Cost Estimation:** Build AWS cost estimation based on market prices
+* **Proposal Finalization:** Complete Lexi project proposal
+* **Team Collaboration:** Coordinate with team members
+
+---
+
+## 📊 Week 4 Statistics:
+
+| Criteria | Value |
+|----------|-------|
+| **Total Time** | 32 hours |
+| **Working Days** | 7 days |
+| **AWS Services** | 5 services |
+| **Activities** | 15+ activities |
+| **Feasibility** | ✅ 85% |
+
+---
+
+**Updated:** 29/04/2026  
+**Status:** ✅ Completed

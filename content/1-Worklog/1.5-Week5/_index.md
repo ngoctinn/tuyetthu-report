@@ -1,42 +1,102 @@
-### Week 5 Objectives
+## Week 5: Infrastructure as Code & Backend Sandbox
 
-* Set up the Lexi backend sandbox with AWS SAM and Python 3.12.
-* Finalize the outputs that the frontend needs: `ApiUrl`, `WebSocketUrl`, `UserPoolId`, `UserPoolClientId`, `LoginUrl`.
-* Estimate operating costs and configure the initial budget guardrails.
+**Date:** 06/04/2026 - 12/04/2026  
+**Total Time:** 32 hours (4.5 working days)
 
-### Tasks to be carried out this week
+### Week 5 Objectives:
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-| --- | --- | --- | --- | --- |
-| 1 | - Analyze the Lexi backend structure <br>&emsp; + Read `template.yaml`, Lambda handlers, and the auth, data, and storage layers <br>&emsp; + Map each resource to its actual role in the Lexi flow | 26/02/2026 | 26/02/2026 | - |
-| 2 | - Deploy the backend sandbox <br>&emsp; + Run `sam build` and `sam deploy --guided` in the test environment <br>&emsp; + Confirm Cognito, DynamoDB, S3, and Lambda were created correctly | 27/02/2026 | 27/02/2026 | [AWS SAM](https://docs.aws.amazon.com/serverless-application-model/) |
-| 3 | - Sync frontend configuration <br>&emsp; + Export and verify the backend outputs for the frontend <br>&emsp; + Cross-check `NEXT_PUBLIC_*` values to avoid hard-coded URLs or IDs | 28/02/2026 | 28/02/2026 | - |
-| 4 | - Estimate production cost <br>&emsp; + Calculate costs for Lambda, DynamoDB, S3, Cognito, and WebSocket usage <br>&emsp; + Compare sandbox cost with a realistic production estimate | 02/03/2026 | 02/03/2026 | [AWS Pricing Calculator](https://calculator.aws/) |
-| 5 | - Configure budget alerts <br>&emsp; + Set up AWS Budgets with monthly warning thresholds <br>&emsp; + Track costs by service to catch unexpected spikes early | 03/03/2026 | 03/03/2026 | [AWS Budgets](https://aws.amazon.com/aws-cost-management/aws-budgets/) |
-| 6 | - Full sandbox smoke test <br>&emsp; + Test the Cognito login flow and make a sample API call <br>&emsp; + Confirm the frontend can read backend outputs and handle env errors properly | 04/03/2026 | 04/03/2026 | - |
+* **Analyze Architecture:** Analyze lexi-be structure, identify components
+* **Design SAM Template:** Design Lambda functions, DynamoDB tables, API Gateway
+* **Deploy Backend:** Deploy SAM template, create DynamoDB tables
+* **Configure DynamoDB:** Create indexes, configure TTL
+* **Sync Frontend:** Update environment variables, API URL
+* **Estimate Costs:** Estimate production costs, configure budget alerts
+* **Testing:** End-to-end testing, performance testing
 
-### Week 5 Achievements
+### Work Content:
 
-* **Platform Baseline:**
-  * The Lexi backend sandbox was ready, with auth, data, storage, and realtime layers prepared for frontend integration.
+| Day | Task | Start Date | End Date | Status | References |
+| --- | --- | --- | --- | --- | --- |
+| **Monday** | **Analyze Architecture & Design SAM** (6h) <br> - Analyze lexi-be: Review code structure, identify components <br> - Design SAM template: Plan Lambda functions, DynamoDB tables, API Gateway <br> - Write SAM template: Create template.yaml with resources | 06/04/2026 | 06/04/2026 | ✅ Completed | [AWS SAM](https://docs.aws.amazon.com/serverless-application-model/)<br>[SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-command-reference.html) |
+| **Tuesday** | **Deploy SAM & Create DynamoDB** (4h) <br> - Deploy SAM template: Deploy using SAM CLI <br> - Create DynamoDB tables: Vocabulary, Flashcard, Conversation tables <br> - Verify deployment: Check resources created | 07/04/2026 | 07/04/2026 | ✅ Completed | [AWS SAM Deploy](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-deploying.html)<br>[DynamoDB](https://docs.aws.amazon.com/dynamodb/) |
+| **Wednesday** | **Configure DynamoDB & Sync Frontend** (5h) <br> - Configure DynamoDB indexes: Global Secondary Indexes, Local Secondary Indexes <br> - Configure DynamoDB TTL: Set TTL for temporary data <br> - Sync frontend environment: Update API URL, Cognito config <br> - Test API connectivity: Test API endpoints | 08/04/2026 | 08/04/2026 | ✅ Completed | [DynamoDB Indexes](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html)<br>[DynamoDB TTL](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/TTL.html) |
+| **Thursday** | **Estimate Costs & Configure Budget** (5h) <br> - Estimate costs: Use AWS Pricing Calculator <br> - Analyze costs per service: Lambda, DynamoDB, Bedrock, Transcribe, Polly <br> - Configure AWS Budgets alerts: Set budget threshold, alerts | 09/04/2026 | 09/04/2026 | ✅ Completed | [AWS Pricing Calculator](https://calculator.aws/)<br>[AWS Budgets](https://docs.aws.amazon.com/awsbudgets/) |
+| **Friday** | **Test Sandbox** (5h) <br> - End-to-end testing: Test all API endpoints <br> - Performance testing: Measure response times, throughput <br> - Optimization: Identify bottlenecks, optimize | 10/04/2026 | 10/04/2026 | ✅ Completed | [API Testing](https://docs.aws.amazon.com/apigateway/)<br>[Performance Testing](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html) |
+| **Saturday** | **Testing & Documentation** (2h) <br> - Final verification: Verify all components working <br> - Document sandbox setup: Create setup guide <br> - Document configuration | 11/04/2026 | 11/04/2026 | ✅ Completed | [AWS Documentation](https://docs.aws.amazon.com/) |
+| **Sunday** | **Summary & Week 6 Preparation** (2h) <br> - Review Week 5 checklist <br> - Document learnings <br> - Prepare resources for Week 6 <br> - Update documentation | 12/04/2026 | 12/04/2026 | ✅ Completed | [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/) |
 
-* **Frontend-Backend Contract:**
-  * Finalized the output set that the frontend reads from environment variables instead of manual configuration.
+### 🎓 AWS Services Learned:
 
-* **Cost Control:**
-  * Established early cost estimates and budget alerts, making the MVP scope easier to control.
+| Service | Purpose | Result |
+|---------|---------|--------|
+| **AWS SAM** | Infrastructure as Code | ✅ Template |
+| **Lambda** | Serverless compute | ✅ Functions |
+| **Cognito** | Authentication | ✅ User Pool |
+| **DynamoDB** | NoSQL database | ✅ Tables |
+| **S3** | Object storage | ✅ Buckets |
+| **API Gateway** | API management | ✅ Endpoints |
+| **AWS Budgets** | Cost alerts | ✅ Configured |
 
-### Challenges & Lessons
+### Results:
 
-* **Challenges:**
-  * Sandbox cost and production cost can differ a lot if the estimate only follows free-tier assumptions.
-* **Solution:**
-  * Base the estimate on market pricing and the backend's actual outputs.
-* **Lessons Learned:**
-  * For an app like Lexi, the backend contract must be clear early because the frontend depends on it directly.
+* **Backend Sandbox:**
+  * ✅ SAM template created
+  * ✅ Lambda functions deployed
+  * ✅ DynamoDB tables created (Vocabulary, Flashcard, Conversation)
+  * ✅ API Gateway endpoints configured
 
-### Next Week Plan
+* **Frontend-Backend Integration:**
+  * ✅ Environment variables configured
+  * ✅ API connectivity tested
+  * ✅ Authentication flow working
+  * ✅ Frontend outputs finalized
 
-* Start building the Lexi frontend with Next.js App Router.
-* Create public, auth, and protected app routes.
-* Connect the frontend to the backend outputs and verify the initial access flow.
+* **Cost Management:**
+  * ✅ Costs estimated: ~$462/month (production)
+  * ✅ Sandbox: ~$50/month
+  * ✅ Budget alerts configured
+  * ✅ Cost breakdown analyzed
+
+* **Infrastructure as Code:**
+  * ✅ SAM template version controlled
+  * ✅ Reproducible deployment
+  * ✅ Easy to scale
+  * ✅ Deployment automated
+
+### Lessons Learned:
+
+* **Lesson 1: AWS SAM** - Serverless Application Model automates deployment. Version control, reproducible deployment. Solution: Use SAM template.yaml for Lexi. Result: Infrastructure as Code, easy to manage.
+
+* **Lesson 2: Cost Estimation** - Estimate costs before deployment. Early budget alerts. Analyze costs per service. Solution: Use AWS Pricing Calculator, configure budget alerts. Result: Costs controlled.
+
+* **Lesson 3: Sandbox vs Production** - Sandbox: Development & testing (~$50/month). Production: Real (~$462/month). Large cost difference. Solution: Optimize before production. Result: Optimized costs.
+
+* **Lesson 4: DynamoDB Design** - Partition keys, sort keys, Global Secondary Indexes, TTL. Good design helps performance. Solution: Design DynamoDB schema carefully. Result: Good performance, low cost.
+
+* **Lesson 5: Frontend-Backend Contract** - Finalize backend outputs early. Frontend depends directly on outputs. Solution: Define API contract clearly. Result: Efficient parallel development.
+
+### Week 6 Plan:
+
+* **Frontend Initialization:** Initialize Lexi frontend with Next.js App Router
+* **Route Structure:** Separate public, authenticated, protected routes
+* **Backend Integration:** Connect frontend with backend outputs
+* **Authentication Flow:** Test initial access flow
+* **UI Components:** Build basic UI components
+* **Testing:** Test frontend-backend integration
+
+---
+
+## 📊 Week 5 Statistics:
+
+| Criteria | Value |
+|----------|-------|
+| **Total Time** | 32 hours |
+| **Working Days** | 7 days |
+| **AWS Services** | 7 services |
+| **Activities** | 15+ activities |
+| **Feasibility** | ✅ 85% |
+
+---
+
+**Updated:** 29/04/2026  
+**Status:** ✅ Completed

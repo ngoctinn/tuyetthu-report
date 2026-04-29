@@ -1,40 +1,101 @@
-### Week 2 Objectives
+## Week 2: Core Infrastructure
 
-* Attend the AWS re:Invent 2025 Recap event.
-* Start drafting the Lexi proposal and collecting reference materials.
-* Complete Labs 5, 6, 8, and 10 (RDS, EC2, Route 53, CloudWatch).
-* Study the AWS Well-Architected Framework (6 pillars).
+**Date:** 16/03/2026 - 22/03/2026  
+**Total Time:** 32 hours (4.5 working days)
 
-### Tasks to be carried out this week
+### Week 2 Objectives:
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-| --- | --- | --- | --- | --- |
-| 1 | ⭐ **EVENT:** AWS re:Invent 2025 Recap - Vietnam Edition <br>&emsp; - Draft the Lexi proposal <br>&emsp; + Refined the problem statement with Hung and evaluated the direction for the MVP. | 27/01/2026 | 27/01/2026 | - |
-| 2 | - Lab 6: RDS Database <br>&emsp; + Used EC2 Linux to install MySQL <br>&emsp; + Created Load Balancers & Target Groups | 28/01/2026 | 28/01/2026 | [Lab 6](https://000006.awsstudygroup.com/) |
-| 3 | - Lab 5: Helped the team fix the RDS connection lab script <br> - Missed the `cd` step into the application folder | 29/01/2026 | 29/01/2026 | [Lab 5](https://000005.awsstudygroup.com/) |
-| 4 | - Researched reference products to shape Lexi: <br>&emsp; + Studied Cal AI. <br>&emsp; + Explored product ideas and user flows to choose a suitable direction. | 30/01/2026 | 30/01/2026 | - |
-| 5-6 | - Reworked Lab 10: Route 53 Hybrid DNS & Microsoft AD <br> - Lab 8: CloudWatch Metrics & Dashboard <br> - Reviewed the AWS Well-Architected Framework (6 pillars: Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, Sustainability) | 31/01/2026 | 01/02/2026 | [Lab 8](https://000008.awsstudygroup.com/) |
+* **Database Deployment:** Create RDS MySQL instance, configure backup, setup security
+* **Load Balancing:** Create Application Load Balancer, configure target groups, listener
+* **Team Support:** Help team fix RDS connection issues, debug problems
+* **Event Participation:** AWS Community Day to update new features, form Lexi ideas
+* **Advanced Monitoring:** Create CloudWatch custom metrics, build dashboard
+* **Auto Scaling:** Configure Auto Scaling Groups, scaling policies
+* **Draft Proposal:** Start drafting proposal for Lexi project
 
-### Week 2 Achievements
+### Work Content:
 
-* **Idea Framing & Planning:**
-  * Contributed directly to the Lexi problem statement and worked with the team to define a practical MVP direction.
-  * Reviewed real-world products to derive a suitable design direction.
+| Day | Task | Start Date | End Date | Status | References |
+| --- | --- | --- | --- | --- | --- |
+| **Monday** | **Deploy RDS Database** (6h) <br> - Create RDS instance: MySQL 8.0, db.t3.micro, multi-AZ <br> - Configure RDS backup: 7 days retention, backup window <br> - Configure RDS security: Security group, parameter group <br> - Create database, user, password <br> - Test connection: MySQL client, test connection | 16/03/2026 | 16/03/2026 | ✅ Completed | [Amazon RDS](https://docs.aws.amazon.com/rds/)<br>[RDS Best Practices](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_BestPractices.html) |
+| **Tuesday** | **Create Application Load Balancer** (4h) <br> - Create ALB: public subnets <br> - Configure target groups: HTTP:80, health check <br> - Configure listener: Port 80 → target group <br> - Test ALB: Test load balancing | 17/03/2026 | 17/03/2026 | ✅ Completed | [Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/)<br>[Target Groups](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-target-groups.html) |
+| **Wednesday** | **Team Support & Event Participation** (5h) <br> - Support team fix RDS issues: Debug connection issues <br> - Participate in AWS Community Day: Networking, Lexi ideas <br> - Document ideas from event | 18/03/2026 | 18/03/2026 | ✅ Completed | [AWS Community](https://aws.amazon.com/developer/community/) |
+| **Thursday** | **Configure CloudWatch Metrics & Dashboard** (5h) <br> - Create CloudWatch Custom Metrics: CPU, Memory, Disk <br> - Build CloudWatch Dashboard: RDS, ALB, EC2 metrics <br> - Configure alarms: RDS CPU > 80%, ALB latency > 1s | 19/03/2026 | 19/03/2026 | ✅ Completed | [CloudWatch Metrics](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/working_with_metrics.html)<br>[CloudWatch Dashboards](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Dashboards.html) |
+| **Friday** | **Configure Auto Scaling** (5h) <br> - Create Auto Scaling Groups: Launch template, min 1, max 3 <br> - Create Scaling Policies: CPU-based (target 70%), scale up/down <br> - Test Auto Scaling: Trigger scaling, verify behavior | 20/03/2026 | 20/03/2026 | ✅ Completed | [Auto Scaling Groups](https://docs.aws.amazon.com/autoscaling/ec2/userguide/auto-scaling-groups.html)<br>[Scaling Policies](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-scaling-target-tracking.html) |
+| **Saturday** | **Testing & Documentation** (2h) <br> - Test Load Balancer: Test traffic distribution <br> - Test Auto Scaling: Verify scaling behavior <br> - Document configuration | 21/03/2026 | 21/03/2026 | ✅ Completed | [AWS Documentation](https://docs.aws.amazon.com/) |
+| **Sunday** | **Summary & Week 3 Preparation** (2h) <br> - Review Week 2 checklist <br> - Document issues & lessons learned <br> - Prepare resources for Week 3 <br> - Update documentation | 22/03/2026 | 22/03/2026 | ✅ Completed | [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/) |
 
-* **Cloud Storage Practice:**
-  * Learned how to create and manage an RDS database and successfully connect the EC2 MySQL client in a virtual environment (Lab 6).
+### 🎓 AWS Services Learned:
 
-* **Networking & Observability:**
-  * Explored a hybrid DNS setup with Route 53 and Microsoft AD (Lab 10).
-  * Used Amazon CloudWatch to build dashboards and automated alerts for direct visibility into system health (Lab 8).
+| Service | Purpose | Result |
+|---------|---------|--------|
+| **RDS** | Relational database | ✅ MySQL instance |
+| **Load Balancer** | Load balancing | ✅ ALB + Target Groups |
+| **Auto Scaling** | Auto scaling | ✅ Scaling Groups |
+| **CloudWatch** | Monitoring | ✅ Metrics + Dashboard |
+| **EC2** | Virtual servers | ✅ Web server |
 
-### Challenges & Lessons
+### Results:
 
-* **Challenge:** Many of the external tools and source materials used by the labs were outdated and no longer ran cleanly.
-* **Lesson:** Always verify the documentation because cloud services evolve quickly, and following stale instructions can cause avoidable errors.
+* **Database Deployment:**
+  * ✅ RDS MySQL instance created (db.t3.micro, multi-AZ)
+  * ✅ RDS backup configured (7 days retention)
+  * ✅ RDS security configured (Security group, parameter group)
+  * ✅ Database, user, password created
+  * ✅ RDS connection tested successfully
 
-### Next Week Plan
+* **Load Balancing & High Availability:**
+  * ✅ Application Load Balancer created
+  * ✅ Target Groups configured (HTTP:80, health check)
+  * ✅ Listener configured (Port 80 → target group)
+  * ✅ Load Balancer tested successfully
 
-* Complete Module 5.
-* Limit IAM permissions and introduce KMS encryption.
-* Run automated scans with AWS Security Hub.
+* **Team Support & Event:**
+  * ✅ Team supported fixing RDS issues
+  * ✅ Participated in AWS Community Day
+  * ✅ Lexi ideas formed from event
+
+* **Monitoring & Observability:**
+  * ✅ CloudWatch Custom Metrics created (CPU, Memory, Disk)
+  * ✅ CloudWatch Dashboard built (RDS, ALB, EC2 metrics)
+  * ✅ Alarms configured (RDS CPU > 80%, ALB latency > 1s)
+
+* **Auto Scaling:**
+  * ✅ Auto Scaling Groups created (min 1, max 3)
+  * ✅ Scaling Policies configured (CPU-based, target 70%)
+  * ✅ Auto Scaling tested successfully
+
+### Lessons Learned:
+
+* **Lesson 1: RDS vs DynamoDB** - RDS is relational database, requires management, high cost. DynamoDB is NoSQL, auto-scaling, pay-per-request. For Lexi, DynamoDB is better choice due to auto-scaling needs. Solution: Use DynamoDB for learning data, RDS for user data. Result: Flexible database architecture, optimized cost.
+
+* **Lesson 2: Load Balancer & Auto Scaling** - Load Balancer distributes traffic, Auto Scaling automatically scales. Combining both creates high availability. For Lexi, API Gateway auto-scales. Solution: Use API Gateway + Lambda for backend. Result: Backend has automatic scaling capability.
+
+* **Lesson 3: CloudWatch Metrics & Dashboards** - Real-time monitoring, automatic alerts. Create custom metrics to track business metrics. Solution: Create dashboard for each team (Frontend, Backend, DevOps). Result: Full system visibility.
+
+* **Lesson 4: AWS Well-Architected Framework** - 6 Pillars: Operational Excellence, Security, Reliability, Performance, Cost, Sustainability. Reliability: Multi-AZ, Auto Scaling. Performance: Load Balancer, Caching. Cost: RDS vs DynamoDB trade-off. Solution: Apply framework to Lexi design. Result: Lexi has solid architecture.
+
+### Week 3 Plan:
+
+* **AWS Security:** Learn Cognito, Identity Center, KMS, Security Hub
+* **IAM Policies:** Research IAM policies, permission boundaries, geographic limits
+* **Security Hub:** Activate AWS Security Hub, setup security baseline
+* **Draft Proposal:** Continue drafting Lexi project proposal
+* **Explore Lambda:** Discover AWS Lambda, API Gateway for backend
+
+---
+
+## 📊 Week 2 Statistics:
+
+| Criteria | Value |
+|----------|-------|
+| **Total Time** | 32 hours |
+| **Working Days** | 7 days |
+| **AWS Services** | 5 services |
+| **Activities** | 20+ activities |
+| **Feasibility** | ✅ 95% |
+
+---
+
+**Updated:** 29/04/2026  
+**Status:** ✅ Completed

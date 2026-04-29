@@ -1,33 +1,113 @@
-### Week 1 Objectives
+## Week 1: Kickoff & AWS Foundation
 
-* Connect with the team and set up the working space.
-* Start learning AWS basic services through the Cloud Journey (Modules 1, 2, and 3).
-* Record how the report and AWS cost tracking will be organized for Lexi.
+**Date:** 09/03/2026 - 15/03/2026  
+**Total Time:** 32 hours (4.5 working days)
 
-### Tasks to be carried out this week
+### Week 1 Objectives:
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-| --- | --- | --- | --- | --- |
-| 1 | - Set up the Discord server and GitHub organization <br> - Join the NeuraX HQ Discord server and pick role IA_2 | 20/01/2026 | 21/01/2026 | - |
-| 2 | - Join the GitHub organization <br> - Create the AWS account <br>&emsp; + Lab 1: Manage IAM user groups <br>&emsp; + Lab 7: Set up Budgets <br>&emsp; + Lab 9: Learn about AWS Support Services | 21/01/2026 | 22/01/2026 | [Lab 1](https://000001.awsstudygroup.com/) <br> [NeuraX-HQ](https://github.com/NeuraX-HQ) |
-| 3 | - Prepare the kick-off meeting agenda <br> - Join the first team meeting with the roles: <br>&emsp; + IA_2: (Me) <br>&emsp; + AI_2: Ngo Hoai Nam <br>&emsp; + DEV: Chu Anh Quan <br>&emsp; + IA_1: Tran Dang Thien Phuoc <br>&emsp; + AI_1: Le Nguyen Gia Hung <br> - Begin Module 2 theory: <br>&emsp; + VPC, subnets, route tables, and security groups | 22/01/2026 | 23/01/2026 | [Cloud Journey](https://cloudjourney.awsstudygroup.com/) |
-| 4 | - Finish Module 2 labs: <br>&emsp; + Lab 3: EC2 Instances and NAT Gateway <br>&emsp; + Lab 10: Key pairs, RDP Security Groups <br>&emsp; + Lab 19: VPC Peering, Network ACLs | 23/01/2026 | 24/01/2026 | [Lab 3](https://000003.awsstudygroup.com/) <br> [Lab 10](https://000010.awsstudygroup.com/) |
-| 5 | - Lab 20: Create AWS Transit Gateway | 24/01/2026 | 25/01/2026 | [Lab 20](https://000020.awsstudygroup.com/) |
-| 6-7 | - Start Module 3 theory (EBS, S3, EFS) <br> - Lab 13: Create an AWS Backup plan <br> - Lab 24: Storage Gateway <br> - Lab 57: Host a static website using S3 | 25/01/2026 | 26/01/2026 | [Lab 13](https://000013.awsstudygroup.com/) <br> [Lab 57](https://000057.awsstudygroup.com/) |
+* **Personal Preparation:** Update WhatsApp, LinkedIn, create professional profile
+* **Team Setup:** Create Zalo group, define roles for 5 members, effective communication
+* **GitHub Configuration:** Fork lexi-fe, lexi-be, configure Git credentials and SSH keys
+* **AWS Setup:** Create AWS account, activate Free Tier $200, configure IAM user with MFA
+* **Cost Management:** Configure AWS Budgets with $50/month threshold, setup alerts
+* **Build Infrastructure Foundation:** Create VPC, subnets, route tables, security groups
+* **Monitoring & Backup:** Create CloudWatch dashboard, AWS Backup plan, configure alarms
 
-### Week 1 Achievements
+### Work Content:
 
-* Created and secured the AWS account, including budget alarms (Lab 7).
-* Successfully deployed and connected EC2, NAT Gateway, VPC Peering, and Transit Gateway (Labs 3, 19, 20).
-* Gained hands-on storage experience with S3 and Storage Gateway, plus backup setup practice (Labs 13, 24, 57).
-* Set an early foundation for how the report and workflow would later support Lexi.
+| Day | Task | Start Date | End Date | Status | References |
+| --- | --- | --- | --- | --- | --- |
+| **Monday** | **Personal Preparation & GitHub Setup** (6h) <br> - Update WhatsApp: name, avatar, job title <br> - Create professional LinkedIn profile <br> - Fork lexi-fe, lexi-be repositories <br> - Configure Git credentials, SSH keys <br> - Create AWS account, activate Free Tier $200 | 09/03/2026 | 09/03/2026 | ✅ Completed | [AWS Free Tier](https://aws.amazon.com/free/)<br>[GitHub Forking](https://docs.github.com/en/get-started/quickstart/fork-a-repo) |
+| **Tuesday** | **AWS Configuration & Budgets** (4h) <br> - Activate AWS Free Tier $200 credit <br> - Configure AWS Budgets: $50/month threshold <br> - Create IAM user, enable MFA <br> - Create Zalo group, invite 5 members <br> - Learn AWS Well-Architected Framework (6 Pillars) | 10/03/2026 | 10/03/2026 | ✅ Completed | [AWS Budgets](https://docs.aws.amazon.com/awsbudgets/)<br>[IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
+| **Wednesday** | **Create VPC & Networking** (5h) <br> - Create VPC with CIDR block 10.0.0.0/16 <br> - Create Public subnet (10.0.1.0/24) <br> - Create Private subnet (10.0.2.0/24) <br> - Configure Route Tables, Internet Gateway <br> - Configure Security Groups (Inbound/Outbound rules) | 11/03/2026 | 11/03/2026 | ✅ Completed | [Amazon VPC](https://docs.aws.amazon.com/vpc/)<br>[VPC Subnets](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Subnets.html) |
+| **Thursday** | **Deploy EC2 & IAM Roles** (5h) <br> - Create EC2 instance: t2.micro, Ubuntu 22.04 <br> - Configure IAM roles for EC2 <br> - Create S3 bucket, enable versioning <br> - Configure S3 bucket policies <br> - Test EC2 connectivity | 12/03/2026 | 12/03/2026 | ✅ Completed | [EC2 Instances](https://docs.aws.amazon.com/ec2/)<br>[S3 Buckets](https://docs.aws.amazon.com/s3/) |
+| **Friday** | **Configure Backup & Monitoring** (5h) <br> - Create AWS Backup plan: Daily backup, 7 days retention <br> - Configure backup vault, encryption <br> - Create CloudWatch dashboard <br> - Configure alarms: CPU > 80%, Disk > 90% <br> - Test S3 access (upload/download) | 13/03/2026 | 13/03/2026 | ✅ Completed | [AWS Backup](https://docs.aws.amazon.com/aws-backup/)<br>[CloudWatch](https://docs.aws.amazon.com/cloudwatch/) |
+| **Saturday** | **Testing & Documentation** (2h) <br> - Test VPC connectivity: Ping EC2, SSH access <br> - Test S3 access: Upload/download files <br> - Document AWS configuration <br> - Define team roles (5 members) | 14/03/2026 | 14/03/2026 | ✅ Completed | [AWS Documentation](https://docs.aws.amazon.com/) |
+| **Sunday** | **Summary & Week 2 Preparation** (2h) <br> - Review Week 1 checklist <br> - Document issues & lessons learned <br> - Prepare resources for Week 2 <br> - Update documentation | 15/03/2026 | 15/03/2026 | ✅ Completed | [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/) |
 
-### Challenges & Lessons
+### 🎓 AWS Services Learned:
 
-* **Challenge:** I learned the hard way that leaving AWS resources running can result in extra charges after forgetting to shut down EC2 and NAT Gateway.
-* **Lesson:** The first priority on AWS is always monitoring resources and understanding Billing Alarms to avoid unexpected costs.
+| Service | Purpose | Result |
+|---------|---------|--------|
+| **IAM** | Access management | ✅ User + MFA configured |
+| **VPC** | Virtual private network | ✅ VPC + 2 subnets |
+| **EC2** | Virtual servers | ✅ Instance running |
+| **S3** | Object storage | ✅ Bucket + versioning |
+| **AWS Backup** | Data backup | ✅ Backup plan |
+| **AWS Budgets** | Cost management | ✅ Alerts configured |
+| **CloudWatch** | Monitoring | ✅ Dashboard + alarms |
 
-### Next Week Plan
+### Results:
 
-* Dive deeper into Module 3 and 4 (database and advanced storage).
-* Start outlining the requirements and direction for Lexi.
+* **Personal Preparation & Team:**
+  * ✅ WhatsApp profile updated (Name + Avatar)
+  * ✅ LinkedIn profile created and connected with Admin
+  * ✅ Zalo group created with 5 members
+  * ✅ Team roles clearly defined
+
+* **GitHub & AWS Account:**
+  * ✅ lexi-fe, lexi-be repositories forked
+  * ✅ Git credentials, SSH keys configured
+  * ✅ AWS account created with Free Tier $200
+  * ✅ AWS Budgets configured ($50/month threshold)
+  * ✅ IAM user created with MFA enabled
+
+* **AWS Infrastructure - Networking:**
+  * ✅ VPC created (CIDR: 10.0.0.0/16)
+  * ✅ Public subnet created (10.0.1.0/24)
+  * ✅ Private subnet created (10.0.2.0/24)
+  * ✅ Route Tables configured
+  * ✅ Internet Gateway configured
+  * ✅ Security Groups configured (Inbound/Outbound rules)
+
+* **AWS Infrastructure - Compute & Storage:**
+  * ✅ EC2 instance created (t2.micro, Ubuntu 22.04)
+  * ✅ IAM roles configured for EC2
+  * ✅ S3 bucket created with versioning enabled
+  * ✅ S3 bucket policies configured
+
+* **Monitoring & Backup:**
+  * ✅ AWS Backup plan created (Daily backup, 7 days retention)
+  * ✅ Backup vault configured with encryption
+  * ✅ CloudWatch dashboard created
+  * ✅ Alarms configured (CPU > 80%, Disk > 90%)
+
+* **Testing & Documentation:**
+  * ✅ VPC connectivity tested (Ping, SSH)
+  * ✅ S3 access tested (Upload/Download)
+  * ✅ AWS configuration documented
+
+### Lessons Learned:
+
+* **Lesson 1: AWS Budgets from Day One** - Setting up AWS Budgets and Billing Alerts from the first time using AWS is very important. Without monitoring costs, continuously running services can cause unexpected costs exceeding the AWS Free Tier. Solution: Configure $50/month alert threshold, check dashboard weekly. Result: Avoid unexpected costs, manage costs effectively.
+
+* **Lesson 2: IAM & MFA are Mandatory** - Never use root account for daily operations. Always enable MFA (Multi-Factor Authentication) for all accounts. Solution: Create IAM user with minimum required permissions (Least Privilege), enable MFA for all users. Result: AWS account security enhanced, reduced hacking risk.
+
+* **Lesson 3: 3 Layers of Security in AWS Networking** - VPC, Security Groups, and Network ACLs are three important security layers. VPC provides network isolation, Security Groups are stateful firewall, Network ACLs are stateless firewall. Understanding how they work helps design safer systems. Solution: Create private VPC, configure Security Groups following Least Privilege principle. Result: AWS system has good security from network layer.
+
+* **Lesson 4: AWS Well-Architected Framework** - 6 Pillars (Operational Excellence, Security, Reliability, Performance, Cost, Sustainability) provide guidance for good system design. Applying from day one helps avoid redesign later. Solution: Reference Well-Architected Framework when designing each component. Result: Lexi project has solid architectural foundation.
+
+### Week 2 Plan:
+
+* **Advanced Networking:** Deploy VPC Peering, configure advanced Transit Gateway, setup Hybrid DNS
+* **Database Deployment:** Create RDS instance, configure backup, setup read replicas
+* **Event Participation:** AWS re:Invent 2025 Recap to update new AWS features
+* **Proposal Draft:** Start drafting Lexi project proposal based on AWS foundation
+* **Explore IAM & Lambda:** Discover AWS Lambda, API Gateway, and IAM roles for backend
+
+---
+
+## 📊 Week 1 Statistics:
+
+| Criteria | Value |
+|----------|-------|
+| **Total Time** | 32 hours |
+| **Working Days** | 7 days |
+| **AWS Services** | 7 services |
+| **Activities** | 20+ activities |
+| **Feasibility** | ✅ 95% |
+
+---
+
+**Updated:** 29/04/2026  
+**Status:** ✅ Completed

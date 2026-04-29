@@ -1,40 +1,44 @@
-# AWS re:Invent 2025 Recap - Phiên bản Việt Nam
+# AWS First Cloud AI Journey Community Day 2026
 
-**Ngày:** 27 tháng 1, 2026
-**Địa điểm:** Văn phòng AWS Việt Nam (Tầng 26 & 36), TP. Hồ Chí Minh
+**Ngày:** Thứ Bảy, 21/03/2026 | 09:00 – 12:00  
+**Địa điểm:** Tầng 26, Bitexco Financial Tower, 2 Đ. Hải Triều, Bến Nghé, Quận 1, TP. Hồ Chí Minh, Việt Nam  
 **Vai trò:** Người tham dự (FCJ Cloud Intern - Team NeuraX)
 
-## Mô tả sự kiện
+## Mô Tả Sự Kiện
 
-Sự kiện này là buổi tổng kết toàn diện về các cập nhật quan trọng nhất từ AWS re:Invent 2025 (tháng 12/2025), được tổ chức cho cộng đồng công nghệ Việt Nam ngay trước Tết 2026. Sự kiện quy tụ các builders, developers và những người đam mê cloud để học về các đổi mới mới nhất của AWS trực tiếp từ các AWS Solution Architects và Account Managers.
+AWS First Cloud AI Journey Community Day 2026 là một sự kiện bùng nổ năng lượng, nơi cộng đồng cùng nhau giải mã bức tranh toàn cảnh về hạ tầng hiện đại và ứng dụng AI tiên tiến. Sự kiện quy tụ các chuyên gia cloud, developers, và những người đam mê công nghệ để khám phá những ứng dụng mới của Cloud và Generative AI thông qua các demo thực tế và cơ hội networking. Sự kiện cũng đánh dấu buổi kickoff chính thức của FCAJ Bootcamp 2026, mở đầu hành trình học tập và phát triển kỹ năng Cloud dành cho các sinh viên tham gia chương trình.
 
-## Các hoạt động chính
+## Các Hoạt Động Chính
 
-Sự kiện bao gồm 5 phiên kỹ thuật về các thông báo mới nhất của AWS:
+Sự kiện bao gồm 5 phiên kỹ thuật chính, thể hiện sự tiến hóa của kỹ thuật cloud và AI:
 
-**Phiên 1: Generative AI & Agents** (Diễn giả: Thi - Solution Architect)  
-Giới thiệu Amazon Bedrock & Nova Models, Bedrock Agents với Orchestration/Flow, Memory, Policy/Guardrails, và công cụ Evaluation.
+**Check-in:** 8:30 – 9:00 AM tại Tầng 26
 
-**Phiên 2: SageMaker Unified Studio & S3 Updates**  
-IDE duy nhất cho Data Engineers, Data Scientists và AI Engineers. S3 Tables cho lưu trữ Iceberg native và S3 Vector cho lưu trữ vector native với chi phí giảm đáng kể.
+**Phiên 1: Modern Platform Engineering & Career Pathways** (09:00 - 09:45 AM)  
+Khám phá văn hóa công ty, cơ hội thực tập, và cách tương tác với các diễn giả thông qua nền tảng Q&A tương tác. Tìm hiểu về Platform Engineering và vai trò của nó trong các hệ sinh thái Cloud và DevOps hiện đại. Tham gia phiên Q&A mở để đặt câu hỏi và nhận được những hiểu biết trực tiếp từ các chuyên gia ngành.
 
-**Phiên 3: OpenSearch & Agentic Search** (Diễn giả: Tùng)  
-OpenSearch Serverless, tích hợp MCP, Agentic Memory, và các agents chuyên biệt với demo Flow Agent phân tích dữ liệu bán hàng.
+**Phiên 2: GenAIOps Essential - DevOps cho Ứng Dụng Generative AI** (09:45 - 10:15 AM)  
+Những kiến thức cơ bản về DevOps trên AWS và các tài nguyên học tập. Các ví dụ thực tế về GenAIOps cho các dự án AWS với Bedrock AgentCore, Observability, EKS, và Langfuse.
 
-**Phiên 4: Advanced RAG & Multimodal AI**  
-Nova Multimodal Embeddings cho video/ảnh thành vectors, Bedrock Data Automation cho trích xuất đa phương tiện.
+**Phiên 3: Shipping Code Trong Kỷ Nguyên Agentic** (10:15 – 10:45 AM)  
+Khám phá vấn đề, công cụ, và đi sâu vào Productivity Playbook cho kỷ nguyên agentic. Bao gồm demo trực tiếp về shipping code với hỗ trợ AI.
 
-**Phiên 5: AI Infrastructure & SageMaker Deep Dive**  
-SageMaker HyperPod cho quản lý cụm GPU, SageMaker MLflow cho vòng đời ML, và Bi-directional streaming cho ứng dụng Voice-to-Voice.
+**Giải Lao:** 10:45 - 11:00 AM
 
-Sự kiện kết thúc với cơ hội networking, quà tặng công nghệ, AWS Credits, và giải thưởng lớn Kindle Scribe.
+**Phiên 4: Production-Grade Multimodal GenAI trên AWS** (11:00 – 11:30 AM)  
+Ngăn xếp ứng dụng AI mới, Multimodal Search với Nova Embeddings, GraphRAG cho Kiến thức Doanh nghiệp, Multi-Agent Workflows, và GenAI An toàn & Có thể quan sát.
 
-## Kết quả
+**Phiên 5: From Edge To Origin: CloudFront Là Nền Tảng Của Bạn** (11:30 - 12:00 PM)  
+Amazon CloudFront cho mọi khối lượng công việc, tối ưu hóa chi phí, khả năng bảo mật, độ tin cậy được cải thiện, và hiệu suất được cải thiện.
 
-- Agentic AI là tương lai: Bedrock Agents với Memory và Guardrails cho phép các workflow tự động phức tạp.
-- SageMaker Unified Studio phá vỡ rào cản giữa các team data và AI.
-- S3 Vector mang lại tiết kiệm chi phí đáng kể cho lưu trữ vector so với các vector databases chuyên dụng.
-- Multimodal RAG vượt ra ngoài văn bản để bao gồm ảnh, video và audio.
-- Sự kiện giúp củng cố tư duy tách lớp rõ ràng giữa nền tảng, dữ liệu và giao diện, rất hữu ích khi thiết kế Lexi với backend, frontend và report tách bạch.
-- Các ghi chú về Cognito, S3 và serverless patterns từ buổi recap được dùng lại khi định hình hợp đồng backend/frontend cho Lexi.
-- Networking với AWS Solution Architects giúp hiểu rõ hơn cách đánh đổi giữa tham vọng tính năng và độ ổn định của một MVP.
+## Kết Quả
+
+- **Platform Engineering Là Nền Tảng:** Hiểu rằng các hệ thống cloud hiện đại cần một nền tảng platform engineering vững chắc trước khi mở rộng quy mô các ứng dụng AI. Điều này phù hợp trực tiếp với kiến trúc của Lexi sử dụng AWS SAM và infrastructure-as-code.
+- **Thực Hành GenAIOps:** Học cách vận hành các hệ thống GenAI trong sản xuất bằng các dịch vụ AWS (Bedrock, EKS, Langfuse) với observability và tối ưu hóa phù hợp. Có thể áp dụng trực tiếp vào hạ tầng backend của Lexi.
+- **Năng Suất Được Tăng Cường Bởi AI:** Nhận thức được sự thay đổi trong cách các kỹ sư làm việc – tận dụng công cụ AI để tăng năng suất và giải quyết các bài toán phức tạp hơn. Liên quan đến quy trình phát triển của Lexi.
+- **Multimodal AI Ở Quy Mô Lớn:** Có được những hiểu biết sâu sắc về xây dựng các hệ thống AI multimodal cấp sản xuất sử dụng Nova Embeddings, GraphRAG, và kiến trúc đa tác nhân. Những cải tiến tiềm năng cho Lexi trong tương lai.
+- **Tối Ưu Hóa CloudFront:** Học về Amazon CloudFront để tối ưu hóa chi phí, bảo mật, độ tin cậy, và hiệu suất. Có thể áp dụng vào chiến lược triển khai frontend của Lexi.
+- **Kết Nối Cộng Đồng:** Sự kiện nhấn mạnh tầm quan trọng của hợp tác cộng đồng trong việc thúc đẩy hệ sinh thái AI tại Việt Nam và buổi kickoff chính thức của FCAJ Bootcamp 2026.
+- **Ứng Dụng Vào Lexi:** Các phiên về GenAIOps, Multimodal AI, và CloudFront trực tiếp ảnh hưởng đến các quyết định kiến trúc của Lexi, bao gồm việc sử dụng Bedrock cho các tính năng AI, observability phù hợp với logging, các mô hình đa tác nhân có khả năng mở rộng, và tối ưu hóa CDN cho việc cung cấp frontend.
+- **Phát Triển Sự Nghiệp:** Phiên Platform Engineering và Career Pathways cung cấp góc nhìn quý báu về phát triển kỹ năng dài hạn trong lĩnh vực cloud và AI, nhấn mạnh tầm quan trọng của học tập liên tục.
+
