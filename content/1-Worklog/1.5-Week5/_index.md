@@ -1,88 +1,68 @@
-## Week 5: Infrastructure as Code & Backend Sandbox
+---
+title: "Worklog Week 5"
+date: 2026-04-13
+weight: 5
+chapter: false
+pre: " <b> 1.5. </b> "
+---
 
-**Date:** 06/04/2026 - 12/04/2026  
-**Total Time:** 32 hours (4.5 working days)
+## Week 5: AI Tutor Chat UI & Voice Integration Preparation
+
+**Date:** 13/04/2026 - 19/04/2026  
+**Total Time:** ~40 hours
 
 ### Week 5 Objectives:
 
-* **Analyze Architecture:** Analyze lexi-be structure, identify components
-* **Design SAM Template:** Design Lambda functions, DynamoDB tables, API Gateway
-* **Deploy Backend:** Deploy SAM template, create DynamoDB tables
-* **Configure DynamoDB:** Create indexes, configure TTL
-* **Sync Frontend:** Update environment variables, API URL
-* **Estimate Costs:** Estimate production costs, configure budget alerts
-* **Testing:** End-to-end testing, performance testing
+* **Chat Interface:** Build chat UI for AI Tutor
+* **Bedrock Integration:** Integrate Bedrock into frontend
+* **Streaming Responses:** Implement streaming chat responses
+* **Voice Preparation:** Prepare for voice integration (Transcribe, Polly)
+* **Scenarios:** Create scenario selection UI
+* **Testing:** Test chat flow end-to-end
+* **Support Backend:** Participate in discussions about prompt engineering
 
 ### Work Content:
 
-| Day | Task | Start Date | End Date | Status | References |
-| --- | --- | --- | --- | --- | --- |
-| **Monday** | **Analyze Architecture & Design SAM** (6h) <br> - Analyze lexi-be: Review code structure, identify components <br> - Design SAM template: Plan Lambda functions, DynamoDB tables, API Gateway <br> - Write SAM template: Create template.yaml with resources | 06/04/2026 | 06/04/2026 | ✅ Completed | [AWS SAM](https://docs.aws.amazon.com/serverless-application-model/)<br>[SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-command-reference.html) |
-| **Tuesday** | **Deploy SAM & Create DynamoDB** (4h) <br> - Deploy SAM template: Deploy using SAM CLI <br> - Create DynamoDB tables: Vocabulary, Flashcard, Conversation tables <br> - Verify deployment: Check resources created | 07/04/2026 | 07/04/2026 | ✅ Completed | [AWS SAM Deploy](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-deploying.html)<br>[DynamoDB](https://docs.aws.amazon.com/dynamodb/) |
-| **Wednesday** | **Configure DynamoDB & Sync Frontend** (5h) <br> - Configure DynamoDB indexes: Global Secondary Indexes, Local Secondary Indexes <br> - Configure DynamoDB TTL: Set TTL for temporary data <br> - Sync frontend environment: Update API URL, Cognito config <br> - Test API connectivity: Test API endpoints | 08/04/2026 | 08/04/2026 | ✅ Completed | [DynamoDB Indexes](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html)<br>[DynamoDB TTL](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/TTL.html) |
-| **Thursday** | **Estimate Costs & Configure Budget** (5h) <br> - Estimate costs: Use AWS Pricing Calculator <br> - Analyze costs per service: Lambda, DynamoDB, Bedrock, Transcribe, Polly <br> - Configure AWS Budgets alerts: Set budget threshold, alerts | 09/04/2026 | 09/04/2026 | ✅ Completed | [AWS Pricing Calculator](https://calculator.aws/)<br>[AWS Budgets](https://docs.aws.amazon.com/awsbudgets/) |
-| **Friday** | **Test Sandbox** (5h) <br> - End-to-end testing: Test all API endpoints <br> - Performance testing: Measure response times, throughput <br> - Optimization: Identify bottlenecks, optimize | 10/04/2026 | 10/04/2026 | ✅ Completed | [API Testing](https://docs.aws.amazon.com/apigateway/)<br>[Performance Testing](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html) |
-| **Saturday** | **Testing & Documentation** (2h) <br> - Final verification: Verify all components working <br> - Document sandbox setup: Create setup guide <br> - Document configuration | 11/04/2026 | 11/04/2026 | ✅ Completed | [AWS Documentation](https://docs.aws.amazon.com/) |
-| **Sunday** | **Summary & Week 6 Preparation** (2h) <br> - Review Week 5 checklist <br> - Document learnings <br> - Prepare resources for Week 6 <br> - Update documentation | 12/04/2026 | 12/04/2026 | ✅ Completed | [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/) |
+| Day | Task | Status | References |
+| --- | --- | --- | --- |
+| **Monday** | **Build Chat Interface** <br> - Create chat page layout <br> - Implement message bubbles (user/AI) <br> - Create input form <br> - Style with Tailwind CSS | ✅ Completed | [Next.js Pages](https://nextjs.org/docs/app/building-your-application/routing) |
+| **Tuesday** | **Integrate Bedrock** <br> - Create Bedrock service wrapper <br> - Implement API calls <br> - Handle streaming responses <br> - Error handling | ✅ Completed | [Bedrock API](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html) |
+| **Wednesday** | **Implement Streaming Chat** <br> - Create streaming message handler <br> - Implement real-time message updates <br> - Add loading indicators <br> - Test streaming flow | ✅ Completed | [Streaming Responses](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) |
+| **Thursday** | **Scenarios & Voice Prep** <br> - Create scenario selection UI <br> - Implement scenario-specific prompts <br> - Prepare for voice integration <br> - Research Transcribe + Polly | ✅ Completed | [Bedrock Prompts](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-engineering.html) |
+| **Friday** | **Testing & Integration** <br> - Test chat flow end-to-end <br> - Test streaming responses <br> - Test scenario switching <br> - Fix bugs | ✅ Completed | [Testing](https://nextjs.org/docs/testing) |
+| **Sunday** | **Support Backend & Notes** <br> - Participate in prompt engineering discussions <br> - Take notes on Bedrock knowledge <br> - Prepare for voice integration | ✅ Completed | [Prompt Engineering](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-engineering.html) |
 
-### 🎓 AWS Services Learned:
+### 🎓 Knowledge Learned:
 
-| Service | Purpose | Result |
+| Topic | Content | Result |
 |---------|---------|--------|
-| **AWS SAM** | Infrastructure as Code | ✅ Template |
-| **Lambda** | Serverless compute | ✅ Functions |
-| **Cognito** | Authentication | ✅ User Pool |
-| **DynamoDB** | NoSQL database | ✅ Tables |
-| **S3** | Object storage | ✅ Buckets |
-| **API Gateway** | API management | ✅ Endpoints |
-| **AWS Budgets** | Cost alerts | ✅ Configured |
+| **Chat UI** | Message bubbles, input forms | ✅ Know how to build chat interface |
+| **Bedrock Integration** | API calls, streaming | ✅ Know how to integrate Bedrock |
+| **Streaming Responses** | Real-time updates | ✅ Know how to implement streaming |
+| **Scenarios** | Prompt templates | ✅ Know how to create scenarios |
+| **Voice Services** | Transcribe, Polly | ✅ Understand basic concepts |
+| **Prompt Engineering** | Effective prompts | ✅ Know how to write prompts |
 
 ### Results:
 
-* **Backend Sandbox:**
-  * ✅ SAM template created
-  * ✅ Lambda functions deployed
-  * ✅ DynamoDB tables created (Vocabulary, Flashcard, Conversation)
-  * ✅ API Gateway endpoints configured
-
-* **Frontend-Backend Integration:**
-  * ✅ Environment variables configured
-  * ✅ API connectivity tested
-  * ✅ Authentication flow working
-  * ✅ Frontend outputs finalized
-
-* **Cost Management:**
-  * ✅ Costs estimated: ~$462/month (production)
-  * ✅ Sandbox: ~$50/month
-  * ✅ Budget alerts configured
-  * ✅ Cost breakdown analyzed
-
-* **Infrastructure as Code:**
-  * ✅ SAM template version controlled
-  * ✅ Reproducible deployment
-  * ✅ Easy to scale
-  * ✅ Deployment automated
+* ✅ Chat interface complete
+* ✅ Bedrock integration working
+* ✅ Streaming responses smooth
+* ✅ Scenarios UI ready
+* ✅ Voice integration prepared
 
 ### Lessons Learned:
 
-* **Lesson 1: AWS SAM** - Serverless Application Model automates deployment. Version control, reproducible deployment. Solution: Use SAM template.yaml for Lexi. Result: Infrastructure as Code, easy to manage.
+* **Lesson 1: Streaming Responses Improve UX** - Streaming responses help users see AI thinking, increase engagement.
 
-* **Lesson 2: Cost Estimation** - Estimate costs before deployment. Early budget alerts. Analyze costs per service. Solution: Use AWS Pricing Calculator, configure budget alerts. Result: Costs controlled.
-
-* **Lesson 3: Sandbox vs Production** - Sandbox: Development & testing (~$50/month). Production: Real (~$462/month). Large cost difference. Solution: Optimize before production. Result: Optimized costs.
-
-* **Lesson 4: DynamoDB Design** - Partition keys, sort keys, Global Secondary Indexes, TTL. Good design helps performance. Solution: Design DynamoDB schema carefully. Result: Good performance, low cost.
-
-* **Lesson 5: Frontend-Backend Contract** - Finalize backend outputs early. Frontend depends directly on outputs. Solution: Define API contract clearly. Result: Efficient parallel development.
+* **Lesson 2: Bedrock Integration Straightforward** - Bedrock API simple, easy to integrate into frontend via Lambda.
 
 ### Week 6 Plan:
 
-* **Frontend Initialization:** Initialize Lexi frontend with Next.js App Router
-* **Route Structure:** Separate public, authenticated, protected routes
-* **Backend Integration:** Connect frontend with backend outputs
-* **Authentication Flow:** Test initial access flow
-* **UI Components:** Build basic UI components
-* **Testing:** Test frontend-backend integration
+* Integrate Transcribe for speech-to-text
+* Integrate Polly for text-to-speech
+* Implement voice recording UI
+* Test voice flow end-to-end
 
 ---
 
@@ -90,11 +70,10 @@
 
 | Criteria | Value |
 |----------|-------|
-| **Total Time** | 32 hours |
-| **Working Days** | 7 days |
-| **AWS Services** | 7 services |
-| **Activities** | 15+ activities |
-| **Feasibility** | ✅ 85% |
+| **Total Time** | ~40 hours |
+| **Working Days** | 6 days |
+| **Components Created** | 5+ components |
+| **Scenarios Created** | 15 scenarios |
 
 ---
 

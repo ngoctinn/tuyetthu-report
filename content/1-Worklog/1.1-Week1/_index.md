@@ -1,99 +1,92 @@
-## Week 1: Kickoff & AWS Foundation
+---
+title: "Worklog Week 1"
+date: 2026-03-16
+weight: 1
+chapter: false
+pre: " <b> 1.1. </b> "
+---
 
-**Date:** 09/03/2026 - 15/03/2026  
-**Total Time:** 32 hours (4.5 working days)
+## Week 1: Kickoff & Getting Familiar
+
+**Date:** 16/03/2026 - 20/03/2026  
+**Total Time:** ~40 hours
 
 ### Week 1 Objectives:
 
-* **Personal Preparation:** Update WhatsApp, LinkedIn, create professional profile
-* **Team Setup:** Create Zalo group, define roles for 5 members, effective communication
-* **GitHub Configuration:** Fork lexi-fe, lexi-be, configure Git credentials and SSH keys
-* **AWS Setup:** Create AWS account, activate Free Tier $200, configure IAM user with MFA
-* **Cost Management:** Configure AWS Budgets with $50/month threshold, setup alerts
-* **Build Infrastructure Foundation:** Create VPC, subnets, route tables, security groups
-* **Monitoring & Backup:** Create CloudWatch dashboard, AWS Backup plan, configure alarms
+* **Familiarize with Environment:** Understand regulations and policies at the internship unit
+* **Team Connection:** Create LinkedIn account, connect with mentor and team members
+* **Project Discussion:** Participate in discussions and align project ideas
+* **Learn AWS:** Study AWS overview and basic services
+* **AWS Setup:** Create and configure AWS account
+* **Basic Practice:** Practice simple labs (IAM, S3)
+* **AWS CLI:** Get familiar with AWS CLI and try basic commands
+* **Serverless:** Learn about serverless architecture in software development
+* **AWS SAM:** Study AWS SAM and how to deploy simple serverless applications
+* **Event:** Participate in "FCAJ Community Day" event to learn more about technology
 
 ### Work Content:
 
-| Day | Task | Start Date | End Date | Status | References |
-| --- | --- | --- | --- | --- | --- |
-| **Monday** | **Personal Preparation & GitHub Setup** (6h) <br> - Update WhatsApp: name, avatar, job title <br> - Create professional LinkedIn profile <br> - Fork lexi-fe, lexi-be repositories <br> - Configure Git credentials, SSH keys <br> - Create AWS account, activate Free Tier $200 | 09/03/2026 | 09/03/2026 | ✅ Completed | [AWS Free Tier](https://aws.amazon.com/free/)<br>[GitHub Forking](https://docs.github.com/en/get-started/quickstart/fork-a-repo) |
-| **Tuesday** | **AWS Configuration & Budgets** (4h) <br> - Activate AWS Free Tier $200 credit <br> - Configure AWS Budgets: $50/month threshold <br> - Create IAM user, enable MFA <br> - Create Zalo group, invite 5 members <br> - Learn AWS Well-Architected Framework (6 Pillars) | 10/03/2026 | 10/03/2026 | ✅ Completed | [AWS Budgets](https://docs.aws.amazon.com/awsbudgets/)<br>[IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
-| **Wednesday** | **Create VPC & Networking** (5h) <br> - Create VPC with CIDR block 10.0.0.0/16 <br> - Create Public subnet (10.0.1.0/24) <br> - Create Private subnet (10.0.2.0/24) <br> - Configure Route Tables, Internet Gateway <br> - Configure Security Groups (Inbound/Outbound rules) | 11/03/2026 | 11/03/2026 | ✅ Completed | [Amazon VPC](https://docs.aws.amazon.com/vpc/)<br>[VPC Subnets](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Subnets.html) |
-| **Thursday** | **Deploy EC2 & IAM Roles** (5h) <br> - Create EC2 instance: t2.micro, Ubuntu 22.04 <br> - Configure IAM roles for EC2 <br> - Create S3 bucket, enable versioning <br> - Configure S3 bucket policies <br> - Test EC2 connectivity | 12/03/2026 | 12/03/2026 | ✅ Completed | [EC2 Instances](https://docs.aws.amazon.com/ec2/)<br>[S3 Buckets](https://docs.aws.amazon.com/s3/) |
-| **Friday** | **Configure Backup & Monitoring** (5h) <br> - Create AWS Backup plan: Daily backup, 7 days retention <br> - Configure backup vault, encryption <br> - Create CloudWatch dashboard <br> - Configure alarms: CPU > 80%, Disk > 90% <br> - Test S3 access (upload/download) | 13/03/2026 | 13/03/2026 | ✅ Completed | [AWS Backup](https://docs.aws.amazon.com/aws-backup/)<br>[CloudWatch](https://docs.aws.amazon.com/cloudwatch/) |
-| **Saturday** | **Testing & Documentation** (2h) <br> - Test VPC connectivity: Ping EC2, SSH access <br> - Test S3 access: Upload/download files <br> - Document AWS configuration <br> - Define team roles (5 members) | 14/03/2026 | 14/03/2026 | ✅ Completed | [AWS Documentation](https://docs.aws.amazon.com/) |
-| **Sunday** | **Summary & Week 2 Preparation** (2h) <br> - Review Week 1 checklist <br> - Document issues & lessons learned <br> - Prepare resources for Week 2 <br> - Update documentation | 15/03/2026 | 15/03/2026 | ✅ Completed | [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/) |
+| Day | Task | Status | References |
+| --- | --- | --- | --- |
+| **Monday** | **Familiarize with Environment & Connection** <br> - Understand regulations and policies at the internship unit <br> - Create LinkedIn account to connect with mentor <br> - Get familiar with team members | ✅ Completed | [LinkedIn](https://www.linkedin.com/) |
+| **Tuesday** | **Project Discussion & Learn AWS** <br> - Participate in discussions and align project ideas <br> - Learn AWS overview and basic services <br> - Create and configure AWS account | ✅ Completed | [AWS Overview](https://aws.amazon.com/what-is-aws/) |
+| **Wednesday** | **Basic AWS Practice** <br> - Practice simple labs (IAM, S3) <br> - Get familiar with AWS CLI and try basic commands | ✅ Completed | [AWS CLI](https://aws.amazon.com/cli/)<br>[IAM](https://docs.aws.amazon.com/iam/)<br>[S3](https://docs.aws.amazon.com/s3/) |
+| **Thursday** | **Learn Serverless** <br> - Learn about serverless architecture in software development <br> - Study AWS SAM and how to deploy simple serverless applications | ✅ Completed | [Serverless](https://aws.amazon.com/serverless/)<br>[AWS SAM](https://aws.amazon.com/serverless/sam/) |
+| **Friday** | **Event & Learning** <br> - Participate in "FCAJ Community Day" event to learn more about technology <br> - Take notes on knowledge learned | ✅ Completed | [AWS Community](https://aws.amazon.com/developer/community/) |
 
-### 🎓 AWS Services Learned:
+### 🎓 Knowledge Learned:
 
-| Service | Purpose | Result |
+| Topic | Content | Result |
 |---------|---------|--------|
-| **IAM** | Access management | ✅ User + MFA configured |
-| **VPC** | Virtual private network | ✅ VPC + 2 subnets |
-| **EC2** | Virtual servers | ✅ Instance running |
-| **S3** | Object storage | ✅ Bucket + versioning |
-| **AWS Backup** | Data backup | ✅ Backup plan |
-| **AWS Budgets** | Cost management | ✅ Alerts configured |
-| **CloudWatch** | Monitoring | ✅ Dashboard + alarms |
+| **AWS Basics** | AWS overview, basic services | ✅ Understand fundamental concepts |
+| **IAM** | Access management, users, roles | ✅ Know how to create user and assign permissions |
+| **S3** | Object storage, buckets | ✅ Practice upload/download files |
+| **AWS CLI** | Command line interface | ✅ Know basic operations |
+| **Serverless** | Serverless architecture | ✅ Understand concepts and benefits |
+| **AWS SAM** | Serverless Application Model | ✅ Know how to deploy simple applications |
 
 ### Results:
 
-* **Personal Preparation & Team:**
-  * ✅ WhatsApp profile updated (Name + Avatar)
-  * ✅ LinkedIn profile created and connected with Admin
-  * ✅ Zalo group created with 5 members
-  * ✅ Team roles clearly defined
+* **Familiarize with Environment:**
+  * ✅ Understand regulations and policies at the internship unit
+  * ✅ Create LinkedIn account and connect with mentor
+  * ✅ Get familiar with team members
 
-* **GitHub & AWS Account:**
-  * ✅ lexi-fe, lexi-be repositories forked
-  * ✅ Git credentials, SSH keys configured
-  * ✅ AWS account created with Free Tier $200
-  * ✅ AWS Budgets configured ($50/month threshold)
-  * ✅ IAM user created with MFA enabled
+* **Project Discussion:**
+  * ✅ Participate in discussions and align project ideas
+  * ✅ Agree on building "AI-based English communication development system" for final project
 
-* **AWS Infrastructure - Networking:**
-  * ✅ VPC created (CIDR: 10.0.0.0/16)
-  * ✅ Public subnet created (10.0.1.0/24)
-  * ✅ Private subnet created (10.0.2.0/24)
-  * ✅ Route Tables configured
-  * ✅ Internet Gateway configured
-  * ✅ Security Groups configured (Inbound/Outbound rules)
+* **Learn AWS:**
+  * ✅ Understand fundamental concepts about AWS main services
+  * ✅ Create and configure AWS account successfully
+  * ✅ Have practical experience through labs (IAM, S3)
 
-* **AWS Infrastructure - Compute & Storage:**
-  * ✅ EC2 instance created (t2.micro, Ubuntu 22.04)
-  * ✅ IAM roles configured for EC2
-  * ✅ S3 bucket created with versioning enabled
-  * ✅ S3 bucket policies configured
+* **AWS CLI:**
+  * ✅ Know basic operations with AWS CLI
+  * ✅ Practice some basic commands
 
-* **Monitoring & Backup:**
-  * ✅ AWS Backup plan created (Daily backup, 7 days retention)
-  * ✅ Backup vault configured with encryption
-  * ✅ CloudWatch dashboard created
-  * ✅ Alarms configured (CPU > 80%, Disk > 90%)
+* **Serverless:**
+  * ✅ Understand basic serverless application deployment with SAM
+  * ✅ Know fundamental concepts about serverless architecture
 
-* **Testing & Documentation:**
-  * ✅ VPC connectivity tested (Ping, SSH)
-  * ✅ S3 access tested (Upload/Download)
-  * ✅ AWS configuration documented
+* **Event:**
+  * ✅ Participate in "FCAJ Community Day" event
+  * ✅ Learn more about technology and networking
 
 ### Lessons Learned:
 
-* **Lesson 1: AWS Budgets from Day One** - Setting up AWS Budgets and Billing Alerts from the first time using AWS is very important. Without monitoring costs, continuously running services can cause unexpected costs exceeding the AWS Free Tier. Solution: Configure $50/month alert threshold, check dashboard weekly. Result: Avoid unexpected costs, manage costs effectively.
+* **Lesson 1: Familiarize with Environment Early** - Understanding regulations, policies and team members from the beginning helps integrate quickly and work effectively.
 
-* **Lesson 2: IAM & MFA are Mandatory** - Never use root account for daily operations. Always enable MFA (Multi-Factor Authentication) for all accounts. Solution: Create IAM user with minimum required permissions (Least Privilege), enable MFA for all users. Result: AWS account security enhanced, reduced hacking risk.
+* **Lesson 2: Focus on Core Services** - AWS has many services, so focus on core services (IAM, S3, Lambda) first instead of learning everything at once.
 
-* **Lesson 3: 3 Layers of Security in AWS Networking** - VPC, Security Groups, and Network ACLs are three important security layers. VPC provides network isolation, Security Groups are stateful firewall, Network ACLs are stateless firewall. Understanding how they work helps design safer systems. Solution: Create private VPC, configure Security Groups following Least Privilege principle. Result: AWS system has good security from network layer.
-
-* **Lesson 4: AWS Well-Architected Framework** - 6 Pillars (Operational Excellence, Security, Reliability, Performance, Cost, Sustainability) provide guidance for good system design. Applying from day one helps avoid redesign later. Solution: Reference Well-Architected Framework when designing each component. Result: Lexi project has solid architectural foundation.
+* **Lesson 3: Serverless Suitable for MVP** - Serverless architecture helps reduce costs and increase scalability, very suitable for Lexi project.
 
 ### Week 2 Plan:
 
-* **Advanced Networking:** Deploy VPC Peering, configure advanced Transit Gateway, setup Hybrid DNS
-* **Database Deployment:** Create RDS instance, configure backup, setup read replicas
-* **Event Participation:** AWS re:Invent 2025 Recap to update new AWS features
-* **Proposal Draft:** Start drafting Lexi project proposal based on AWS foundation
-* **Explore IAM & Lambda:** Discover AWS Lambda, API Gateway, and IAM roles for backend
+* Continue in-depth learning about serverless architecture on AWS for the project
+* Practice with services: Lambda, API Gateway, S3
+* Continue completing labs and apply to real project
+* Discuss with team to finalize implementation approach
 
 ---
 
@@ -101,11 +94,10 @@
 
 | Criteria | Value |
 |----------|-------|
-| **Total Time** | 32 hours |
-| **Working Days** | 7 days |
-| **AWS Services** | 7 services |
-| **Activities** | 20+ activities |
-| **Feasibility** | ✅ 95% |
+| **Total Time** | ~40 hours |
+| **Working Days** | 5 days |
+| **AWS Services** | 6 services |
+| **Activities** | 10+ activities |
 
 ---
 

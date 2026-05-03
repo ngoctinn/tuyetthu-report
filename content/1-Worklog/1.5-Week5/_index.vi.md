@@ -1,87 +1,57 @@
-## Tuần 5: Infrastructure as Code & Backend Sandbox
+---
+title: "Worklog Tuần 5"
+date: 2026-04-13
+weight: 5
+chapter: false
+pre: " <b> 1.5. </b> "
+---
 
-**Ngày:** 06/04/2026 - 12/04/2026  
-**Tổng thời gian:** 32 giờ (4.5 ngày làm việc)
+## Tuần 5: AI Tutor Chat UI & Voice Integration Preparation
+
+**Ngày:** 13/04/2026 - 19/04/2026  
+**Tổng thời gian:** ~40 giờ
 
 ### Mục tiêu Tuần 5:
 
-* **Phân tích Architecture:** Phân tích lexi-be structure, xác định components
-* **Thiết kế SAM Template:** Thiết kế Lambda functions, DynamoDB tables, API Gateway cơ bản
-* **Triển khai Backend:** Triển khai SAM template, tạo DynamoDB tables
-* **Cấu hình DynamoDB:** Tạo indexes cơ bản
-* **Tối ưu hóa Hiệu suất Cơ bản:** Tìm hiểu các kỹ thuật tối ưu hóa, lập kế hoạch chiến lược
-* **Ước tính Chi phí:** Ước tính chi phí cơ bản, cấu hình budget alerts
-* **Kiểm thử:** Kiểm thử cơ bản
+* **Chat Interface:** Xây dựng chat UI cho AI Tutor
+* **Bedrock Integration:** Tích hợp Bedrock vào frontend
+* **Streaming Responses:** Implement streaming chat responses
+* **Voice Preparation:** Chuẩn bị cho voice integration (Transcribe, Polly)
+* **Scenarios:** Tạo scenario selection UI
+* **Testing:** Test chat flow end-to-end
+* **Hỗ trợ Backend:** Tham gia thảo luận về prompt engineering
 
 ### Nội dung công việc:
 
-| Thứ | Công việc | Ngày Bắt Đầu | Ngày Hoàn Thành | Trạng thái | Tài Liệu Tham Khảo |
-| --- | --- | --- | --- | --- | --- |
-| **Thứ 2** | **Phân tích Architecture & Thiết kế SAM** (4h) <br> - Phân tích lexi-be: Review code structure, identify components <br> - Thiết kế SAM template: Plan Lambda functions, DynamoDB tables, API Gateway <br> - Viết SAM template: Create template.yaml with resources | 06/04/2026 | 06/04/2026 | ✅ Hoàn thành | [AWS SAM](https://docs.aws.amazon.com/serverless-application-model/)<br>[SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-command-reference.html) |
-| **Thứ 3** | **Triển khai SAM & Tạo DynamoDB** (3h) <br> - Triển khai SAM template: Deploy using SAM CLI <br> - Tạo DynamoDB tables: Vocabulary, Flashcard, Conversation tables <br> - Verify deployment: Check resources created | 07/04/2026 | 07/04/2026 | ✅ Hoàn thành | [AWS SAM Deploy](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-deploying.html)<br>[DynamoDB](https://docs.aws.amazon.com/dynamodb/) |
-| **Thứ 4** | **Cấu hình DynamoDB & Tối ưu hóa Hiệu suất Cơ bản** (6h) <br> - Cấu hình DynamoDB indexes cơ bản: Global Secondary Indexes <br> - **Tìm hiểu Tối ưu hóa Hiệu suất Cơ bản (2h):** Caching, compression, CDN, database optimization <br> - **Lập kế hoạch Chiến lược Tối ưu hóa (2h):** Xác định điểm tắc nghẽn, công cụ cần sử dụng <br> - Kiểm thử API connectivity: Test API endpoints | 08/04/2026 | 08/04/2026 | ✅ Hoàn thành | [DynamoDB Indexes](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html)<br>[Performance Optimization](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html) |
-| **Thứ 5** | **Ước tính Chi phí Cơ bản** (3h) <br> - Ước tính chi phí cơ bản: Use AWS Pricing Calculator <br> - Phân tích chi phí từng service: Lambda, DynamoDB, Bedrock, Transcribe, Polly <br> - Cấu hình AWS Budgets alerts: Set budget threshold, alerts | 09/04/2026 | 09/04/2026 | ✅ Hoàn thành | [AWS Pricing Calculator](https://calculator.aws/)<br>[AWS Budgets](https://docs.aws.amazon.com/awsbudgets/) |
-| **Thứ 6** | **Kiểm thử Sandbox** (5h) <br> - Kiểm thử cơ bản: Test all API endpoints <br> - Performance testing cơ bản: Measure response times <br> - Optimization: Identify bottlenecks | 10/04/2026 | 10/04/2026 | ✅ Hoàn thành | [API Testing](https://docs.aws.amazon.com/apigateway/)<br>[Performance Testing](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html) |
-| **Thứ 7** | **Kiểm thử & Tài liệu** (2h) <br> - Final verification: Verify all components working <br> - Document sandbox setup: Create setup guide <br> - Tài liệu hóa cấu hình | 11/04/2026 | 11/04/2026 | ✅ Hoàn thành | [AWS Documentation](https://docs.aws.amazon.com/) |
-| **Chủ nhật** | **Tổng kết & Chuẩn bị Tuần 6** (2h) <br> - Review checklist Tuần 5 <br> - Ghi chép learnings <br> - Chuẩn bị resources cho Tuần 6 <br> - Cập nhật documentation | 12/04/2026 | 12/04/2026 | ✅ Hoàn thành | [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/) |
-
-### 🎓 AWS Services được học:
-
-| Service | Mục đích | Kết quả |
-|---------|---------|--------|
-| **AWS SAM** | Infrastructure as Code | ✅ Template |
-| **Lambda** | Serverless compute | ✅ Functions |
-| **Cognito** | Authentication | ✅ User Pool |
-| **DynamoDB** | NoSQL database | ✅ Tables |
-| **S3** | Object storage | ✅ Buckets |
-| **API Gateway** | API management | ✅ Endpoints |
-| **AWS Budgets** | Cost alerts | ✅ Configured |
+| Ngày | Công việc | Trạng thái |
+| --- | --- | --- |
+| **Thứ 2** | **Xây dựng Chat Interface** <br> - Tạo chat page layout <br> - Implement message bubbles (user/AI) <br> - Tạo input form <br> - Styling với Tailwind CSS | ✅ Hoàn thành |
+| **Thứ 3** | **Tích hợp Bedrock** <br> - Tạo Bedrock service wrapper <br> - Implement API calls <br> - Handle streaming responses <br> - Error handling | ✅ Hoàn thành |
+| **Thứ 4** | **Implement Streaming Chat** <br> - Tạo streaming message handler <br> - Implement real-time message updates <br> - Add loading indicators <br> - Test streaming flow | ✅ Hoàn thành |
+| **Thứ 5** | **Scenarios & Voice Prep** <br> - Tạo scenario selection UI <br> - Implement scenario-specific prompts <br> - Chuẩn bị cho voice integration <br> - Research Transcribe + Polly | ✅ Hoàn thành |
+| **Thứ 6** | **Testing & Integration** <br> - Test chat flow end-to-end <br> - Test streaming responses <br> - Test scenario switching <br> - Fix bugs | ✅ Hoàn thành |
+| **Chủ nhật** | **Hỗ trợ Backend & Ghi chép** <br> - Tham gia thảo luận prompt engineering <br> - Ghi chép kiến thức về Bedrock <br> - Chuẩn bị cho voice integration | ✅ Hoàn thành |
 
 ### Kết quả:
 
-* **Backend Sandbox:**
-  * ✅ SAM template được tạo
-  * ✅ Lambda functions được triển khai
-  * ✅ DynamoDB tables được tạo (Vocabulary, Flashcard, Conversation)
-  * ✅ API Gateway endpoints được cấu hình
-
-* **Performance Optimization Foundation:**
-  * ✅ Các kỹ thuật tối ưu hóa cơ bản được hiểu rõ
-  * ✅ Chiến lược tối ưu hóa cho Lexi được lập kế hoạch
-  * ✅ Các công cụ cần sử dụng được xác định
-
-* **Cost Management:**
-  * ✅ Chi phí được ước tính cơ bản
-  * ✅ Sandbox: ~$50/tháng
-  * ✅ Budget alerts được cấu hình
-  * ✅ Cost breakdown được phân tích
-
-* **Infrastructure as Code:**
-  * ✅ SAM template được version control
-  * ✅ Reproducible deployment
-  * ✅ Easy to scale
-  * ✅ Tự động hóa triển khai
+* ✅ Chat interface hoàn chỉnh
+* ✅ Bedrock integration working
+* ✅ Streaming responses smooth
+* ✅ Scenarios UI ready
+* ✅ Voice integration prepared
 
 ### Bài học:
 
-* **Bài học 1: AWS SAM** - Serverless Application Model tự động hóa triển khai. Version control, reproducible deployment. Giải pháp: Sử dụng SAM template.yaml cho Lexi. Kết quả: Infrastructure as Code, dễ quản lý.
+* **Bài học 1: Streaming responses cải thiện UX** - Streaming responses giúp người dùng thấy AI đang suy nghĩ, tăng engagement.
 
-* **Bài học 2: Cost Estimation Cơ bản** - Ước tính chi phí trước khi triển khai. Cảnh báo ngân sách sớm. Giải pháp: Sử dụng AWS Pricing Calculator, cấu hình budget alerts. Kết quả: Chi phí được kiểm soát.
-
-* **Bài học 3: Performance Optimization** - Tối ưu hóa hiệu suất là quá trình liên tục. Caching, compression, CDN, database optimization. Giải pháp: Lập kế hoạch chiến lược tối ưu hóa từ sớm. Kết quả: Hiệu suất tốt, chi phí thấp.
-
-* **Bài học 4: DynamoDB Design** - Partition keys, sort keys, Global Secondary Indexes. Thiết kế tốt giúp performance tốt. Giải pháp: Thiết kế DynamoDB schema cẩn thận. Kết quả: Performance tốt, chi phí thấp.
-
-* **Bài học 5: Infrastructure as Code** - Quản lý infrastructure bằng code. Version control, reproducible deployment. Giải pháp: Sử dụng SAM template cho Lexi. Kết quả: Dễ quản lý, dễ mở rộng.
+* **Bài học 2: Bedrock integration straightforward** - Bedrock API đơn giản, dễ integrate vào frontend thông qua Lambda.
 
 ### Kế hoạch Tuần 6:
 
-* **Frontend Initialization:** Khởi tạo frontend Lexi bằng Next.js App Router
-* **Route Structure:** Tách rõ các tuyến đường công khai, xác thực, protected
-* **Backend Integration:** Kết nối frontend với backend outputs
-* **Authentication Flow:** Kiểm tra luồng truy cập ban đầu
-* **UI Components:** Xây dựng UI components cơ bản
-* **Testing:** Kiểm thử frontend-backend integration
+* Integrate Transcribe cho speech-to-text
+* Integrate Polly cho text-to-speech
+* Implement voice recording UI
+* Test voice flow end-to-end
 
 ---
 
@@ -89,11 +59,10 @@
 
 | Tiêu chí | Giá trị |
 |----------|--------|
-| **Tổng thời gian** | 32 giờ |
-| **Số ngày làm việc** | 7 ngày |
-| **Số AWS services** | 7 services |
-| **Số hoạt động** | 15+ hoạt động |
-| **Khả thi** | ✅ 85% |
+| **Tổng thời gian** | ~40 giờ |
+| **Số ngày làm việc** | 6 ngày |
+| **Số components tạo** | 5+ components |
+| **Số scenarios tạo** | 15 scenarios |
 
 ---
 

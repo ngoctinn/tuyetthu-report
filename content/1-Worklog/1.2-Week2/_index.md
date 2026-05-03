@@ -1,87 +1,109 @@
-## Week 2: Core Infrastructure
+---
+title: "Worklog Week 2"
+date: 2026-03-23
+weight: 2
+chapter: false
+pre: " <b> 1.2. </b> "
+---
 
-**Date:** 16/03/2026 - 22/03/2026  
-**Total Time:** 32 hours (4.5 working days)
+## Week 2: Serverless & Frontend Foundation
+
+**Date:** 23/03/2026 - 28/03/2026  
+**Total Time:** ~40 hours
 
 ### Week 2 Objectives:
 
-* **Database Deployment:** Create RDS MySQL instance, configure backup, setup security
-* **Load Balancing:** Create Application Load Balancer, configure target groups, listener
-* **Team Support:** Help team fix RDS connection issues, debug problems
-* **Event Participation:** AWS Community Day to update new features, form Lexi ideas
-* **Advanced Monitoring:** Create CloudWatch custom metrics, build dashboard
-* **Auto Scaling:** Configure Auto Scaling Groups, scaling policies
-* **Draft Proposal:** Start drafting proposal for Lexi project
+* **Learn Serverless:** Research serverless architecture in detail and its benefits
+* **AWS Services:** Learn Lambda, API Gateway, S3, DynamoDB
+* **AWS SAM:** Research and practice AWS SAM to deploy applications
+* **IaC:** Learn Infrastructure as Code and how to define resources via template.yaml
+* **Development Environment:** Install AWS CLI, SAM CLI, Docker
+* **Workshop:** Practice "Hello World" with SAM
+* **Frontend:** Learn Next.js (App Router) and routing system
+* **UI Libraries:** Study shadcn/ui and Tailwind CSS
+* **Architecture:** Participate in contributing ideas for system architecture diagram
 
 ### Work Content:
 
-| Day | Task | Start Date | End Date | Status | References |
-| --- | --- | --- | --- | --- | --- |
-| **Monday** | **Deploy RDS Database** (6h) <br> - Create RDS instance: MySQL 8.0, db.t3.micro, multi-AZ <br> - Configure RDS backup: 7 days retention, backup window <br> - Configure RDS security: Security group, parameter group <br> - Create database, user, password <br> - Test connection: MySQL client, test connection | 16/03/2026 | 16/03/2026 | ✅ Completed | [Amazon RDS](https://docs.aws.amazon.com/rds/)<br>[RDS Best Practices](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_BestPractices.html) |
-| **Tuesday** | **Create Application Load Balancer** (4h) <br> - Create ALB: public subnets <br> - Configure target groups: HTTP:80, health check <br> - Configure listener: Port 80 → target group <br> - Test ALB: Test load balancing | 17/03/2026 | 17/03/2026 | ✅ Completed | [Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/)<br>[Target Groups](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-target-groups.html) |
-| **Wednesday** | **Team Support & Event Participation** (5h) <br> - Support team fix RDS issues: Debug connection issues <br> - Participate in AWS Community Day: Networking, Lexi ideas <br> - Document ideas from event | 18/03/2026 | 18/03/2026 | ✅ Completed | [AWS Community](https://aws.amazon.com/developer/community/) |
-| **Thursday** | **Configure CloudWatch Metrics & Dashboard** (5h) <br> - Create CloudWatch Custom Metrics: CPU, Memory, Disk <br> - Build CloudWatch Dashboard: RDS, ALB, EC2 metrics <br> - Configure alarms: RDS CPU > 80%, ALB latency > 1s | 19/03/2026 | 19/03/2026 | ✅ Completed | [CloudWatch Metrics](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/working_with_metrics.html)<br>[CloudWatch Dashboards](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Dashboards.html) |
-| **Friday** | **Configure Auto Scaling** (5h) <br> - Create Auto Scaling Groups: Launch template, min 1, max 3 <br> - Create Scaling Policies: CPU-based (target 70%), scale up/down <br> - Test Auto Scaling: Trigger scaling, verify behavior | 20/03/2026 | 20/03/2026 | ✅ Completed | [Auto Scaling Groups](https://docs.aws.amazon.com/autoscaling/ec2/userguide/auto-scaling-groups.html)<br>[Scaling Policies](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-scaling-target-tracking.html) |
-| **Saturday** | **Testing & Documentation** (2h) <br> - Test Load Balancer: Test traffic distribution <br> - Test Auto Scaling: Verify scaling behavior <br> - Document configuration | 21/03/2026 | 21/03/2026 | ✅ Completed | [AWS Documentation](https://docs.aws.amazon.com/) |
-| **Sunday** | **Summary & Week 3 Preparation** (2h) <br> - Review Week 2 checklist <br> - Document issues & lessons learned <br> - Prepare resources for Week 3 <br> - Update documentation | 22/03/2026 | 22/03/2026 | ✅ Completed | [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/) |
+| Day | Task | Status | References |
+| --- | --- | --- | --- |
+| **Monday** | **Learn Serverless Architecture** <br> - Research serverless architecture and benefits (cost, scalability) <br> - Compare Serverless vs Traditional architecture <br> - Learn use cases suitable for Serverless | ✅ Completed | [AWS Serverless](https://aws.amazon.com/serverless/) |
+| **Tuesday** | **Learn AWS Lambda & API Gateway** <br> - Learn AWS Lambda: functions, runtime, triggers <br> - Learn API Gateway: REST API, WebSocket, integration types <br> - Practice creating simple Lambda function | ✅ Completed | [AWS Lambda](https://docs.aws.amazon.com/lambda/)<br>[API Gateway](https://docs.aws.amazon.com/apigateway/) |
+| **Wednesday** | **Learn DynamoDB & S3** <br> - Learn DynamoDB: NoSQL, partition key, sort key, GSI <br> - Learn S3: buckets, objects, storage classes <br> - Practice CRUD operations with DynamoDB | ✅ Completed | [DynamoDB](https://docs.aws.amazon.com/dynamodb/)<br>[S3](https://docs.aws.amazon.com/s3/) |
+| **Thursday** | **Learn AWS SAM & IaC** <br> - Learn AWS SAM (Serverless Application Model) <br> - Learn Infrastructure as Code (IaC) <br> - Install AWS CLI, SAM CLI, Docker <br> - Practice "Hello World" workshop with SAM | ✅ Completed | [AWS SAM](https://docs.aws.amazon.com/serverless-application-model/) |
+| **Friday** | **Learn Next.js & UI Libraries** <br> - Learn Next.js App Router and routing system <br> - Learn shadcn/ui component library <br> - Learn Tailwind CSS utility-first framework <br> - Practice creating basic components | ✅ Completed | [Next.js](https://nextjs.org/)<br>[Shadcn/ui](https://ui.shadcn.com/)<br>[Tailwind CSS](https://tailwindcss.com/) |
+| **Sunday** | **Architecture Discussion & Event** <br> - Participate in contributing ideas for system architecture diagram <br> - Discuss tech stack and AWS services needed <br> - Participate in "AWS First Cloud AI Journey Community Day 2026" event | ✅ Completed | [AWS Architecture](https://aws.amazon.com/architecture/) |
 
-### 🎓 AWS Services Learned:
+### 🎓 Knowledge Learned:
 
-| Service | Purpose | Result |
+| Topic | Content | Result |
 |---------|---------|--------|
-| **RDS** | Relational database | ✅ MySQL instance |
-| **Load Balancer** | Load balancing | ✅ ALB + Target Groups |
-| **Auto Scaling** | Auto scaling | ✅ Scaling Groups |
-| **CloudWatch** | Monitoring | ✅ Metrics + Dashboard |
-| **EC2** | Virtual servers | ✅ Web server |
+| **Serverless** | Architecture, benefits, use cases | ✅ Understand concepts and applications |
+| **Lambda** | Functions, runtime, triggers | ✅ Know how to create and deploy functions |
+| **API Gateway** | REST API, WebSocket | ✅ Understand how to expose APIs |
+| **DynamoDB** | NoSQL, keys, GSI | ✅ Know basic schema design |
+| **S3** | Buckets, objects, storage | ✅ Know how to store files |
+| **AWS SAM** | IaC, template.yaml | ✅ Know how to deploy serverless applications |
+| **Next.js** | App Router, routing | ✅ Understand project structure |
+| **Shadcn/ui** | Component library | ✅ Know how to use components |
+| **Tailwind CSS** | Utility-first CSS | ✅ Know how to style quickly |
 
 ### Results:
 
-* **Database Deployment:**
-  * ✅ RDS MySQL instance created (db.t3.micro, multi-AZ)
-  * ✅ RDS backup configured (7 days retention)
-  * ✅ RDS security configured (Security group, parameter group)
-  * ✅ Database, user, password created
-  * ✅ RDS connection tested successfully
+* **Serverless Knowledge:**
+  * ✅ Understand serverless architecture and benefits in cost and scalability
+  * ✅ Know when to use Serverless vs Traditional architecture
+  * ✅ Understand core AWS services: Lambda, API Gateway, DynamoDB, S3
 
-* **Load Balancing & High Availability:**
-  * ✅ Application Load Balancer created
-  * ✅ Target Groups configured (HTTP:80, health check)
-  * ✅ Listener configured (Port 80 → target group)
-  * ✅ Load Balancer tested successfully
+* **AWS Lambda & API Gateway:**
+  * ✅ Know how to create Lambda functions with Python
+  * ✅ Understand runtime and triggers
+  * ✅ Know how to expose Lambda via API Gateway
+  * ✅ Practice creating simple REST API
 
-* **Team Support & Event:**
-  * ✅ Team supported fixing RDS issues
-  * ✅ Participated in AWS Community Day
-  * ✅ Lexi ideas formed from event
+* **DynamoDB & S3:**
+  * ✅ Understand NoSQL database and schema design
+  * ✅ Know partition key, sort key, and Global Secondary Index
+  * ✅ Practice CRUD operations
+  * ✅ Know how to store files on S3
 
-* **Monitoring & Observability:**
-  * ✅ CloudWatch Custom Metrics created (CPU, Memory, Disk)
-  * ✅ CloudWatch Dashboard built (RDS, ALB, EC2 metrics)
-  * ✅ Alarms configured (RDS CPU > 80%, ALB latency > 1s)
+* **AWS SAM & IaC:**
+  * ✅ Understand Infrastructure as Code and benefits
+  * ✅ Know how to define resources via template.yaml
+  * ✅ Successfully install AWS CLI, SAM CLI, Docker
+  * ✅ Practice "Hello World" workshop and deploy successfully
 
-* **Auto Scaling:**
-  * ✅ Auto Scaling Groups created (min 1, max 3)
-  * ✅ Scaling Policies configured (CPU-based, target 70%)
-  * ✅ Auto Scaling tested successfully
+* **Frontend Foundation:**
+  * ✅ Understand Next.js App Router and how routing works
+  * ✅ Know how to use shadcn/ui components
+  * ✅ Know how to style with Tailwind CSS
+  * ✅ Practice creating basic components
+
+* **System Architecture:**
+  * ✅ Participate in discussions and contribute ideas for architecture
+  * ✅ Understand how AWS services interact with each other
+  * ✅ Align tech stack for Lexi project
+
+* **Event:**
+  * ✅ Participate in "AWS First Cloud AI Journey Community Day 2026"
+  * ✅ Learn from experts about Cloud and AI
+  * ✅ Network with AWS community
 
 ### Lessons Learned:
 
-* **Lesson 1: RDS vs DynamoDB** - RDS is relational database, requires management, high cost. DynamoDB is NoSQL, auto-scaling, pay-per-request. For Lexi, DynamoDB is better choice due to auto-scaling needs. Solution: Use DynamoDB for learning data, RDS for user data. Result: Flexible database architecture, optimized cost.
+* **Lesson 1: AWS SAM Simplifies Deployment** - AWS SAM makes defining and deploying serverless applications easier. template.yaml is single source of truth.
 
-* **Lesson 2: Load Balancer & Auto Scaling** - Load Balancer distributes traffic, Auto Scaling automatically scales. Combining both creates high availability. For Lexi, API Gateway auto-scales. Solution: Use API Gateway + Lambda for backend. Result: Backend has automatic scaling capability.
+* **Lesson 2: DynamoDB Different from SQL** - DynamoDB is NoSQL, need different thinking about schema design. Partition key and sort key are very important for performance.
 
-* **Lesson 3: CloudWatch Metrics & Dashboards** - Real-time monitoring, automatic alerts. Create custom metrics to track business metrics. Solution: Create dashboard for each team (Frontend, Backend, DevOps). Result: Full system visibility.
-
-* **Lesson 4: AWS Well-Architected Framework** - 6 Pillars: Operational Excellence, Security, Reliability, Performance, Cost, Sustainability. Reliability: Multi-AZ, Auto Scaling. Performance: Load Balancer, Caching. Cost: RDS vs DynamoDB trade-off. Solution: Apply framework to Lexi design. Result: Lexi has solid architecture.
+* **Lesson 3: Next.js App Router is Powerful** - App Router in Next.js 13+ provides flexible routing and Server Components, helping optimize performance.
 
 ### Week 3 Plan:
 
-* **AWS Security:** Learn Cognito, Identity Center, KMS, Security Hub
-* **IAM Policies:** Research IAM policies, permission boundaries, geographic limits
-* **Security Hub:** Activate AWS Security Hub, setup security baseline
-* **Draft Proposal:** Continue drafting Lexi project proposal
-* **Explore Lambda:** Discover AWS Lambda, API Gateway for backend
+* Continue refining system architecture diagram and participate in building detailed drawings
+* Learn more about AWS SAM and how to apply it to deploy services in the project
+* Practice building some basic backend features following serverless model
+* Support frontend development based on Next.js and designed components
+* Learn Amazon Cognito for authentication
 
 ---
 
@@ -89,11 +111,10 @@
 
 | Criteria | Value |
 |----------|-------|
-| **Total Time** | 32 hours |
-| **Working Days** | 7 days |
-| **AWS Services** | 5 services |
-| **Activities** | 20+ activities |
-| **Feasibility** | ✅ 95% |
+| **Total Time** | ~40 hours |
+| **Working Days** | 6 days |
+| **AWS Services** | 6 services |
+| **Frontend Technologies** | 3 technologies |
 
 ---
 

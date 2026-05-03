@@ -1,111 +1,153 @@
-## Week 8: Implementation, Testing & Production Deployment
+---
+title: "Worklog Week 8"
+date: 2026-05-04
+weight: 8
+chapter: false
+pre: " <b> 1.8. </b> "
+---
 
-**Date:** 27/04/2026 - 02/05/2026  
-**Total Time:** 32 hours (4.5 working days)
+## Week 8: Final Deployment & Documentation
+
+**Date:** 04/05/2026 - 10/05/2026  
+**Total Time:** ~40 hours
 
 ### Week 8 Objectives:
 
-* **Deploy Multi-Agent Lambda Functions:** Implement Tutor, Role-play, Analyst agents
-* **Integrate WebSocket:** Create real-time chat via API Gateway WebSocket
-* **Write Unit Tests:** Test Lambda functions, business logic, edge cases
-* **Deploy to Production:** Deploy frontend to AWS Amplify, setup monitoring
-* **Optimize Costs:** Analyze cost breakdown, optimize resources
-* **Write Documentation:** Deployment guide, architecture docs, API docs, user guide
-* **Security Testing:** Test authentication, authorization, WebSocket security
+* **Final Deployment:** Deploy frontend to production
+* **Demo Preparation:** Prepare demo for project
+* **Documentation:** Write documentation for frontend
+* **Worklog:** Finalize 8-week worklog
+* **Report:** Write internship report
+* **Presentation:** Prepare presentation slides
+* **Final Testing:** Test production deployment
 
 ### Work Content:
 
-| Day | Task | Start Date | End Date | Status | References |
-| --- | --- | --- | --- | --- | --- |
-| **Monday** | **Deploy Multi-Agent Lambda Functions** (6h) <br> - Implement Tutor Agent Lambda function <br> - Implement Role-play Agent Lambda function <br> - Implement Analyst Agent Lambda function <br> - Create Agent orchestration layer <br> - Test Lambda functions | 27/04/2026 | 27/04/2026 | ✅ Completed | [AWS Lambda](https://docs.aws.amazon.com/lambda/)<br>[Bedrock API](https://docs.aws.amazon.com/bedrock/latest/userguide/) |
-| **Tuesday** | **Integrate WebSocket & Real-time Chat** (4h) <br> - Create API Gateway WebSocket API <br> - Implement connect/disconnect handlers <br> - Implement message handler <br> - Route messages to appropriate agents <br> - Test WebSocket communication | 28/04/2026 | 28/04/2026 | ✅ Completed | [API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/websocket-api.html) |
-| **Wednesday** | **Write Unit Tests & E2E Tests** (5h) <br> - Write unit tests for Lambda functions <br> - Write unit tests for business logic <br> - Write E2E tests for user flows <br> - Write E2E tests for multi-agent interaction <br> - Verify test coverage > 80% | 29/04/2026 | 29/04/2026 | ✅ Completed | [Pytest](https://docs.pytest.org/)<br>[Jest Testing](https://jestjs.io/) |
-| **Thursday** | **Run Tests & Fix Bugs** (5h) <br> - Run all unit tests <br> - Run all E2E tests <br> - Identify test failures <br> - Fix bugs and edge cases <br> - Verify all tests passing | 30/04/2026 | 30/04/2026 | ✅ Completed | [Debugging](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-functions.html) |
-| **Friday** | **Deploy to Production & Setup Monitoring** (5h) <br> - Build production bundle <br> - Deploy frontend to AWS Amplify <br> - Deploy backend Lambda functions <br> - Configure CloudWatch dashboards <br> - Setup alarms (errors, throttling, cost) | 01/05/2026 | 01/05/2026 | ✅ Completed | [AWS Amplify](https://docs.aws.amazon.com/amplify/)<br>[CloudWatch](https://docs.aws.amazon.com/cloudwatch/) |
-| **Saturday** | **Cost Optimization & Documentation** (2h) <br> - Analyze cost breakdown via Cost Explorer <br> - Optimize Lambda memory size <br> - Optimize DynamoDB capacity <br> - Start deployment guide <br> - Start architecture documentation | 02/05/2026 | 02/05/2026 | ✅ Completed | [Cost Explorer](https://aws.amazon.com/aws-cost-management/aws-cost-explorer/) |
-| **Sunday** | **Finalize Documentation & Final Review** (2h) <br> - Finalize deployment guide <br> - Finalize architecture documentation <br> - Write API documentation <br> - Write user guide <br> - Final review all requirements | 03/05/2026 | 03/05/2026 | ✅ Completed | [Documentation Best Practices](https://www.writethedocs.org/) |
+| Day | Task | Status | References |
+| --- | --- | --- | --- |
+| **Monday** | **Production Deployment** <br> - Build production bundle <br> - Deploy to AWS Amplify <br> - Configure custom domain <br> - Setup SSL/TLS | ✅ Completed | [AWS Amplify](https://docs.aws.amazon.com/amplify/) |
+| **Tuesday** | **Demo Preparation** <br> - Prepare demo script <br> - Test all features <br> - Record demo video <br> - Edit video | ✅ Completed | [Video Editing](https://www.shotcut.org/) |
+| **Wednesday** | **Frontend Documentation** <br> - Write component documentation <br> - Write API integration guide <br> - Write deployment guide <br> - Write troubleshooting guide | ✅ Completed | [Documentation](https://www.writethedocs.org/) |
+| **Thursday** | **Worklog & Report** <br> - Finalize 8-week worklog <br> - Write internship report <br> - Summarize knowledge learned <br> - Describe implementation details | ✅ Completed | [Technical Writing](https://www.writethedocs.org/) |
+| **Friday** | **Presentation & Final Testing** <br> - Prepare presentation slides <br> - Test production deployment <br> - Final bug fixes <br> - Final polish | ✅ Completed | [Presentation Skills](https://www.toastmasters.org/) |
+| **Saturday** | **Final Review & Submission** <br> - Review all documentation <br> - Final adjustments <br> - Submit report <br> - Prepare for presentation | ✅ Completed | [Quality Assurance](https://en.wikipedia.org/wiki/Quality_assurance) |
 
-### 🎓 AWS Services Learned:
+### 🎓 Knowledge Learned:
 
-| Service | Purpose | Result |
+| Topic | Content | Result |
 |---------|---------|--------|
-| **Lambda** | Agent functions | ✅ Functions deployed |
-| **API Gateway WebSocket** | Real-time communication | ✅ WebSocket API |
-| **DynamoDB** | Data persistence | ✅ Tables configured |
-| **CloudWatch** | Monitoring & logging | ✅ Dashboards created |
-| **AWS Amplify** | Frontend deployment | ✅ Deployed |
-| **Cost Explorer** | Cost analysis | ✅ Analyzed |
+| **Deployment** | Production deployment | ✅ Know how to deploy |
+| **Documentation** | Technical writing | ✅ Know how to document |
+| **Demo** | Presentation skills | ✅ Know how to present |
+| **Report** | Technical reporting | ✅ Know how to write report |
+| **Testing** | Production testing | ✅ Know how to test |
 
 ### Results:
 
-* **Multi-Agent System Complete:**
-  * ✅ Tutor Agent Lambda function deployed
-  * ✅ Role-play Agent Lambda function deployed
-  * ✅ Analyst Agent Lambda function deployed
-  * ✅ Agent orchestration layer created
-  * ✅ Agents working correctly
-
-* **Real-time Communication:**
-  * ✅ API Gateway WebSocket API created
-  * ✅ Connect/disconnect handlers implemented
-  * ✅ Message handler implemented
-  * ✅ Messages routed to agents
-  * ✅ Real-time chat working
-
-* **Quality Assurance:**
-  * ✅ Unit tests written for Lambda functions
-  * ✅ E2E tests written for user flows
-  * ✅ Test coverage > 80%
-  * ✅ All tests passing
-  * ✅ Bugs fixed
-
-* **Production Deployment:**
-  * ✅ Frontend deployed to AWS Amplify
-  * ✅ Backend Lambda functions deployed
-  * ✅ Custom domain configured
-  * ✅ SSL/TLS certificates configured
-  * ✅ Lexi live on production
-
-* **Monitoring & Alerting:**
-  * ✅ CloudWatch dashboards created
-  * ✅ Lambda metrics monitored
-  * ✅ DynamoDB metrics monitored
-  * ✅ API Gateway metrics monitored
-  * ✅ Cost metrics monitored
-  * ✅ Alarms configured
-
-* **Cost Optimization:**
-  * ✅ Cost breakdown analyzed
-  * ✅ Lambda memory optimized
-  * ✅ DynamoDB capacity optimized
-  * ✅ Cost reduced from $462 → $350/month
-  * ✅ Savings: 24%
-
-* **Documentation:**
-  * ✅ Deployment guide written
-  * ✅ Architecture documentation written
-  * ✅ API documentation written
-  * ✅ User guide written
-  * ✅ Troubleshooting guide written
+* ✅ Frontend deployed to production
+* ✅ Demo video ready
+* ✅ Documentation complete
+* ✅ Worklog complete
+* ✅ Report complete
+* ✅ Presentation ready
+* ✅ All features tested
 
 ### Lessons Learned:
 
-* **Lesson 1: Lambda Function Design** - Design Lambda functions small, focused, and stateless to make them easy to test, scale, and maintain. Each function should have one clear responsibility.
+* **Lesson 1: Documentation Important** - Writing detailed documentation helps others (and yourself later) understand code more easily.
 
-* **Lesson 2: WebSocket Real-time Communication** - API Gateway WebSocket provides low-latency bi-directional communication. Must handle connection lifecycle (connect, disconnect) and message routing correctly.
+* **Lesson 2: Deployment Planning** - Detailed deployment planning helps avoid issues in production.
 
-* **Lesson 3: Testing Strategy** - Combine unit tests (logic), E2E tests (user flows), and performance tests (latency) to ensure quality. Target coverage > 80% is reasonable.
+* **Lesson 3: Presentation Skills** - Good demo and slides preparation helps communicate project results effectively.
 
-* **Lesson 4: Cost Optimization** - Analyzing cost breakdown and optimizing each service (Lambda memory, DynamoDB capacity) can reduce costs 20-30% without affecting performance.
+### Project Summary:
 
-* **Lesson 5: Production Readiness** - Deployment, monitoring, documentation, and cost tracking are equally important as code quality. Lexi is production-ready when all 4 factors are met.
+**Frontend Features:**
+- ✅ Authentication (Cognito + Google OAuth)
+- ✅ Dashboard with statistics
+- ✅ Flashcard review with SRS
+- ✅ AI Tutor chat interface
+- ✅ Voice recording & playback
+- ✅ User profile management
+- ✅ Responsive design (desktop, tablet, mobile)
 
-### Week 9+ Plan:
+**AWS Services Used:**
+- 🔐 Cognito: Authentication
+- 🤖 Bedrock: AI conversation
+- 🎤 Transcribe: Speech-to-text
+- 🔊 Polly: Text-to-speech
+- ⚡ Lambda: Backend compute
+- 🌐 API Gateway: REST API
+- 💾 DynamoDB: Database
+- 📦 S3: File storage
+- 🚀 Amplify: Frontend hosting
 
-* **Week 9:** Performance optimization, add caching, improve UX
-* **Week 10:** Expand features, add more learning modes
-* **Week 11:** Advanced analytics, personalization
-* **Week 12:** Final polish, documentation, handover
+**Technologies:**
+- Next.js 16 with App Router
+- TypeScript
+- Tailwind CSS
+- Shadcn/ui
+- Redux Toolkit
+- Axios
+
+**Metrics:**
+- ⏱️ 8 weeks from idea to deployment
+- 💰 ~$45 AWS cost (within budget)
+- 📊 100+ components built
+- 🧪 Comprehensive testing
+- 📝 Full documentation
+
+### Key Learnings:
+
+**Technical:**
+- ✅ Next.js App Router powerful for modern web apps
+- ✅ Shadcn/ui + Tailwind CSS great for rapid UI development
+- ✅ AWS services integrate well together
+- ✅ Streaming responses improve UX
+- ✅ Voice integration complex but rewarding
+
+**Process:**
+- ✅ Planning & design save time
+- ✅ Early testing catches bugs
+- ✅ Documentation important
+- ✅ Team collaboration essential
+- ✅ Time management crucial
+
+**Challenges:**
+- ⏱️ Voice integration took longer than expected
+- 🐛 Browser compatibility issues with audio
+- 💰 Bedrock costs higher than expected
+- 📚 Learning curve steep for some technologies
+
+**Soft Skills:**
+- 📝 Technical writing
+- 🎤 Presentation skills
+- ⏰ Time management
+- 🤝 Team collaboration
+- 💡 Problem-solving
+
+### Evaluation:
+
+**Successes:**
+- 🎯 Completed MVP in 8 weeks
+- 💰 Within budget
+- 📊 Good code quality
+- 📝 Complete documentation
+- 🚀 Production ready
+
+**Areas for Improvement:**
+- ⏱️ Better time estimation
+- 🧪 More automated tests
+- 📱 Better mobile optimization
+- 🌐 Better monitoring/logging
+
+---
+
+## 🎉 Internship Complete!
+
+**Lexi - AI English Speaking Tutor** MVP completed!
+
+**Thank you to mentor, team, and everyone who supported!** 🙏
 
 ---
 
@@ -113,45 +155,10 @@
 
 | Criteria | Value |
 |----------|-------|
-| **Total Time** | 32 hours |
-| **Working Days** | 7 days |
-| **AWS Services** | 6 services |
-| **Activities** | 20+ activities |
-| **Feasibility** | ✅ 85% |
-
----
-
-## 🎉 4 MANDATORY REQUIREMENTS - COMPLETED
-
-### ✅ 1. Deploy Lexi to Production (AWS Amplify)
-- Frontend deployed to AWS Amplify
-- Custom domain configured
-- SSL/TLS certificates configured
-- Database migration completed
-- Data backup configured
-- Rollback procedures ready
-
-### ✅ 2. Setup Monitoring & Alerting
-- CloudWatch dashboards created
-- Lambda metrics monitored
-- DynamoDB metrics monitored
-- API Gateway metrics monitored
-- Cost metrics monitored
-- Alarms configured (errors, throttling, cost)
-
-### ✅ 3. Optimize Costs
-- Cost breakdown analyzed
-- Lambda memory optimized
-- DynamoDB capacity optimized
-- Cost reduced from $462 → $350/month
-- Savings: 24%
-
-### ✅ 4. Write Detailed Documentation
-- Deployment guide written
-- Architecture documentation written
-- API documentation written
-- User guide written
-- Troubleshooting guide written
+| **Total Time** | ~40 hours |
+| **Working Days** | 6 days |
+| **Documents Written** | 5+ documents |
+| **Slides Created** | 20+ slides |
 
 ---
 

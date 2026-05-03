@@ -1,87 +1,109 @@
-## Tuần 2: Hạ tầng cốt lõi
+---
+title: "Worklog Tuần 2"
+date: 2026-03-23
+weight: 2
+chapter: false
+pre: " <b> 1.2. </b> "
+---
 
-**Ngày:** 16/03/2026 - 22/03/2026  
-**Tổng thời gian:** 32 giờ (4.5 ngày làm việc)
+## Tuần 2: Serverless & Frontend Foundation
+
+**Ngày:** 23/03/2026 - 28/03/2026  
+**Tổng thời gian:** ~40 giờ
 
 ### Mục tiêu Tuần 2:
 
-* **Triển khai Database:** Tạo RDS MySQL instance, cấu hình backup, thiết lập security
-* **Cân bằng tải:** Tạo Application Load Balancer, cấu hình target groups, listener
-* **Hỗ trợ nhóm:** Giúp team fix lỗi kết nối RDS, debug issues
-* **Tham gia sự kiện:** AWS Community Day để cập nhật tính năng mới, hình thành ý tưởng Lexi
-* **Giám sát nâng cao:** Tạo CloudWatch custom metrics, xây dựng dashboard
-* **Auto Scaling:** Cấu hình Auto Scaling Groups, scaling policies
-* **Phác thảo Proposal:** Bắt đầu phác thảo proposal cho dự án Lexi
+* **Tìm hiểu Serverless:** Nghiên cứu chi tiết về kiến trúc Serverless và lợi ích
+* **AWS Services:** Học Lambda, API Gateway, S3, DynamoDB
+* **AWS SAM:** Nghiên cứu và thực hành AWS SAM để deploy ứng dụng
+* **IaC:** Tìm hiểu Infrastructure as Code và cách định nghĩa tài nguyên qua template.yaml
+* **Môi trường phát triển:** Cài đặt AWS CLI, SAM CLI, Docker
+* **Workshop:** Thực hành "Hello World" với SAM
+* **Frontend:** Học Next.js (App Router) và routing system
+* **UI Libraries:** Tìm hiểu shadcn/ui và Tailwind CSS
+* **Kiến trúc:** Tham gia đóng góp ý tưởng cho sơ đồ kiến trúc hệ thống
 
 ### Nội dung công việc:
 
-| Thứ | Công việc | Ngày Bắt Đầu | Ngày Hoàn Thành | Trạng thái | Tài Liệu Tham Khảo |
-| --- | --- | --- | --- | --- | --- |
-| **Thứ 2** | **Triển khai RDS Database** (6h) <br> - Tạo RDS instance: MySQL 8.0, db.t3.micro, multi-AZ <br> - Cấu hình RDS backup: 7 days retention, backup window <br> - Cấu hình RDS security: Security group, parameter group <br> - Tạo database, user, password <br> - Kiểm thử kết nối: MySQL client, test connection | 16/03/2026 | 16/03/2026 | ✅ Hoàn thành | [Amazon RDS](https://docs.aws.amazon.com/rds/)<br>[RDS Best Practices](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_BestPractices.html) |
-| **Thứ 3** | **Tạo Application Load Balancer** (4h) <br> - Tạo ALB: public subnets <br> - Cấu hình target groups: HTTP:80, health check <br> - Cấu hình listener: Port 80 → target group <br> - Kiểm thử ALB: Test load balancing | 17/03/2026 | 17/03/2026 | ✅ Hoàn thành | [Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/)<br>[Target Groups](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-target-groups.html) |
-| **Thứ 4** | **Hỗ trợ team & Tham gia sự kiện** (5h) <br> - Hỗ trợ team fix lỗi RDS: Debug connection issues <br> - Tham gia AWS Community Day: Networking, ý tưởng Lexi <br> - Ghi chép ý tưởng từ sự kiện | 18/03/2026 | 18/03/2026 | ✅ Hoàn thành | [AWS Community](https://aws.amazon.com/developer/community/) |
-| **Thứ 5** | **Cấu hình CloudWatch Metrics & Dashboard** (5h) <br> - Tạo CloudWatch Custom Metrics: CPU, Memory, Disk <br> - Xây dựng CloudWatch Dashboard: RDS, ALB, EC2 metrics <br> - Cấu hình alarms: RDS CPU > 80%, ALB latency > 1s | 19/03/2026 | 19/03/2026 | ✅ Hoàn thành | [CloudWatch Metrics](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/working_with_metrics.html)<br>[CloudWatch Dashboards](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Dashboards.html) |
-| **Thứ 6** | **Cấu hình Auto Scaling** (5h) <br> - Tạo Auto Scaling Groups: Launch template, min 1, max 3 <br> - Tạo Scaling Policies: CPU-based (target 70%), scale up/down <br> - Kiểm thử Auto Scaling: Trigger scaling, verify behavior | 20/03/2026 | 20/03/2026 | ✅ Hoàn thành | [Auto Scaling Groups](https://docs.aws.amazon.com/autoscaling/ec2/userguide/auto-scaling-groups.html)<br>[Scaling Policies](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-scaling-target-tracking.html) |
-| **Thứ 7** | **Kiểm thử & Tài liệu** (2h) <br> - Kiểm thử Load Balancer: Test traffic distribution <br> - Kiểm thử Auto Scaling: Verify scaling behavior <br> - Tài liệu hóa cấu hình | 21/03/2026 | 21/03/2026 | ✅ Hoàn thành | [AWS Documentation](https://docs.aws.amazon.com/) |
-| **Chủ nhật** | **Tổng kết & Chuẩn bị Tuần 3** (2h) <br> - Review checklist Tuần 2 <br> - Ghi chép issues & lessons learned <br> - Chuẩn bị resources cho Tuần 3 <br> - Cập nhật documentation | 22/03/2026 | 22/03/2026 | ✅ Hoàn thành | [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/) |
+| Ngày | Công việc | Trạng thái | Tài Liệu Tham Khảo |
+| --- | --- | --- | --- |
+| **Thứ 2** | **Tìm hiểu Serverless Architecture** <br> - Nghiên cứu kiến trúc Serverless và lợi ích (chi phí, khả năng mở rộng) <br> - So sánh Serverless vs Traditional architecture <br> - Tìm hiểu các use cases phù hợp với Serverless | ✅ Hoàn thành | [AWS Serverless](https://aws.amazon.com/serverless/) |
+| **Thứ 3** | **Học AWS Lambda & API Gateway** <br> - Tìm hiểu AWS Lambda: functions, runtime, triggers <br> - Tìm hiểu API Gateway: REST API, WebSocket, integration types <br> - Thực hành tạo Lambda function đơn giản | ✅ Hoàn thành | [AWS Lambda](https://docs.aws.amazon.com/lambda/)<br>[API Gateway](https://docs.aws.amazon.com/apigateway/) |
+| **Thứ 4** | **Học DynamoDB & S3** <br> - Tìm hiểu DynamoDB: NoSQL, partition key, sort key, GSI <br> - Tìm hiểu S3: buckets, objects, storage classes <br> - Thực hành CRUD operations với DynamoDB | ✅ Hoàn thành | [DynamoDB](https://docs.aws.amazon.com/dynamodb/)<br>[S3](https://docs.aws.amazon.com/s3/) |
+| **Thứ 5** | **Học AWS SAM & IaC** <br> - Tìm hiểu AWS SAM (Serverless Application Model) <br> - Tìm hiểu Infrastructure as Code (IaC) <br> - Cài đặt AWS CLI, SAM CLI, Docker <br> - Thực hành workshop "Hello World" với SAM | ✅ Hoàn thành | [AWS SAM](https://docs.aws.amazon.com/serverless-application-model/) |
+| **Thứ 6** | **Học Next.js & UI Libraries** <br> - Tìm hiểu Next.js App Router và routing system <br> - Tìm hiểu shadcn/ui component library <br> - Tìm hiểu Tailwind CSS utility-first framework <br> - Thực hành tạo components cơ bản | ✅ Hoàn thành | [Next.js](https://nextjs.org/)<br>[Shadcn/ui](https://ui.shadcn.com/)<br>[Tailwind CSS](https://tailwindcss.com/) |
+| **Chủ nhật** | **Thảo luận kiến trúc & Sự kiện** <br> - Tham gia đóng góp ý tưởng cho sơ đồ kiến trúc hệ thống <br> - Thảo luận về tech stack và AWS services cần dùng <br> - Tham gia sự kiện "AWS First Cloud AI Journey Community Day 2026" | ✅ Hoàn thành | [AWS Architecture](https://aws.amazon.com/architecture/) |
 
-### 🎓 AWS Services được học:
+### 🎓 Kiến thức đã học:
 
-| Service | Mục đích | Kết quả |
+| Chủ đề | Nội dung | Kết quả |
 |---------|---------|--------|
-| **RDS** | Cơ sở dữ liệu quan hệ | ✅ MySQL instance |
-| **Load Balancer** | Cân bằng tải | ✅ ALB + Target Groups |
-| **Auto Scaling** | Tự động mở rộng | ✅ Scaling Groups |
-| **CloudWatch** | Giám sát | ✅ Metrics + Dashboard |
-| **EC2** | Máy chủ ảo | ✅ Web server |
+| **Serverless** | Kiến trúc, lợi ích, use cases | ✅ Hiểu rõ khái niệm và ứng dụng |
+| **Lambda** | Functions, runtime, triggers | ✅ Biết cách tạo và deploy functions |
+| **API Gateway** | REST API, WebSocket | ✅ Hiểu cách expose APIs |
+| **DynamoDB** | NoSQL, keys, GSI | ✅ Biết thiết kế schema cơ bản |
+| **S3** | Buckets, objects, storage | ✅ Biết lưu trữ files |
+| **AWS SAM** | IaC, template.yaml | ✅ Biết deploy ứng dụng serverless |
+| **Next.js** | App Router, routing | ✅ Hiểu cấu trúc project |
+| **Shadcn/ui** | Component library | ✅ Biết sử dụng components |
+| **Tailwind CSS** | Utility-first CSS | ✅ Biết styling nhanh |
 
 ### Kết quả:
 
-* **Triển khai Database:**
-  * ✅ RDS MySQL instance được tạo (db.t3.micro, multi-AZ)
-  * ✅ RDS backup được cấu hình (7 days retention)
-  * ✅ RDS security được cấu hình (Security group, parameter group)
-  * ✅ Database, user, password được tạo
-  * ✅ Kết nối RDS được kiểm thử thành công
+* **Kiến thức Serverless:**
+  * ✅ Hiểu rõ kiến trúc Serverless và lợi ích về chi phí, khả năng mở rộng
+  * ✅ Biết khi nào nên dùng Serverless vs Traditional architecture
+  * ✅ Hiểu các AWS services cốt lõi: Lambda, API Gateway, DynamoDB, S3
 
-* **Load Balancing & High Availability:**
-  * ✅ Application Load Balancer được tạo
-  * ✅ Target Groups được cấu hình (HTTP:80, health check)
-  * ✅ Listener được cấu hình (Port 80 → target group)
-  * ✅ Load Balancer được kiểm thử thành công
+* **AWS Lambda & API Gateway:**
+  * ✅ Biết cách tạo Lambda functions với Python
+  * ✅ Hiểu các runtime và triggers
+  * ✅ Biết cách expose Lambda qua API Gateway
+  * ✅ Thực hành tạo REST API đơn giản
 
-* **Hỗ trợ nhóm & Sự kiện:**
-  * ✅ Team được hỗ trợ fix lỗi RDS
-  * ✅ Tham gia AWS Community Day
-  * ✅ Ý tưởng Lexi được hình thành từ sự kiện
+* **DynamoDB & S3:**
+  * ✅ Hiểu NoSQL database và cách thiết kế schema
+  * ✅ Biết partition key, sort key, và Global Secondary Index
+  * ✅ Thực hành CRUD operations
+  * ✅ Biết cách lưu trữ files trên S3
 
-* **Giám sát & Monitoring:**
-  * ✅ CloudWatch Custom Metrics được tạo (CPU, Memory, Disk)
-  * ✅ CloudWatch Dashboard được xây dựng (RDS, ALB, EC2 metrics)
-  * ✅ Alarms được cấu hình (RDS CPU > 80%, ALB latency > 1s)
+* **AWS SAM & IaC:**
+  * ✅ Hiểu Infrastructure as Code và lợi ích
+  * ✅ Biết cách định nghĩa tài nguyên qua template.yaml
+  * ✅ Cài đặt thành công AWS CLI, SAM CLI, Docker
+  * ✅ Thực hành workshop "Hello World" và deploy thành công
 
-* **Auto Scaling:**
-  * ✅ Auto Scaling Groups được tạo (min 1, max 3)
-  * ✅ Scaling Policies được cấu hình (CPU-based, target 70%)
-  * ✅ Auto Scaling được kiểm thử thành công
+* **Frontend Foundation:**
+  * ✅ Hiểu Next.js App Router và cách routing hoạt động
+  * ✅ Biết cách sử dụng shadcn/ui components
+  * ✅ Biết styling với Tailwind CSS
+  * ✅ Thực hành tạo components cơ bản
+
+* **Kiến trúc hệ thống:**
+  * ✅ Tham gia thảo luận và đóng góp ý tưởng cho kiến trúc
+  * ✅ Hiểu cách các AWS services tương tác với nhau
+  * ✅ Thống nhất tech stack cho dự án Lexi
+
+* **Sự kiện:**
+  * ✅ Tham gia "AWS First Cloud AI Journey Community Day 2026"
+  * ✅ Học hỏi từ các chuyên gia về Cloud và AI
+  * ✅ Networking với cộng đồng AWS
 
 ### Bài học:
 
-* **Bài học 1: RDS vs DynamoDB** - RDS là relational database, cần quản lý, chi phí cao. DynamoDB là NoSQL, auto-scaling, pay-per-request. Cho Lexi, DynamoDB là lựa chọn tốt hơn vì cần auto-scaling. Giải pháp: Sử dụng DynamoDB cho dữ liệu học tập, RDS cho dữ liệu người dùng. Kết quả: Kiến trúc database linh hoạt, chi phí tối ưu.
+* **Bài học 1: AWS SAM đơn giản hóa deployment** - AWS SAM giúp định nghĩa và deploy ứng dụng serverless dễ dàng hơn. Template.yaml là single source of truth.
 
-* **Bài học 2: Load Balancer & Auto Scaling** - Load Balancer phân tán traffic, Auto Scaling tự động mở rộng. Kết hợp hai dịch vụ này tạo high availability. Cho Lexi, API Gateway tự động scaling. Giải pháp: Sử dụng API Gateway + Lambda cho backend. Kết quả: Backend có khả năng mở rộng tự động.
+* **Bài học 2: DynamoDB khác với SQL** - DynamoDB là NoSQL, cần suy nghĩ khác về schema design. Partition key và sort key rất quan trọng cho performance.
 
-* **Bài học 3: CloudWatch Metrics & Dashboards** - Giám sát thực tế, cảnh báo tự động. Tạo custom metrics để theo dõi business metrics. Giải pháp: Tạo dashboard cho từng team (Frontend, Backend, DevOps). Kết quả: Visibility toàn bộ hệ thống.
-
-* **Bài học 4: AWS Well-Architected Framework** - 6 Trụ cột: Operational Excellence, Security, Reliability, Performance, Cost, Sustainability. Reliability: Multi-AZ, Auto Scaling. Performance: Load Balancer, Caching. Cost: RDS vs DynamoDB trade-off. Giải pháp: Áp dụng framework vào thiết kế Lexi. Kết quả: Lexi có kiến trúc vững chắc.
+* **Bài học 3: Next.js App Router mạnh mẽ** - App Router của Next.js 13+ cung cấp routing linh hoạt và Server Components, giúp tối ưu performance.
 
 ### Kế hoạch Tuần 3:
 
-* **Bảo mật AWS:** Tìm hiểu Cognito, Identity Center, KMS, Security Hub
-* **IAM Policies:** Nghiên cứu IAM policies, ranh giới quyền hạn, giới hạn địa lý
-* **Security Hub:** Kích hoạt AWS Security Hub, thiết lập đường cơ sở bảo mật
-* **Phác thảo Proposal:** Tiếp tục phác thảo proposal cho dự án Lexi
-* **Tìm hiểu Lambda:** Khám phá AWS Lambda, API Gateway cho backend
+* Tiếp tục hoàn thiện sơ đồ kiến trúc hệ thống và tham gia xây dựng bản vẽ chi tiết
+* Tìm hiểu sâu hơn về AWS SAM và cách áp dụng vào triển khai các service trong dự án
+* Thực hành xây dựng một số chức năng backend cơ bản theo mô hình serverless
+* Hỗ trợ phát triển giao diện frontend dựa trên Next.js và các component đã thiết kế
+* Tìm hiểu Amazon Cognito cho authentication
 
 ---
 
@@ -89,11 +111,10 @@
 
 | Tiêu chí | Giá trị |
 |----------|--------|
-| **Tổng thời gian** | 32 giờ |
-| **Số ngày làm việc** | 7 ngày |
-| **Số AWS services** | 5 services |
-| **Số hoạt động** | 20+ hoạt động |
-| **Khả thi** | ✅ 95% |
+| **Tổng thời gian** | ~40 giờ |
+| **Số ngày làm việc** | 6 ngày |
+| **Số dịch vụ AWS học** | 6 dịch vụ |
+| **Số công nghệ học** | 3 công nghệ frontend |
 
 ---
 

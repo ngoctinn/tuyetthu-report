@@ -1,6 +1,7 @@
 baseURL = "https://workshop-sample.fcjuni.com/"
-relativeURLs = false
-canonifyURLs = false
+relativeURLs = true
+canonifyURLs = true
+publishDir = "public"
 defaultContentLanguage = "en"
 
 # Change the default theme to be use when building the site with Hugo
@@ -20,6 +21,8 @@ home = [ "HTML", "RSS", "JSON"]
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false
+  # Enable Mermaid diagrams
+  mermaid = true
   
 [Languages]
 [Languages.en]

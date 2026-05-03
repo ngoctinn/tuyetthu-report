@@ -2,6 +2,7 @@
   id="sidebar"
   class="{{if $.Site.Params.showVisitedLinks }}showVisitedLinks{{end}}"
 >
+  <!-- CUSTOM MENU LAYOUT LOADED -->
   {{ $currentNode := . }} {{ $showvisitedlinks := .Site.Params.showVisitedLinks
   }}
   <div id="header-wrapper">
@@ -10,6 +11,14 @@
   </div>
 
   <div class="highlightable">
+    <!-- DEBUG START -->
+    <div style="display:none" id="debug-sections">
+      Total sections: {{ len .Site.Home.Sections }}
+      {{ range .Site.Home.Sections.ByWeight }}
+        | {{ .Title }} ({{ .Weight }})
+      {{ end }}
+    </div>
+    <!-- DEBUG END -->
     <ul class="topics">
       {{if eq .Site.Params.ordersectionsby "title"}} {{range
       .Site.Home.Sections.ByTitle}} {{ template "section-tree-nav" dict "sect" .
@@ -35,11 +44,11 @@
         {{end}}
       </ul>
     </section>
-    {{end}} {{ if or (gt (len .Site.Languages) 1) $showvisitedlinks }}
+    {{end}} {{ if or hugo.IsMultilingual $showvisitedlinks }}
     <section id="prefooter">
       <hr />
       <ul>
-        {{ if and (gt (len .Site.Languages) 1) (not
+        {{ if and hugo.IsMultilingual (not
         .Site.Params.DisableLanguageSwitchingButton)}}
         <li>
           <a class="padding">
@@ -106,16 +115,16 @@
 {{ define "section-tree-nav" }} {{ $showvisitedlinks := .showvisitedlinks }} {{
 $currentNode := .currentnode }} {{ $currentFileUniqueID := "" }} {{ with
 $currentNode.File }}{{ $currentFileUniqueID = .UniqueID }}{{ end }} {{with
-.sect}} {{if and .IsSection (or (not .Params.hidden) $.showhidden)}} {{safeHTML
+.sect}} 
+{{/* MODIFIED: Always render sections, check hidden status only */}}
+{{if or (not .Params.hidden) $.showhidden}} {{safeHTML
 .Params.head}}
-{{ $fileUniqueID := "" }}{{ with .File }}{{ $fileUniqueID = .UniqueID }}{{ end }}
 <li
   data-nav-id="{{.RelPermalink}}"
   title="{{.Title}}"
-  class="dd-item 
+  class="dd-item
         {{if .IsAncestor $currentNode }}parent{{end}}
-        {{if eq $fileUniqueID $currentFileUniqueID}}active{{end}}
-        {{if .Params.alwaysopen}}parent{{end}}
+        {{if and .File (eq .File.UniqueID $currentFileUniqueID)}}active{{end}}
         "
 >
   <a href="{{.RelPermalink}}">
@@ -124,8 +133,8 @@ $currentNode.File }}{{ $currentFileUniqueID = .UniqueID }}{{ end }} {{with
     <i class="fas fa-check read-icon"></i>
     {{ end }}
   </a>
-  {{ $numberOfPages := (add (len .Pages) (len .Sections)) }} {{ if ne
-  $numberOfPages 0 }}
+  {{ $numberOfPages := (add (len .Pages) (len .Sections)) }}
+  {{ if gt $numberOfPages 0 }}
   <ul>
     {{ $currentNode.Scratch.Set "pages" .Pages }} {{ if .Sections}} {{
     $currentNode.Scratch.Set "pages" (.Pages | union .Sections) }} {{end}} {{
@@ -140,19 +149,4 @@ $currentNode.File }}{{ $currentFileUniqueID = .UniqueID }}{{ end }} {{with
   </ul>
   {{ end }}
 </li>
-{{else}} {{ if not .Params.Hidden }}
-{{ $fileUniqueID := "" }}{{ with .File }}{{ $fileUniqueID = .UniqueID }}{{ end }}
-<li
-  data-nav-id="{{.RelPermalink}}"
-  title="{{.Title}}"
-  class="dd-item {{if eq $fileUniqueID $currentFileUniqueID}}active{{end}}"
->
-  <a href="{{ .RelPermalink}}">
-    {{safeHTML .Params.Pre}}{{or .Params.menuTitle .LinkTitle .Title}}{{safeHTML
-    .Params.Post}} {{ if $showvisitedlinks}}<i
-      class="fas fa-check read-icon"
-    ></i
-    >{{end}}
-  </a>
-</li>
-{{ end }} {{end}} {{ end }} {{ end }}
+{{ end }} {{ end }} {{ end }}

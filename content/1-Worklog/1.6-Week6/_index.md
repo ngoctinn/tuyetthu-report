@@ -1,90 +1,67 @@
-## Week 6: Frontend Foundation & AI Integration
+---
+title: "Worklog Week 6"
+date: 2026-04-20
+weight: 6
+chapter: false
+pre: " <b> 1.6. </b> "
+---
 
-**Date:** 13/04/2026 - 19/04/2026  
-**Total Time:** 32 hours (4.5 working days)
+## Week 6: Voice Integration & Flashcard Refinement
+
+**Date:** 20/04/2026 - 26/04/2026  
+**Total Time:** ~32 hours (Monday, Tuesday, Thursday, Friday)
 
 ### Week 6 Objectives:
 
-* **Initialize Frontend:** Initialize Next.js project, configure TypeScript, setup route groups
-* **Integrate AI Services:** Integrate Transcribe (speech-to-text), Polly (text-to-speech)
-* **Configure Environment:** Update environment variables, API URL, Cognito config
-* **Build UI Shell:** Create Layout, Navigation, Dashboard components
-* **State Management:** Setup Zustand/Redux, create Vocabulary & Flashcard state
-* **Create Components:** Create Dashboard, Vocabulary, Flashcard components
-* **Testing:** Test Transcribe + Polly, state management
+* **Voice Recording:** Implement audio recording UI
+* **Transcribe Integration:** Integrate Transcribe for speech-to-text
+* **Polly Integration:** Integrate Polly for text-to-speech
+* **Voice Flow:** Implement end-to-end voice conversation
+* **Flashcard Refinement:** Finalize flashcard review UI
+* **Testing:** Test voice flow, responsive design
+* **Support Backend:** Participate in discussions about voice integration
 
 ### Work Content:
 
-| Day | Task | Start Date | End Date | Status | References |
-| --- | --- | --- | --- | --- | --- |
-| **Monday** | **Initialize Next.js & Configure TypeScript** (6h) <br> - Initialize Next.js project with TypeScript <br> - Configure ESLint, Prettier, development tools <br> - Setup environment variables for AWS services <br> - Configure route groups structure | 13/04/2026 | 13/04/2026 | ✅ Completed | [Next.js](https://nextjs.org/)<br>[TypeScript](https://www.typescriptlang.org/) |
-| **Tuesday** | **Integrate AWS Transcribe** (4h) <br> - Setup AWS SDK configuration <br> - Create Transcribe service wrapper <br> - Build audio upload and transcription UI component <br> - Test speech-to-text functionality | 14/04/2026 | 14/04/2026 | ✅ Completed | [AWS Transcribe](https://docs.aws.amazon.com/transcribe/)<br>[AWS SDK](https://docs.aws.amazon.com/sdk-for-javascript/) |
-| **Wednesday** | **Integrate AWS Polly** (5h) <br> - Implement text-to-speech service <br> - Create audio player component <br> - Add voice selection and speed controls <br> - Test text-to-speech functionality | 15/04/2026 | 15/04/2026 | ✅ Completed | [AWS Polly](https://docs.aws.amazon.com/polly/)<br>[Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) |
-| **Thursday** | **Build UI Shell & Components** (5h) <br> - Design and build main layout component <br> - Create navigation bar and sidebar <br> - Implement responsive design with Tailwind CSS <br> - Build reusable component library | 16/04/2026 | 16/04/2026 | ✅ Completed | [Tailwind CSS](https://tailwindcss.com/)<br>[React Components](https://react.dev/) |
-| **Friday** | **Setup State Management** (5h) <br> - Configure Redux store or Context API <br> - Create slices for user, transcription, audio states <br> - Implement state persistence <br> - Create custom hooks for state access | 17/04/2026 | 17/04/2026 | ✅ Completed | [Redux Toolkit](https://redux-toolkit.js.org/)<br>[React Context](https://react.dev/reference/react/useContext) |
-| **Saturday** | **Create Dashboard & Feature Components** (2h) <br> - Create Dashboard layout and components <br> - Build Vocabulary list and management components <br> - Build Flashcard display and review components | 18/04/2026 | 18/04/2026 | ✅ Completed | [React Patterns](https://react.dev/learn) |
-| **Sunday** | **Testing & Documentation** (2h) <br> - Test Transcribe + Polly integration <br> - Test state management flow <br> - Document component structure <br> - Prepare for Week 7 | 19/04/2026 | 19/04/2026 | ✅ Completed | [Jest Testing](https://jestjs.io/)<br>[React Testing](https://testing-library.com/) |
+| Day | Task | Status | References |
+| --- | --- | --- | --- |
+| **Monday** | **Audio Recording UI & Transcribe** <br> - Implement MediaRecorder API <br> - Create recording controls (start/stop/preview) <br> - Audio visualization (waveform) <br> - Create Transcribe service wrapper <br> - Implement streaming transcription <br> - Real-time transcription display | ✅ Completed | [MediaRecorder API](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder)<br>[AWS Transcribe](https://docs.aws.amazon.com/transcribe/) |
+| **Tuesday** | **Polly Integration & Voice Flow** <br> - Create Polly service wrapper <br> - Implement text-to-speech <br> - Audio playback controls <br> - Voice selection UI <br> - Connect recording → transcription → AI → TTS <br> - Error handling | ✅ Completed | [AWS Polly](https://docs.aws.amazon.com/polly/)<br>[Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) |
+| **Thursday** | **Flashcard Refinement & Optimization** <br> - Finalize flashcard review UI <br> - Add animations, transitions <br> - Mobile optimization <br> - Performance tuning <br> - Participate in voice integration discussions with backend | ✅ Completed | [React Animations](https://www.framer.com/motion/) |
+| **Friday** | **Testing & Cross-browser** <br> - Test voice flow end-to-end <br> - Test Chrome, Safari, Firefox <br> - Test mobile responsiveness <br> - Fix bugs discovered <br> - Take notes on Transcribe/Polly knowledge | ✅ Completed | [Cross-browser Testing](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing) |
 
-### 🎓 AWS Services Learned:
+### 🎓 Knowledge Learned:
 
-| Service | Purpose | Result |
+| Topic | Content | Result |
 |---------|---------|--------|
-| **Bedrock** | LLM models | ✅ Model catalog |
-| **Transcribe** | Speech-to-text | ✅ Integrated |
-| **Polly** | Text-to-speech | ✅ Integrated |
-| **Cognito** | Authentication | ✅ Configured |
-| **Lambda** | Backend logic | ✅ Connected |
+| **Audio Recording** | MediaRecorder API | ✅ Know how to record audio |
+| **Transcribe** | Speech-to-text | ✅ Know how to integrate |
+| **Polly** | Text-to-speech | ✅ Know how to integrate |
+| **Voice Flow** | End-to-end integration | ✅ Know how to build voice features |
+| **Flashcard UI** | Review interface | ✅ Know how to refine UI |
+| **Cross-browser** | Compatibility testing | ✅ Know how to test |
 
 ### Results:
 
-* **Frontend Foundation:**
-  * ✅ Next.js project initialized with TypeScript
-  * ✅ Route groups configured
-  * ✅ Component structure established
-  * ✅ Development environment setup
-
-* **AI Services Integration:**
-  * ✅ AWS Transcribe integrated for speech-to-text
-  * ✅ AWS Polly integrated for text-to-speech
-  * ✅ Voice input working
-  * ✅ Voice output working
-
-* **UI Components:**
-  * ✅ Dashboard shell created
-  * ✅ Navigation components built
-  * ✅ Layout structure established
-  * ✅ Responsive design implemented
-
-* **State Management:**
-  * ✅ Redux store configured
-  * ✅ Vocabulary state created
-  * ✅ Flashcard state created
-  * ✅ Global state setup
-
-* **Frontend-Backend Integration:**
-  * ✅ Environment variables configured
-  * ✅ API connectivity tested
-  * ✅ Authentication flow prepared
+* ✅ Audio recording working
+* ✅ Transcribe integration complete
+* ✅ Polly integration complete
+* ✅ Voice flow end-to-end working
+* ✅ Flashcard UI polished
+* ✅ Cross-browser tested
 
 ### Lessons Learned:
 
-* **Lesson 1: Next.js Route Groups** - Route groups enable better code organization without affecting URL structure, allowing shared layouts for different sections of the application.
+* **Lesson 1: Effective Time Management When Working from Home** - When not in office, need detailed planning to divide work time effectively. Focus on most important tasks on available days.
 
-* **Lesson 2: AWS Transcribe & Polly** - Both services require proper audio format specifications and error handling. Transcribe supports multiple languages, while Polly offers various voice options.
-
-* **Lesson 3: State Management** - Redux Toolkit provides efficient state management for complex applications with frequent state updates and middleware requirements.
-
-* **Lesson 4: Component Architecture** - Building reusable components with clear props and responsibilities makes the codebase more maintainable and scalable.
-
-* **Lesson 5: Environment Configuration** - Proper environment variable management is crucial for connecting frontend to backend services securely.
+* **Lesson 2: Voice Integration Complex** - Voice integration requires handling many edge cases (browser compatibility, audio formats, network issues).
 
 ### Week 7 Plan:
 
-* **Authentication:** Build complete login/signup UI with Cognito OAuth
-* **Clean Architecture:** Apply Clean Architecture principles to backend
-* **Multi-Agent System:** Design Tutor, Role-play, Analyst agents
-* **API Gateway:** Setup API Gateway for backend endpoints
-* **Security:** Implement authentication and authorization
+* Implement statistics dashboard
+* Implement user profile management
+* Final testing & bug fixes
+* Prepare for deployment
 
 ---
 
@@ -92,11 +69,10 @@
 
 | Criteria | Value |
 |----------|-------|
-| **Total Time** | 32 hours |
-| **Working Days** | 7 days |
-| **AWS Services** | 5 services |
-| **Activities** | 15+ activities |
-| **Feasibility** | ✅ 80% |
+| **Total Time** | ~32 hours |
+| **Working Days** | 4 days (Mon, Tue, Thu, Fri) |
+| **AWS Services Integrated** | 2 services |
+| **Browsers Tested** | 3 browsers |
 
 ---
 

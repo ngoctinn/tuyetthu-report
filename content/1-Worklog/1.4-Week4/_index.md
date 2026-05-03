@@ -1,89 +1,96 @@
-## Week 4: Web Security & CDN & AI Foundation
+---
+title: "Worklog Week 4"
+date: 2026-04-06
+weight: 4
+chapter: false
+pre: " <b> 1.4. </b> "
+---
 
-**Date:** 30/03/2026 - 05/04/2026  
-**Total Time:** 32 hours (4.5 working days)
+## Week 4: Dashboard & Flashcard UI
+
+**Date:** 06/04/2026 - 12/04/2026  
+**Total Time:** ~40 hours
 
 ### Week 4 Objectives:
 
-* **Web Security:** Learn AWS WAF, create Web ACL, configure OWASP Top 10 rules
-* **CDN:** Learn CloudFront, create distribution, configure caching
-* **DNS:** Learn Route 53, create hosted zones, configure routing policies
-* **AI Foundation:** Introduce Amazon Bedrock, explore foundation models
-* **Integration:** Integrate WAF + CloudFront, configure SSL/TLS
-* **Proposal:** Draft Lexi proposal with architecture overview
-* **Preparation:** Security and networking knowledge for Lexi
+* **Build Dashboard:** Create dashboard layout, components, widgets
+* **Flashcard UI:** Implement flashcard list, review interface, SRS scheduling
+* **API Integration:** Connect frontend with backend APIs
+* **State Management:** Setup Redux/Context for app state
+* **Deployment:** Deploy frontend to AWS Amplify
+* **Testing:** Test responsive design, API integration
+* **Support Backend:** Participate in discussions about Flashcard use cases
 
 ### Work Content:
 
-| Day | Task | Start Date | End Date | Status | References |
-| --- | --- | --- | --- | --- | --- |
-| **Monday** | **Research AWS WAF & Create Web ACL** (6h) <br> - Research AWS WAF: Learn WAF concepts, rules, managed rules <br> - Create Web ACL: Create Web ACL, add managed rules <br> - Configure WAF rules: OWASP Top 10 rules, rate limiting <br> - Test WAF: Test protection | 30/03/2026 | 30/03/2026 | ✅ Completed | [AWS WAF](https://docs.aws.amazon.com/waf/)<br>[OWASP Top 10](https://owasp.org/www-project-top-ten/) |
-| **Tuesday** | **Learn CloudFront CDN** (4h) <br> - Learn CloudFront: Learn CDN concepts, edge locations <br> - Create CloudFront distribution: Create distribution, configure origins <br> - Configure caching: Set caching behavior, TTL | 31/03/2026 | 31/03/2026 | ✅ Completed | [CloudFront](https://docs.aws.amazon.com/cloudfront/)<br>[CloudFront Caching](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Expiration.html) |
-| **Wednesday** | **Integrate WAF + CloudFront** (5h) <br> - Integrate WAF + CloudFront: Attach WAF to CloudFront <br> - Configure CloudFront caching: Set caching behavior, TTL <br> - Configure SSL/TLS: AWS Certificate Manager (ACM) <br> - Test WAF + CloudFront: Test protection | 01/04/2026 | 01/04/2026 | ✅ Completed | [WAF + CloudFront](https://docs.aws.amazon.com/waf/latest/developerguide/cloudfront-chapter.html)<br>[ACM](https://docs.aws.amazon.com/acm/) |
-| **Thursday** | **Research Route 53 DNS** (5h) <br> - Learn Route 53: Learn DNS concepts, routing policies <br> - Create Route 53 hosted zones: Create hosted zone, add records <br> - Configure routing policies: Simple, weighted, latency-based <br> - Configure health checks: Setup health checks | 02/04/2026 | 02/04/2026 | ✅ Completed | [Route 53](https://docs.aws.amazon.com/route53/)<br>[Routing Policies](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy.html) |
-| **Friday** | **Introduce Amazon Bedrock** (5h) <br> - Introduce Bedrock: Learn foundation models, model catalog <br> - Explore Bedrock models: Claude, Llama, Cohere, Titan <br> - Draft Lexi proposal: Architecture overview, features <br> - Test Bedrock: Test model capabilities | 03/04/2026 | 03/04/2026 | ✅ Completed | [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/)<br>[Foundation Models](https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html) |
-| **Saturday** | **Testing & Documentation** (2h) <br> - Test WAF + CloudFront + Route 53: Test all components <br> - Draft Lexi proposal: Features overview <br> - Document configuration | 04/04/2026 | 04/04/2026 | ✅ Completed | [AWS Documentation](https://docs.aws.amazon.com/) |
-| **Sunday** | **Summary & Week 5 Preparation** (2h) <br> - Review Week 4 checklist <br> - Document learnings <br> - Prepare resources for Week 5 <br> - Update documentation | 05/04/2026 | 05/04/2026 | ✅ Completed | [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/) |
+| Day | Task | Status | References |
+| --- | --- | --- | --- |
+| **Monday** | **Build Dashboard Layout** <br> - Create dashboard page layout <br> - Create header, sidebar, main content area <br> - Implement responsive design <br> - Style with Tailwind CSS | ✅ Completed | [Next.js Layouts](https://nextjs.org/docs/app/building-your-application/routing/layouts-and-templates) |
+| **Tuesday** | **Create Dashboard Widgets** <br> - Create stats widgets (total cards, due today, retention) <br> - Create charts with recharts library <br> - Implement data visualization <br> - Style widgets with Shadcn/ui | ✅ Completed | [Recharts](https://recharts.org/)<br>[Shadcn/ui Cards](https://ui.shadcn.com/docs/components/card) |
+| **Wednesday** | **Implement Flashcard List & Review UI** <br> - Create flashcard list page <br> - Implement card flip animation <br> - Create review interface (Again/Hard/Good/Easy buttons) <br> - Implement keyboard shortcuts | ✅ Completed | [React Animations](https://www.framer.com/motion/) |
+| **Thursday** | **Setup State Management** <br> - Configure Redux Toolkit or Context API <br> - Create slices for user, flashcards, stats <br> - Implement state persistence <br> - Create custom hooks | ✅ Completed | [Redux Toolkit](https://redux-toolkit.js.org/) |
+| **Friday** | **API Integration & Deployment** <br> - Create API client (axios wrapper) <br> - Integrate dashboard with backend APIs <br> - Integrate flashcard with backend APIs <br> - Deploy frontend to AWS Amplify | ✅ Completed | [AWS Amplify](https://docs.aws.amazon.com/amplify/) |
+| **Sunday** | **Testing & Support Backend** <br> - Test responsive design (desktop, mobile, tablet) <br> - Test API integration <br> - Participate in discussions about Flashcard use cases <br> - Take notes on feedback from testing | ✅ Completed | [Responsive Design](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design) |
 
-### 🎓 AWS Services Learned:
+### 🎓 Knowledge Learned:
 
-| Service | Purpose | Result |
+| Topic | Content | Result |
 |---------|---------|--------|
-| **AWS WAF** | Web firewall | ✅ Rules configured |
-| **CloudFront** | CDN | ✅ Distribution |
-| **Route 53** | DNS | ✅ Hosted zones |
-| **ACM** | SSL/TLS | ✅ Certificates |
-| **Bedrock** | AI/ML | ✅ Model catalog |
+| **Dashboard Design** | Layout, widgets, responsive | ✅ Know how to build dashboard |
+| **Data Visualization** | Charts, graphs | ✅ Know how to use recharts |
+| **Animations** | Card flip, transitions | ✅ Know how to create animations |
+| **State Management** | Redux, Context API | ✅ Know how to manage state |
+| **API Integration** | Axios, error handling | ✅ Know how to connect APIs |
+| **Deployment** | Amplify, CI/CD | ✅ Know how to deploy frontend |
+| **Responsive Design** | Mobile-first, breakpoints | ✅ Know how to design responsive |
 
 ### Results:
 
-* **Web Security Foundation:**
-  * ✅ AWS WAF Web ACL created
-  * ✅ OWASP Top 10 rules configured
-  * ✅ Rate limiting enabled
-  * ✅ Geographic restrictions configured
+* **Dashboard:**
+  * ✅ Dashboard layout complete
+  * ✅ Stats widgets display correct data
+  * ✅ Charts visualize learning progress
+  * ✅ Responsive on desktop, tablet, mobile
 
-* **Content Delivery:**
-  * ✅ CloudFront distribution created
-  * ✅ Edge locations optimized
-  * ✅ Caching configured
-  * ✅ HTTPS/SSL enabled
+* **Flashcard UI:**
+  * ✅ Flashcard list page working
+  * ✅ Card flip animation smooth
+  * ✅ Review interface intuitive
+  * ✅ Keyboard shortcuts working
 
-* **DNS Management:**
-  * ✅ Route 53 hosted zones created
-  * ✅ Record types configured
-  * ✅ Routing policies configured
-  * ✅ Health checks setup
+* **State Management:**
+  * ✅ Redux store configured
+  * ✅ Slices for user, flashcards, stats
+  * ✅ State persistence working
+  * ✅ Custom hooks created
 
-* **AI/ML Foundation:**
-  * ✅ Bedrock models explored
-  * ✅ Use cases identified
-  * ✅ Integration planning completed
+* **API Integration:**
+  * ✅ API client setup
+  * ✅ Dashboard APIs integrated
+  * ✅ Flashcard APIs integrated
+  * ✅ Error handling implemented
 
-* **Lexi Proposal:**
-  * ✅ Architecture overview drafted
-  * ✅ Features identified
-  * ✅ Infrastructure requirements documented
+* **Deployment:**
+  * ✅ Frontend deployed to AWS Amplify
+  * ✅ CI/CD pipeline working
+  * ✅ Environment variables configured
+  * ✅ Production build optimized
 
 ### Lessons Learned:
 
-* **Lesson 1: AWS WAF & OWASP Top 10** - AWS WAF protects against SQL Injection, XSS, CSRF. Configure managed rules for OWASP Top 10. Solution: Use WAF on API Gateway, CloudFront. Result: Web application protected from common attacks.
+* **Lesson 1: Responsive Design from Start** - Designing responsive from the beginning is much easier than adding it later.
 
-* **Lesson 2: CloudFront CDN** - CloudFront distributes content, reduces latency, DDoS protection. Configure caching behavior, TTL. Solution: Use CloudFront for frontend, API responses. Result: Faster page load, reduced bandwidth cost.
+* **Lesson 2: State Management Helps Code Maintainability** - Redux Toolkit helps manage complex state in an organized way.
 
-* **Lesson 3: Route 53 DNS** - Route 53 manages DNS, DNS failover, geo-routing. Configure health checks. Solution: Use Route 53 for custom domain, failover. Result: High availability, disaster recovery.
-
-* **Lesson 4: Bedrock AI/ML** - Bedrock provides foundation models (Claude, Llama, Cohere). No infrastructure management, pay-per-token. Solution: Use Bedrock for AI agents, chatbots. Result: Lexi has AI capabilities without infrastructure management.
-
-* **Lesson 5: Architecture Planning** - Understanding AWS services overview before starting project helps make better architecture decisions. Solution: Draft architecture, identify needed services. Result: Lexi has clear architecture.
+* **Lesson 3: API Integration Needs Error Handling** - Handling API errors correctly improves UX.
 
 ### Week 5 Plan:
 
-* **Infrastructure as Code:** Start infrastructure phase for Lexi with team
-* **Backend Sandbox:** Setup backend sandbox, finalize frontend output
-* **Cost Estimation:** Build AWS cost estimation based on market prices
-* **Proposal Finalization:** Complete Lexi project proposal
-* **Team Collaboration:** Coordinate with team members
+* Integrate Amazon Bedrock for AI Tutor
+* Implement conversation UI
+* Implement streaming responses
+* Test end-to-end conversation flow
+* Participate in team review meeting
 
 ---
 
@@ -91,11 +98,10 @@
 
 | Criteria | Value |
 |----------|-------|
-| **Total Time** | 32 hours |
-| **Working Days** | 7 days |
-| **AWS Services** | 5 services |
-| **Activities** | 15+ activities |
-| **Feasibility** | ✅ 85% |
+| **Total Time** | ~40 hours |
+| **Working Days** | 6 days |
+| **Components Created** | 10+ components |
+| **APIs Integrated** | 5+ APIs |
 
 ---
 
